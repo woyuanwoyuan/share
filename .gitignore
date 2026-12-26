@@ -3,3 +3,7 @@
 
 # 本地 APK 下载辅助脚本
 .dl_dshgo.py
+
+# Python 缓存
+__pycache__/
+*.pyc
