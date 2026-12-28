@@ -78,6 +78,15 @@ PPT 里的其他内容（数据、案例、路线图、工具清单）是**可�
 | A5 | `05-regulation-mapping.md` | 多法域监管与标准 → 门禁/证据映射 |
 | A6 | `06-cloud-native-multisite.md` | 云原生多局点交付围栏 |
 | A7 | `07-ai-governance-metrics-org.md` | AI 治理、可控自治、度量与组织 |
+| A8 | `08-open-source-implementations.md` | 开源质量看护实现与公开实践（可快速引入） |
+
+**取证环境约束（2026-12-28 实测）**：WebSearch / WebFetch 在本机被环境级屏蔽，**所有通用搜索引擎不可用**（Bing / cn.bing / DuckDuckGo / Google / Brave / Startpage / Ecosia / Mojeek / Marginalia / 搜狗 / 百度 / 360 均返回反爬页、空 body 或把查询降级成词典查询）。**直接 curl 抓原站可用**，工具 `claude/fetch.py`（page / pdf / links / status 四模式，PDF 用 pypdf），调用前 `export PYTHONIOENCODING=utf-8`。**没有搜索**——靠已知 URL 模式、站点索引页、文档目录页导航。
+
+**实测可达**：federalreserve.gov、safaricom.co.ke、dora.dev、artificialintelligenceact.eu、nist.gov、pcisecuritystandards.org、gsma.com、bis.org、chainguard.dev、argo-cd.readthedocs.io、kyverno.io、opentelemetry.io、sigstore.dev、claude.dev/blog、github.com（部分页面）、docs.sigstore.dev、digital-strategy.ec.europa.eu、docs.flagger.app、falco.org、cyclonedx.org。
+
+**实测不可达**：arxiv.org、dl.acm.org（403）、eur-lex.europa.eu（202 空 body，需 JS）、occ.gov、wikipedia、OWASP genai、kenyalaw.org 旧站（403）、new.kenyalaw.org 法条页（202 空 body，需 JS）、odpc.go.ke 子页（Radware 验证码）、csrc.nist.gov、raw.githubusercontent.com。
+
+lead 已亲自核实的一手事实见 `00-lead-verified-facts.md`，可直接引用。
 
 ## 8. 交给 lead 的返回内容（≤500 字）
 

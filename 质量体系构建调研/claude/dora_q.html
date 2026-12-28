@@ -1,0 +1,506 @@
+<!doctype html><meta charset=utf-8><html lang=en><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-HWLXSJLRVQ"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date),gtag("config","G-HWLXSJLRVQ")</script><title>DORA | DORA Research Questions</title><link rel=stylesheet href=/scss/main.b5ae96e0e39496f7835555d5fe3d223ce6c8aa3961c4ef4dd1bd5692a1673c77.css integrity="sha256-ta6W4OOUlveDVVXV/j0iPObIqjlhxO9N0b1WkqFnPHc="><link rel=stylesheet href=/css/quickcheck-variables.893d3e3acc263f6c37987aaa860c6ed32a88b3a286d6409d4fd06f0c1859cb82.css integrity="sha256-iT0+OswmP2w3mHqqhgxu0yqIs6KG1kCdT9BvDBhZy4I="><meta name=description content="DORA is a long running research program that seeks to understand the capabilities that drive software delivery and operations performance. DORA helps teams apply those capabilities, leading to better organizational performance."><meta name=keywords content="DevOps,Lead time,Deploy frequency,Change fail rate,MTTR,Time to restore,metrics,DORA"><meta name=viewport content="width=device-width,initial-scale=1"><link rel=preconnect href=https://fonts.googleapis.com><link rel=preconnect href=https://fonts.gstatic.com crossorigin><link href="https://fonts.googleapis.com/css?family=Google+Material+Icons&amp;lang=en" rel=stylesheet><link rel=apple-touch-icon sizes=180x180 href=/apple-touch-icon.png><link rel=icon type=image/png sizes=32x32 href=/favicon-32x32.png><link rel=icon type=image/png sizes=16x16 href=/favicon-16x16.png><link rel=manifest href=/site.webmanifest><link rel=mask-icon href=/safari-pinned-tab.svg color=#5bbad5><meta name=msapplication-TileColor content="#2d89ef"><meta name=theme-color content="#ffffff"><meta property="og:url" content="https://dora.dev"><meta property="og:type" content="website"><meta property="og:title" content="DORA | DORA Research Questions"><meta property="og:description" content="DORA is a long running research program that seeks to understand the capabilities that drive software delivery and operations performance. DORA helps teams apply those capabilities, leading to better organizational performance."><meta property="og:image" content="/img/misc/dora_social_image.png"><meta name=twitter:card content="summary_large_image"><meta property="twitter:domain" content="dora.dev"><meta property="twitter:url" content="https://dora.dev"><meta name=twitter:title content="DORA | DORA Research Questions"><meta name=twitter:description content="DORA is a long running research program that seeks to understand the capabilities that drive software delivery and operations performance. DORA helps teams apply those capabilities, leading to better organizational performance."><meta name=twitter:image content="/img/misc/dora_social_image.png"><script>document.addEventListener("DOMContentLoaded",function(){let e=document.querySelectorAll("h1[id], h2[id], h3[id], h4[id], h5[id], h6[id]");e.forEach(e=>{addAnchorLink(e)}),highlightSelectedHeading()});function addAnchorLink(e){let n=e.getAttribute("id"),t=Object.assign(document.createElement("a"),{href:"#"+n,className:"heading-link",innerHTML:'<span class="google-material-icons">link</span> <span class="click-to-copy">click to copy link</span>'});e.append(t),e.addEventListener("mouseover",e=>{t.style.visibility="visible"}),e.addEventListener("mouseout",e=>{t.style.visibility="hidden",t.lastChild.innerHTML="click to copy link"}),t.addEventListener("mouseover",e=>{t.lastChild.style.visibility="visible"}),t.addEventListener("mouseout",e=>{t.lastChild.style.visibility="hidden"}),t.addEventListener("click",e=>{e.preventDefault();let o=location.href.split("#")[0],s=`${o}#${n}`;navigator.clipboard.writeText(s),console.debug(`copied to clipboard: ${s}`),t.lastChild.innerHTML="<em>copied!</em>"})}function highlightSelectedHeading(){let e=location.href.split("#")[1];e&&document.querySelector(`#${e}`).classList.add("heading-highlight")}</script><style>.heading-link{visibility:hidden;text-decoration:none;padding-left:1rem}.heading-link .google-material-icons{color:#666}.heading-link .google-material-icons:hover{color:#1a73e8}.click-to-copy{font-size:.75rem;color:#666;text-decoration:none;visibility:hidden;vertical-align:middle}</style></head><body><header><div class=navContainer><div class=dora-logo-link><a href=/><img src=/img/dora-logo.svg height=48px class=dora-logo alt=DORA></a></div><nav><ul class=menuLinksDesktop><li><a href=/ai/>AI</a></li><li><a href=/research/ class=active>Research</a></li><li><a href=/capabilities/>Capabilities</a></li><li><a href=/guides/>Guides</a></li><li><a href=/insights/>Insights</a></li><li><a href=/quickcheck/>Quick Check</a></li><li id=searchLinkDesktop><a class=google-material-icons id=searchIcon aria-label="Search dora.dev">search</a></li><li><a href=https://dora.community/ target=_blank>Community&nbsp;&nbsp;<span class="google-material-icons open_in_new">open_in_new</span></a></li></ul><div id=searchInputPopover popover><div id=searchInputPopoverFields><form action=/search/ method=get id=searchForm><div class=searchInputContainer><input type=search name=q class=searchQuery placeholder="Search dora.dev for..." required><input type=submit value=search id=searchButton class=searchButton></div></form></div></div><div class=page-overlay></div><label id=hamburgerContainer><input type=checkbox id=mobileMenuController onchange=console.log(this.checked)>
+<span class=google-material-icons aria-label=menu id=hamburgerIcon><span class=menu>menu</span>
+<span class=close>close</span></span></label></nav></div></header><div class=menuLinksMobile><ul><li><a href=/ai/>AI</a></li><li><a href=/research/ class=active>Research</a></li><li><a href=/capabilities/>Capabilities</a></li><li><a href=/guides/>Guides</a></li><li><a href=/insights/>Insights</a></li><li><a href=/quickcheck/>Quick Check</a></li><li id=searchLinkMobile><a href=/search/>Search</a></li><li><a href=https://dora.community/ target=_blank>Community&nbsp;&nbsp;<span class="google-material-icons open_in_new">open_in_new</span></a></li></ul></div><script>document.querySelector("#searchIcon").addEventListener("click",e=>{e.preventDefault(),document.querySelector("#searchInputPopover").showPopover(),document.querySelector("#searchInputPopover .searchQuery").focus()})</script><div class=site-banner><a href=https://cloud.google.com/resources/content/dora-roi-of-ai-assisted-software-development target=_blank>Download the ROI of AI-assisted Software Development report.</a></div><div class="section-header research"><a href=/research/ class=content><span>Research</span></a></div><main><link rel=stylesheet href=/scss/research.1b9420ea5529d29a7e2ce1945cc0ee2fc7ede353ddb77b4009d843d31c418f7e.css integrity="sha256-G5Qg6lUp0pp+LOGUXMDuL8ft41Pdt3tACdhD0xxBj34="><h1>DORA Research: 2025</h1><tab_links><a href=/research/2025/>Overview</a>
+<a href=/research/2025/dora-report/>DORA Report</a>
+<a href=/research/2025/errata/>Errata</a>
+<a href=/research/2025/questions/ class=selected>Questions</a>
+<a href=/research/2025/measurement-frameworks/>Measurement Frameworks</a>
+<a href=/research/2025/sponsors/>Sponsors</a>
+<a style=visibility:hidden>&nbsp;</a></tab_links><article id=questions><h2>Survey Questions</h2><h4>Responses to the following questions were used in the analysis published in the <a href=/research/2025/dora-report/>2025 State of AI-assisted Software Development report</a>.</h4><h3 id=ai-customization>AI customization</h3><p>Please answer the following questions about how you use AI throughout the software development and delivery lifecycle for the primary application or service you work on.</p><p class=description></p><ul><li><div>How many AI models (for example, ChatGPT, Gemini, Claude Sonnet) do you use at work?</div><div class=responses><span class=answer>1</span>
+<span class=answer>2</span>
+<span class=answer>3</span>
+<span class=answer>4</span>
+<span class=answer>5 or more</span></div></li><li><div>To what degree have you fine-tuned the global default behavior (for example, default interaction style, verbosity level, operational persona, or underlying reasoning parameters) of your primary AI work tool, beyond selecting simple pre-set options?</div><div class=responses><span class=answer>Not at all</span>
+<span class=answer>Slightly</span>
+<span class=answer>Moderately</span>
+<span class=answer>Very much</span>
+<span class=answer>Extremely</span></div></li><li><div>To what extent have you customized the various types of global controls (for example, default output formatting, system-wide privacy settings, universal command/trigger configurations, or core connected services/APIs) available in the AI tools you use at work?</div><div class=responses><span class=answer>Not at all</span>
+<span class=answer>A little</span>
+<span class=answer>A moderate amount</span>
+<span class=answer>A lot</span>
+<span class=answer>A great deal</span></div></li></ul><h3 id=ai-fluency>AI fluency</h3><p class=description>How much effort do you put into the following activities related to working with AI?<div class=responses><label>Response options:</label>
+<span class=answer>No effort at all</span>
+<span class=answer>A little effort</span>
+<span class=answer>A moderate amount of effort</span>
+<span class=answer>A lot of effort</span>
+<span class=answer>A great deal of effort</span></div></p><ul><li><div>considering your responsibility for a final AI-assisted output, including its ethical implications</div></li><li><div>critically evaluating an AI's response for accuracy</div></li><li><div>providing an AI with key details like your vision, purpose, or success criteria</div></li><li><div>weighing the pros and cons (e.g., time, quality, effort) when deciding whether to use AI for a task</div></li></ul><h3 id=ai-policy>AI policy</h3><p class=description></p><ul><li><div>Has your organization introduced centralized training practices across teams on how to use AI tools? Please select all that apply</div><div class=responses><span class=answer>Yes. Mandatory training</span>
+<span class=answer>Yes. Optional training</span>
+<span class=answer>No training provided</span></div></li><li><div>How frequently does your team have brown bag sessions, peer demos, or informal walkthroughs about the use of AI?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Rarely</span>
+<span class=answer>About once a month</span>
+<span class=answer>About once a week</span>
+<span class=answer>Multiple times a week</span></div></li><li><div>How important of a role does AI have in your company’s strategy?</div><div class=responses><span class=answer>Not at all important</span>
+<span class=answer>Slightly important</span>
+<span class=answer>Moderately important</span>
+<span class=answer>Very important</span>
+<span class=answer>Extremely important</span>
+<span class=answer>I don't know</span></div></li><li><div>To what extent do you feel that the use of AI at work is mandatory?</div><div class=responses><span class=answer>Not at all</span>
+<span class=answer>Slightly</span>
+<span class=answer>Moderately</span>
+<span class=answer>Very much</span>
+<span class=answer>Extremely</span></div></li><li><div>To what extent does your organization support you with experimenting with AI?</div><div class=responses><span class=answer>Not at all</span>
+<span class=answer>Slightly</span>
+<span class=answer>Moderately</span>
+<span class=answer>Very much</span>
+<span class=answer>Extremely</span></div></li><li><div>To what extent does your organization’s AI policy directly apply to your work?</div><div class=responses><span class=answer>Not at all</span>
+<span class=answer>Slightly</span>
+<span class=answer>Moderately</span>
+<span class=answer>Very much</span>
+<span class=answer>Extremely</span></div></li><li><div>To what extent is it clear how you're allowed and not allowed to use AI at work?</div><div class=responses><span class=answer>Not at all clear</span>
+<span class=answer>Slightly clear</span>
+<span class=answer>Moderately clear</span>
+<span class=answer>Very clear</span>
+<span class=answer>Extremely clear</span></div></li><li><div>To what extent is it clear which AI tools you're allowed and not allowed to use at work?</div><div class=responses><span class=answer>Not at all clear</span>
+<span class=answer>Slightly clear</span>
+<span class=answer>Moderately clear</span>
+<span class=answer>Very clear</span>
+<span class=answer>Extremely clear</span></div></li></ul><h3 id=application-or-service>Application or Service</h3><p class=description></p><ul><li><div>Approximately how many years has the primary application or service you work on existed?</div></li></ul><p class=description></p><ul><li><div>What are some of the characteristics of the primary end users for the primary application or service that you work on? Please select all that apply.</div><div class=responses><span class=answer>Internal (people from within my own organization)</span>
+<span class=answer>External (people from outside of my own organization)</span>
+<span class=answer>Consumers (people who use it for personal reasons)</span>
+<span class=answer>Business (people who use it for business reasons)</span></div></li></ul><p class=description></p><ul><li><div>For the primary application or service you work on, what level of impact would the unavailability of this application/service have on your organization's ability to fulfill its mission, achieve its goals, or serve its customers?</div><div class=responses><span class=answer>None at all</span>
+<span class=answer>A little</span>
+<span class=answer>A moderate amount</span>
+<span class=answer>A lot</span>
+<span class=answer>A great deal</span>
+<span class=answer>I don't know</span>
+<span class=answer>NA</span></div></li></ul><p class=description></p><ul><li><div>Please indicate the extent you agree with the following statement: In the last 3 months, we have been actively adding AI-powered experiences, such as chatbots, for the end users of the primary application or service that I work on.</div><div class=responses><span class=answer>Strongly disagree</span>
+<span class=answer>Mostly disagree</span>
+<span class=answer>Somewhat disagree</span>
+<span class=answer>Neither agree nor disagree</span>
+<span class=answer>Somewhat agree</span>
+<span class=answer>Mostly agree</span>
+<span class=answer>Strongly agree</span>
+<span class=answer>I don't know or NA</span></div></li></ul><h3 id=artificial-intelligence>Artificial Intelligence</h3><p class=description></p><ul><li><div>Do you currently use AI tools as part of your work?</div><div class=responses><span class=answer>Yes</span>
+<span class=answer>No</span></div></li></ul><p class=description></p><ul><li><div>Approximately how many months have you been using AI tools at work? For reference, ChatGPT was released approximately 30 months ago (November 2022).</div></li></ul><p class=description></p><ul><li><div>In the last 3 months, when you encountered a problem to solve or a task to complete at work, how frequently did you use AI?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Sometimes</span>
+<span class=answer>About half the time</span>
+<span class=answer>Most of the time</span>
+<span class=answer>Always</span></div></li></ul><p class=description></p><ul><li><div>In the last 3 months, how much have you relied on AI at work?</div><div class=responses><span class=answer>Not at all</span>
+<span class=answer>A little</span>
+<span class=answer>A moderate amount</span>
+<span class=answer>A lot</span>
+<span class=answer>A great deal</span></div></li></ul><p class=description></p><ul><li><div>In the last 3 months, how much has your team relied on AI at work?</div><div class=responses><span class=answer>Not at all</span>
+<span class=answer>A little</span>
+<span class=answer>A moderate amount</span>
+<span class=answer>A lot</span>
+<span class=answer>A great deal</span>
+<span class=answer>I don't know or NA</span></div></li></ul><p class=description></p><ul><li><div>Think about your most recent day at work. Approximately how many hours did you interact with AI at work?</div></li></ul><p class=description>In the last 3 months, how much have you relied on AI for each of the following tasks at work?<div class=responses><label>Response options:</label>
+<span class=answer>Not at all</span>
+<span class=answer>A little</span>
+<span class=answer>A moderate amount</span>
+<span class=answer>A lot</span>
+<span class=answer>A great deal</span></div></p><ul><li><div>Analyzing data</div></li><li><div>Analyzing requirements</div></li><li><div>Brainstorming</div></li><li><div>Calendar management</div></li><li><div>Cleaning and organizing data</div></li><li><div>Code review</div></li><li><div>Creating & editing images</div></li><li><div>Creating & editing videos</div></li><li><div>Creating or editing reports</div></li><li><div>Creating specifications</div></li><li><div>Creating test cases</div></li><li><div>Debugging</div></li><li><div>Explaining technical concepts</div></li><li><div>External communication (for example, marketing campaign)</div></li><li><div>General proofreading and editing</div></li><li><div>Internal communication (for example, email or slack)</div></li><li><div>Literature reviews and summaries</div></li><li><div>Maintaining legacy code</div></li><li><div>Modifying existing code</div></li><li><div>None of the above</div></li><li><div>Note taking</div></li><li><div>Performance analysis</div></li><li><div>Planning and strategizing</div></li><li><div>Security analysis</div></li><li><div>Understanding technical documents / technical documentation</div></li><li><div>Writing documentation</div></li><li><div>Writing new code</div></li></ul><p class=description></p><ul><li><div>In the last 3 months, how has AI impacted the quality of your code at work?</div><div class=responses><span class=answer>Extremely worsened my code quality</span>
+<span class=answer>Moderately worsened my code quality</span>
+<span class=answer>Slightly worsened my code quality</span>
+<span class=answer>Has had no impact on my code quality</span>
+<span class=answer>Slightly improved my code quality</span>
+<span class=answer>Moderately improved my code quality</span>
+<span class=answer>Extremely improved my code quality</span></div></li></ul><p class=description></p><ul><li><div>In the last 3 months, where have you interacted with AI at work? Please select all that apply.</div><div class=responses><span class=answer>As an automated part of our tool chain (for example our integration / build / or test services)</span>
+<span class=answer>Conversational AI interfaces (for example chatbots in my IDE or on websites)</span>
+<span class=answer>External web interfaces (for example external websites and documentation)</span>
+<span class=answer>Internal web interfaces (for example internal websites / portals / and documentation)</span>
+<span class=answer>My development environment (your code editor or IDE)</span>
+<span class=answer>Within other tools and platforms I use for development excluding my IDE</span>
+<span class=answer>Other</span></div></li></ul><p class=description>We are interested in understanding how you are interacting with AI assistants throughout the software development and delivery lifecycle. In the last 3 months, how frequently have you interacted with AI in each of the following modes at work?<div class=responses><label>Response options:</label>
+<span class=answer>Never</span>
+<span class=answer>A few times a month</span>
+<span class=answer>1—3 days a week</span>
+<span class=answer>4—6 days a week</span>
+<span class=answer>Once a day</span>
+<span class=answer>A few times a day</span>
+<span class=answer>Hourly or more</span>
+<span class=answer>I don't know or NA</span></div></p><ul><li><div>Agent mode: AI autonomously operating in the background, possibly making changes without direct oversight.</div></li><li><div>Chat: AI-assisted conversations for coding tasks.</div></li><li><div>Collaborative: using AI to make broad, coordinated code changes.</div></li><li><div>Predictive text, for example code completions.</div></li></ul><p class=description></p><ul><li><div>In the last 3 months, how has AI impacted your productivity at work?</div><div class=responses><span class=answer>Extremely decreased my productivity</span>
+<span class=answer>Moderately decreased my productivity</span>
+<span class=answer>Slightly decreased my productivity</span>
+<span class=answer>No impact on my productivity</span>
+<span class=answer>Slightly increased my productivity</span>
+<span class=answer>Moderately increased my productivity</span>
+<span class=answer>Extremely increased my productivity</span></div></li></ul><p class=description></p><ul><li><div>In the last 3 months, how has AI impacted your team's productivity at work?</div><div class=responses><span class=answer>Extremely decreased our productivity</span>
+<span class=answer>Moderately decreased our productivity</span>
+<span class=answer>Slightly decreased our productivity</span>
+<span class=answer>No impact on our productivity</span>
+<span class=answer>Slightly increased our productivity</span>
+<span class=answer>Moderately increased our productivity</span>
+<span class=answer>Extremely increased our productivity</span>
+<span class=answer>I don't know or not applicable</span></div></li></ul><p class=description></p><ul><li><div>To what extent do you think current AI tools could impact your productivity at work?</div><div class=responses><span class=answer>Extremely decreased my productivity</span>
+<span class=answer>Moderately decreased my productivity</span>
+<span class=answer>Slightly decreased my productivity</span>
+<span class=answer>No impact on my productivity</span>
+<span class=answer>Slightly increased my productivity</span>
+<span class=answer>Moderately increased my productivity</span>
+<span class=answer>Extremely increased my productivity</span></div></li></ul><p class=description></p><ul><li><div>In the last 3 months, how much did you trust the quality of AI-generated output at work?</div><div class=responses><span class=answer>Not at all</span>
+<span class=answer>A little</span>
+<span class=answer>Somewhat</span>
+<span class=answer>A lot</span>
+<span class=answer>A great deal</span></div></li></ul><h3 id=authentic-pride>Authentic pride</h3><p class=description>Below are a number of words and phrases that describe different feelings and emotions. Read each item and then indicate the extent to which you generally feel this way (i.e., how you feel on the average) using the scale shown below<div class=responses><label>Response options:</label>
+<span class=answer>1 Not at all</span>
+<span class=answer>2 Somewhat</span>
+<span class=answer>3 Moderately</span>
+<span class=answer>4 Very much</span>
+<span class=answer>5 Extremely</span></div></p><ul><li><div>Accomplished</div></li><li><div>Confident</div></li><li><div>Fulfilled</div></li><li><div>Like I am achieving</div></li><li><div>Like I have self-worth</div></li><li><div>Productive</div></li><li><div>Successful</div></li></ul><h3 id=burnout>Burnout</h3><p class=description>In the last 3 months, to what extent have you experienced the following?<div class=responses><label>Response options:</label>
+<span class=answer>Not at all</span>
+<span class=answer>Slightly</span>
+<span class=answer>Moderately</span>
+<span class=answer>Very much</span>
+<span class=answer>Extremely</span></div></p><ul><li><div>Felt burned out from your work</div></li><li><div>Felt indifferent or cynical towards your work</div></li><li><div>Felt ineffective in your work</div></li><li><div>Your feelings about work negatively affected your life outside of work</div></li></ul><h3 id=code-quality>Code quality</h3><p class=description></p><ul><li><div>How would you rate the quality of code underlying the primary service or application you work on?</div><div class=responses><span class=answer>Very low quality</span>
+<span class=answer>Low quality</span>
+<span class=answer>Moderate quality</span>
+<span class=answer>High quality</span>
+<span class=answer>Very high quality</span>
+<span class=answer>I don't know or NA</span></div></li></ul><h3 id=cognitive-offloading>Cognitive offloading</h3><p class=description>Please rate the degree to which you agree or disagree with the following statements.<div class=responses><label>Response options:</label>
+<span class=answer>1 Strongly disagree</span>
+<span class=answer>2 Mostly disagree</span>
+<span class=answer>3 Somewhat disagree</span>
+<span class=answer>4 Neither agree nor disagree</span>
+<span class=answer>5 Somewhat agree</span>
+<span class=answer>6 Mostly agree</span>
+<span class=answer>7 Strongly agree</span></div></p><ul><li><div>I can easily remember what I need to buy at the grocery store without writing it down.</div></li><li><div>I have a hard time remembering things I don’t write down.</div></li><li><div>I have reminders on my phone for birthdays and other important dates.</div></li><li><div>I rely on my memory to get things done during the day.</div></li><li><div>I rely on physical or electronic to-do lists to remember the tasks I have to do during the day.</div></li></ul><h3 id=data-ecosystem>Data ecosystem</h3><p class=description></p><ul><li><div>How easily can you access and analyze the internal data sources you need to complete your work?</div><div class=responses><span class=answer>Not at all easily</span>
+<span class=answer>Slightly easily</span>
+<span class=answer>Moderately easily</span>
+<span class=answer>Very easily</span>
+<span class=answer>Extremely easily</span>
+<span class=answer>I don't know or NA</span></div></li><li><div>How often are you unable to use important internal data because the data is siloed?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Sometimes</span>
+<span class=answer>About half the time</span>
+<span class=answer>Most of the time</span>
+<span class=answer>Always</span>
+<span class=answer>I don't know or NA</span></div></li><li><div>How would you rate the overall quality of the data you typically rely on for your work?</div><div class=responses><span class=answer>Extremely bad</span>
+<span class=answer>Moderately bad</span>
+<span class=answer>Slightly bad</span>
+<span class=answer>Neither good nor bad</span>
+<span class=answer>Slightly good</span>
+<span class=answer>Moderately good</span>
+<span class=answer>Extremely good</span>
+<span class=answer>I don't know or NA</span></div></li><li><div>If you need a particular data point, how likely is it that you can get a definitive answer within 1 hour of searching?</div><div class=responses><span class=answer>Not at all likely</span>
+<span class=answer>Slightly likely</span>
+<span class=answer>Moderately likely</span>
+<span class=answer>Very likely</span>
+<span class=answer>Extremely likely</span>
+<span class=answer>I don't know or NA</span></div></li></ul><h3 id=demographics>Demographics</h3><p class=description></p><ul><li><div>Which of the following describes your current job, the one you do most of the time? Please select only one.</div><div class=responses><span class=answer>Academic researcher</span>
+<span class=answer>Back-end developer</span>
+<span class=answer>Blockchain Engineer</span>
+<span class=answer>Business analyst</span>
+<span class=answer>Cloud infrastructure engineer</span>
+<span class=answer>Data analyst</span>
+<span class=answer>Data Engineer</span>
+<span class=answer>Data scientist or machine learning specialist</span>
+<span class=answer>Database administrator</span>
+<span class=answer>Designer</span>
+<span class=answer>Desktop or enterprise applications developer</span>
+<span class=answer>Developer Advocate</span>
+<span class=answer>Developer Experience</span>
+<span class=answer>DevOps specialist</span>
+<span class=answer>Educator</span>
+<span class=answer>Embedded applications or devices developer</span>
+<span class=answer>Engineering manager</span>
+<span class=answer>Front-end developer</span>
+<span class=answer>Full-stack developer</span>
+<span class=answer>Game or graphics developer</span>
+<span class=answer>Hardware Engineer</span>
+<span class=answer>Marketing professional</span>
+<span class=answer>Mobile developer</span>
+<span class=answer>Product manager</span>
+<span class=answer>Project manager</span>
+<span class=answer>QA or test developer</span>
+<span class=answer>Research & Development role</span>
+<span class=answer>Sales professional</span>
+<span class=answer>Scientist</span>
+<span class=answer>Security professional</span>
+<span class=answer>Senior Executive</span>
+<span class=answer>Site Reliability Engineer</span>
+<span class=answer>Student</span>
+<span class=answer>System administrator</span>
+<span class=answer>Prefer not to answer</span>
+<span class=answer>Other (please specify)</span></div></li></ul><p class=description></p><ul><li><div>Approximately how many years have you been working in your current role and roles similar to it (similar in terms of responsibilities and tasks)?</div></li></ul><p class=description></p><ul><li><div>What is your age?</div></li></ul><p class=description></p><ul><li><div>Approximately how many years have you been working on your current team?</div></li></ul><p class=description></p><ul><li><div>Which of the following describe you, if any? Please check all that apply.</div><div class=responses><span class=answer>Man</span>
+<span class=answer>Woman</span>
+<span class=answer>Non-binary</span>
+<span class=answer>Prefer not to say</span>
+<span class=answer>In your own words</span></div></li></ul><p class=description></p><ul><li><div>In which country do you reside?</div></li></ul><p class=description></p><ul><li><div>Which of the following describes you, if any? Please check all that apply.</div><div class=responses><span class=answer>I am blind / have difficulty seeing</span>
+<span class=answer>I am deaf / hard of hearing</span>
+<span class=answer>I am unable to / find it difficult to type</span>
+<span class=answer>I am unable to / find it difficult to walk or stand without assistance</span>
+<span class=answer>Prefer not to say</span>
+<span class=answer>In your own words</span>
+<span class=answer>None of the above apply to me</span></div></li></ul><p class=description>In the last 3 months, have you done any of the following specialized types of development as part of your work? Please select all that apply.</p><ul><li><div>Development integrating AI models into applications (e.g., agent, chatbot)</div></li><li><div>Machine Learning / AI model development (e.g., development, production, maintenance, or research)</div></li></ul><h3 id=existential-connection>Existential connection</h3><p class=description>Please rate the degree to which you agree or disagree with the following statements.<div class=responses><label>Response options:</label>
+<span class=answer>1 Strongly disagree</span>
+<span class=answer>2 Mostly disagree</span>
+<span class=answer>3 Somewhat disagree</span>
+<span class=answer>4 Neither agree nor disagree</span>
+<span class=answer>5 Somewhat agree</span>
+<span class=answer>6 Mostly agree</span>
+<span class=answer>7 Strongly agree</span></div></p><ul><li><div>I often have the same reactions to things that other people around me do.</div></li><li><div>Other people usually do not understand my experiences.</div></li><li><div>People around me tend to react to things in our environment the same way I do.</div></li><li><div>People do not often share my perspective.</div></li><li><div>People often have the same “take” or perspective on things that I do.</div></li></ul><h3 id=firmographics>Firmographics</h3><p class=description></p><ul><li><div>Approximately how many people are employed by the organization you currently work for?</div><div class=responses><span class=answer>Self-employed</span>
+<span class=answer>1—10 employees</span>
+<span class=answer>11—50 employees</span>
+<span class=answer>51—200 employees</span>
+<span class=answer>201—500 employees</span>
+<span class=answer>501—1000 employees</span>
+<span class=answer>1001—5000 employees</span>
+<span class=answer>5001—10</span>
+<span class=answer>000 employees</span>
+<span class=answer>10</span>
+<span class=answer>001+ employees</span></div></li></ul><p class=description></p><ul><li><div>What industry is the company you work for in?</div><div class=responses><span class=answer>Education</span>
+<span class=answer>Energy</span>
+<span class=answer>Financial Services</span>
+<span class=answer>Government</span>
+<span class=answer>Healthcare & Pharmaceuticals</span>
+<span class=answer>Industrials & Manufacturing</span>
+<span class=answer>Insurance</span>
+<span class=answer>Media & Entertainment</span>
+<span class=answer>Non-profit</span>
+<span class=answer>Retail / Consumer / e-Commerce</span>
+<span class=answer>Technology</span>
+<span class=answer>Telecommunications</span>
+<span class=answer>Other</span></div></li></ul><h3 id=flow>Flow</h3><p class=description></p><ul><li><div>In the last 3 months how often were you able to reach a high level of focus or achieve 'flow' at work?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Rarely</span>
+<span class=answer>Sometimes</span>
+<span class=answer>Often</span>
+<span class=answer>Always</span></div></li></ul><h3 id=friction>Friction</h3><p class=description></p><ul><li><div>In the last 3 months, to what extent did friction hinder your work? Friction includes things like lack of smoothness, unnecessary manual work, or unexpected obstacles.</div><div class=responses><span class=answer>None at all</span>
+<span class=answer>A little</span>
+<span class=answer>A moderate amount</span>
+<span class=answer>A lot</span>
+<span class=answer>A great deal</span></div></li></ul><h3 id=individual-effectiveness>Individual effectiveness</h3><p class=description></p><ul><li><div>In the last 3 months, how much impact do you think your work has had?</div><div class=responses><span class=answer>None at all</span>
+<span class=answer>A little</span>
+<span class=answer>A moderate amount</span>
+<span class=answer>A lot</span>
+<span class=answer>A great deal</span></div></li><li><div>In the last 3 months, how productive did you feel in your work?</div><div class=responses><span class=answer>Not at all productive</span>
+<span class=answer>Slightly productive</span>
+<span class=answer>Moderately productive</span>
+<span class=answer>Very productive</span>
+<span class=answer>Extremely productive</span></div></li><li><div>In the last 3 months,how effectively were you able to perform your tasks and responsibilities at work?</div><div class=responses><span class=answer>Not effectively at all</span>
+<span class=answer>Slightly effectively</span>
+<span class=answer>Moderately effectively</span>
+<span class=answer>Very effectively</span>
+<span class=answer>Extremely effectively</span></div></li></ul><h3 id=internal-data>Internal data</h3><p class=description></p><ul><li><div>How often have you inputted or provided internal company information or data (e.g., documents, code, spreadsheets, text) to an AI tool?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Sometimes</span>
+<span class=answer>About half the time</span>
+<span class=answer>Most of the time</span>
+<span class=answer>Always</span></div></li><li><div>Over the last month at work, how frequently have you used AI within your organization to help you retrieve and use information from internal data sources (for example, for answering questions, generating reports, or improving workflows)?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Sometimes</span>
+<span class=answer>About half the time</span>
+<span class=answer>Most of the time</span>
+<span class=answer>Always</span></div></li><li><div>To what extent do the models have access to internal data sources (for example databases or codebases) or applications (for example wikis or work management systems)?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Sometimes</span>
+<span class=answer>About half the time</span>
+<span class=answer>Most of the time</span>
+<span class=answer>Always</span></div></li><li><div>When using an AI tool for your work, how often have its responses or outputs seemed to you to have utilized internal company information or data as context (e.g., by referencing specific internal projects, data, or terminology in its explanations)?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Sometimes</span>
+<span class=answer>About half the time</span>
+<span class=answer>Most of the time</span>
+<span class=answer>Always</span></div></li><li><div>When you have asked an AI tool about internal company matters (for example, specific project details, internal reports), how often did its response lead you to believe it had accessed internal company information or data to generate that response?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Sometimes</span>
+<span class=answer>About half the time</span>
+<span class=answer>Most of the time</span>
+<span class=answer>Always</span></div></li></ul><h3 id=learning-culture>Learning culture</h3><p>In this section, we're going to be referring to 'measurement' and 'plans.' We're thinking about both of these pretty generally. Here are our definitions for the purposes of this section: 'Measuremnt': this could be a number (for example, a count, percentage, time, or score) or a qualitative data point (for example, interviews, open-ended text) that your team collects to understand how your team is performing. 'Plan': an explicit set of tasks the team has decided to do over a specified period of time.</p><p class=description></p><ul><li><div>How clear are your team’s current goals?</div><div class=responses><span class=answer>Not at all clear</span>
+<span class=answer>Slightly clear</span>
+<span class=answer>Moderately clear</span>
+<span class=answer>Very clear</span>
+<span class=answer>Extremely clear</span></div></li><li><div>How routinely does your team analyze its performance across its success criteria?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Rarely</span>
+<span class=answer>Yearly</span>
+<span class=answer>Quarterly</span>
+<span class=answer>Monthly</span>
+<span class=answer>Weekly</span>
+<span class=answer>Daily</span></div></li><li><div>If a metric is performing below desired levels, how likely is that to change your team's plans or strategy?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Sometimes</span>
+<span class=answer>About half the time</span>
+<span class=answer>Most of the time</span>
+<span class=answer>Always</span></div></li><li><div>To what extent does the way your team measures its performance reflect your team’s actual performance?</div><div class=responses><span class=answer>Not at all</span>
+<span class=answer>Slightly</span>
+<span class=answer>Moderately</span>
+<span class=answer>Very much</span>
+<span class=answer>Extremely</span></div></li><li><div>To what extent is being curious and asking questions on your team discouraged or encouraged?</div><div class=responses><span class=answer>Extremely discouraged</span>
+<span class=answer>Moderately discouraged</span>
+<span class=answer>Slightly discouraged</span>
+<span class=answer>Neither discouraged nor encouraged</span>
+<span class=answer>Slightly encouraged</span>
+<span class=answer>Moderately encouraged</span>
+<span class=answer>Extremely encouraged</span></div></li></ul><h3 id=loosely-coupled-teams>Loosely coupled teams</h3><p class=description>Think about how your team and work are structured. For the primary application or service you work on, please rate how strongly you agree or disagree with the following statements.<div class=responses><label>Response options:</label>
+<span class=answer>1 Extremely disagree</span>
+<span class=answer>2 Moderately disagree</span>
+<span class=answer>3 Slightly disagree</span>
+<span class=answer>4 Neither agree nor disagree</span>
+<span class=answer>5 Slightly agree</span>
+<span class=answer>6 Moderately agree</span>
+<span class=answer>7 Extremely agree</span></div></p><ul><li><div>My team can deploy our product or service independently of other services it depends upon.</div></li><li><div>On my team, we can make large-scale changes to the design of our system without creating significant work for other teams.</div></li><li><div>On my team, we can make large-scale changes to the design of our system without depending on other teams to make changes in their systems.</div></li><li><div>To complete my own work, I don't need to communicate and coordinate with people outside my team.</div></li></ul><p class=description></p><ul><li><div>How often have you foregone making a small improvement, fixing a minor issue, or adopting a better practice because the process to do so felt too difficult or time-consuming?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Rarely</span>
+<span class=answer>Sometimes</span>
+<span class=answer>Often</span>
+<span class=answer>Very often</span></div></li><li><div>How often is your ability to make progress on your work dependent on waiting for input, a review, or a deliverable from another person or team?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Rarely</span>
+<span class=answer>Sometimes</span>
+<span class=answer>Often</span>
+<span class=answer>Constantly</span>
+<span class=answer>Not applicable</span></div></li></ul><h3 id=meaningful-work>Meaningful work</h3><p class=description>Work can mean a lot of different things to different people. The following items ask about how you see the role of work in your own life. Please honestly indicate how true each statement is for you and your work.<div class=responses><label>Response options:</label>
+<span class=answer>1 Absolutely untrue</span>
+<span class=answer>2 Mostly untrue</span>
+<span class=answer>3 Neither true nor untrue</span>
+<span class=answer>4 Mostly true</span>
+<span class=answer>5 Absolutely true</span></div></p><ul><li><div>I have a good sense of what makes my job meaningful.</div></li><li><div>I have discovered work that has a satisfying purpose.</div></li><li><div>I have found a meaningful career.</div></li><li><div>I understand how my work contributes to my life’s meaning.</div></li><li><div>I view my work as contributing to my personal growth.</div></li><li><div>My work helps me better understand myself.</div></li><li><div>My work helps me make sense of the world around me.</div></li></ul><h3 id=monitoring--metrics>Monitoring & metrics</h3><p class=description>To what extent does your team dedicate resources, effort, focus, and time to monitoring and understanding the following areas?<div class=responses><label>Response options:</label>
+<span class=answer>Not at all</span>
+<span class=answer>A little</span>
+<span class=answer>A moderate amount</span>
+<span class=answer>A lot</span>
+<span class=answer>A great deal</span></div></p><ul><li><div>Business Impact (for example, contribution to revenue, customer adoption rates, overall business value)</div></li><li><div>Developer Performance & Delivery (for example, ability to create value, lead time for changes, deployment frequency)</div></li><li><div>Developer Well-being (for example, sustainability of work, individual fulfillment, team morale)</div></li><li><div>End-User Satisfaction (for example, user sentiment, app store ratings, direct feedback)</div></li><li><div>Product Quality (for example, availability, reliability, usability, system performance)</div></li></ul><h3 id=need-for-cognition>Need for cognition</h3><p class=description>Please rate the degree to which you agree or disagree with the following statements.<div class=responses><label>Response options:</label>
+<span class=answer>1 Extremely uncharacteristic of me</span>
+<span class=answer>2 Somewhat uncharacteristic of me</span>
+<span class=answer>3 Uncertain</span>
+<span class=answer>4 Somewhat characteristic of me</span>
+<span class=answer>5 Extremely characteristic of me</span></div></p><ul><li><div>I like to have the responsibility of handling a situation that requires a lot of thinking.</div></li><li><div>I prefer complex to simple problems.</div></li><li><div>I really enjoy a task that involves coming up with new solutions to problems.</div></li><li><div>I would prefer a task that is intellectual, difficult, and important to one that is somewhat important but does not require much thought.</div></li><li><div>I would rather do something that requires little thought than something that is sure to challenge my thinking abilities.</div></li><li><div>Thinking is not my idea of fun.</div></li></ul><h3 id=organizational-performance>Organizational performance</h3><p class=description>For the following statements, we are interested in learning about your organization's performance. For each of the following performance indicators, how did your organization do relative to its goals over the past year? If you are in a contract position, consider your current client to be your organization.<div class=responses><label>Response options:</label>
+<span class=answer>A great deal below goals</span>
+<span class=answer>Moderately below goals</span>
+<span class=answer>Met goals</span>
+<span class=answer>Slightly above goals</span>
+<span class=answer>Moderately above goals</span>
+<span class=answer>A great deal above goals</span>
+<span class=answer>I don't know</span>
+<span class=answer>NA</span></div></p><ul><li><div>Achievement of organizational and mission goals</div></li><li><div>Customer satisfaction</div></li><li><div>Increased number of customers</div></li><li><div>Operating efficiency</div></li><li><div>Quality of products or services provided</div></li><li><div>Relative market share for primary products</div></li><li><div>Your organization’s overall performance</div></li><li><div>Your organization’s overall profitability</div></li></ul><h3 id=platform-engineering>Platform Engineering</h3><p>A platform is a set of capabilities that is shared across multiple applications or services. A company may have multiple overlapping platforms, but we refer to these overall as 'the platform'. A platform team is a group of people dedicated to building and running the platform. A dedicated platform team is not required.</p><p class=description></p><ul><li><div>In the last 3 months, did you use a platform at work?</div><div class=responses><span class=answer>I didn't use a platform</span>
+<span class=answer>I used a platform</span>
+<span class=answer>I used multiple platforms</span>
+<span class=answer>I don't know</span></div></li></ul><p class=description>To what extent does your platform(s) demonstrate the following characteristics?<div class=responses><label>Response options:</label>
+<span class=answer>Not at all</span>
+<span class=answer>Slightly</span>
+<span class=answer>Moderately</span>
+<span class=answer>Very much</span>
+<span class=answer>Extremely</span>
+<span class=answer>I don't know</span>
+<span class=answer>Not applicable</span></div></p><ul><li><div>The platform behaves in a way I would expect.</div></li><li><div>The platform effectively abstracts away the complexity of underlying infrastructure</div></li><li><div>The platform gives me clear feedback on the outcome of my tasks.</div></li><li><div>The platform helps me build and run reliable applications and services.</div></li><li><div>The platform helps me build and run secure applications and services.</div></li><li><div>The platform helps me follow required processes (e.g., code reviews, security sign-offs).</div></li><li><div>The platform is easy to use.</div></li><li><div>The platform provides the tools and information I need to work independently.</div></li><li><div>The platform team acts on the feedback I provide.</div></li><li><div>The platform's user interface (UI) is straightforward and clean.</div></li><li><div>The tasks I perform on the platform are well-automated.</div></li></ul><p class=description></p><ul><li><div>Does your organization have a dedicated platform team?</div><div class=responses><span class=answer>No</span>
+<span class=answer>Yes we have a dedicated team</span>
+<span class=answer>Yes we have multiple dedicated teams</span>
+<span class=answer>I don't know</span></div></li></ul><p class=description></p><ul><li><div>Are you on the dedicated platform team?</div><div class=responses><span class=answer>No</span>
+<span class=answer>Yes</span></div></li></ul><h3 id=product-performance>Product performance</h3><p class=description>For the primary service or application that you work on, how would you rate your application or service’s current performance across the following areas?<div class=responses><label>Response options:</label>
+<span class=answer>Extremely poor</span>
+<span class=answer>Moderately poor</span>
+<span class=answer>Slightly poor</span>
+<span class=answer>Neither good nor poor</span>
+<span class=answer>Slightly good</span>
+<span class=answer>Moderately good</span>
+<span class=answer>Extremely good</span>
+<span class=answer>I don't know or NA</span></div></p><ul><li><div>Doing what it is supposed to do</div></li><li><div>Helping people accomplish what is important to them</div></li><li><div>Keeping user information safe</div></li><li><div>Performance metrics like latency</div></li><li><div>Reliability and availability for users</div></li><li><div>Usability and ease of navigation</div></li></ul><h3 id=prompt-saving>Prompt saving</h3><p class=description>We are interested in learning more about how you treat the prompts you use when working with AI. Thinking about the tasks that have some complexity (for example, refactoring a code base, adding tests, or writing documentation) how do you store the prompts used? (please select all that apply)</p><ul><li><div>Checked into version control: The prompt itself is explicitly checked into version control (for example, Git) as a distinct file or asset (for example, in a prompts/ directory, or in .txt/.prompt file).</div></li><li><div>Don't save: I don't save the prompt, or my usage of AI doesn't involve prompts that would warrant saving.</div></li><li><div>Embedded in version controlled artifacts: The prompt (or its essence) is documented within artifacts that are version controlled (for example, in code comments, commit messages, issue descriptions, or project documentation like READMEs)</div></li><li><div>Not applicable</div></li><li><div>Personal files: I save it in a personal local file (for example, .txt, .md) or a personal note-taking app (for example, Obsidian, Notion, Apple Notes).</div></li><li><div>Shared team docs: I save it in a shared team space like a wiki, Google Doc, Confluence page, or shared drive</div></li><li><div>Temporary copy: I might copy-paste it into a temporary scratchpad, chat, or a quick note if I think I'll reuse it very soon</div></li></ul><h3 id=prompt-style>Prompt style</h3><p class=description></p><ul><li><div>After an AI provides an initial output, how frequently do you use follow-up prompts to refine it?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Sometimes</span>
+<span class=answer>About half the time</span>
+<span class=answer>Most of the time</span>
+<span class=answer>Always</span></div></li><li><div>How frequently do you instruct the AI to adopt a specific role or persona (for example, ''Act as an expert copywriter'') as part of your prompt?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Sometimes</span>
+<span class=answer>About half the time</span>
+<span class=answer>Most of the time</span>
+<span class=answer>Always</span></div></li><li><div>When giving the AI a complex problem, how frequently do you break it down into smaller, separate prompts yourself?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Sometimes</span>
+<span class=answer>About half the time</span>
+<span class=answer>Most of the time</span>
+<span class=answer>Always</span>
+<span class=answer>I don't give AI complex problems or not applicable</span></div></li><li><div>When you interact with AI for your work, which of these best reflects the role you expect it to play?</div><div class=responses><span class=answer>It delivers more comprehensive answers than a standard search tool.</span>
+<span class=answer>I assign and delegate straightforward tasks that require my direct oversight and review.</span>
+<span class=answer>I interact with it in a back-and-forth way to jointly develop ideas or solutions.</span>
+<span class=answer>It primarily executes predefined repetitive tasks with minimal ongoing intervention from me.</span>
+<span class=answer>It primarily serves to explain concepts and help me learn new material.</span>
+<span class=answer>I consult it for in-depth knowledge or solutions on highly specialized or complex topics.</span></div></li></ul><h3 id=psychological-ownership>Psychological ownership</h3><p class=description>Think about the home, boat or cabin that you own or co-own with someone, and the experiences and feelings associated with the statement ‘THIS IS MY (OUR) HOUSE!’ The following questions deal with the ‘sense of ownership’ that you feel for the code you write. Please rate the degree to which you agree or disagree with the following statements.<div class=responses><label>Response options:</label>
+<span class=answer>Strongly disagree</span>
+<span class=answer>Mostly disagree</span>
+<span class=answer>Somewhat disagree</span>
+<span class=answer>Neither agree nor disagree</span>
+<span class=answer>Somewhat agree</span>
+<span class=answer>Mostly agree</span>
+<span class=answer>Strongly agree</span></div></p><ul><li><div>I feel a very high degree of personal ownership for the code I write.</div></li><li><div>I sense that the code I write is MY code.</div></li><li><div>It is hard for me to think of the code I write as mine.</div></li><li><div>Most of the people I work with feel as though the code they write is theirs.</div></li><li><div>The code I write is MY code.</div></li></ul><h3 id=skill-reprioritization>Skill reprioritization</h3><p class=description>Please rank the following skills from most important to least important as they relate to your ability to successfully do your current job.</p><ul><li><div>Creating technical documentation</div></li><li><div>Problem-solving skills</div></li><li><div>Programming language syntax memorization</div></li><li><div>Prompt engineering</div></li><li><div>Reading / reviewing code</div></li><li><div>Teamwork and collaboration</div></li><li><div>Understanding your team’s codebase</div></li><li><div>Writing code</div></li></ul><h3 id=software-delivery-instability>Software delivery instability</h3><p class=description>The next set of questions are about various outcomes of your work. For the primary application or service you work on...</p><ul><li><div>Approximately what percentage of changes to production or releases to users result in degraded service (for example, leads to service impairment or service outage) and subsequently requires remediation (for example, requires a hotfix, rollback, fix forward or patch), if at all?</div><div class=responses><span class=answer>(value between 0% and 100%)</span>
+<span class=answer>I don't know or NA</span></div></li><li><div>Approximately what percentage of deployments in the last 6 months were not planned but were performed to address a user-facing bug in the application?</div><div class=responses><span class=answer>(value between 0% and 100%)</span>
+<span class=answer>I don't know or NA</span></div></li></ul><h3 id=software-delivery-throughput>Software delivery throughput</h3><p class=description>The next set of questions are about various outcomes of your work. For the primary application or service you work on...</p><ul><li><div>How long does it generally take to restore service after a change to production or release to users results in degraded service (for example, lead to service impairment or service outage) and subsequently require remediation (for example, requires a hotfix, rollback, fix forward, or patch)?</div><div class=responses><span class=answer>More than six months</span>
+<span class=answer>Between one month and six months</span>
+<span class=answer>Between one week and one month</span>
+<span class=answer>Between one day and one week</span>
+<span class=answer>Less than one day</span>
+<span class=answer>Less than one hour</span>
+<span class=answer>I don't know or NA</span></div></li><li><div>How often does your organization deploy code to production or release it to end users?</div><div class=responses><span class=answer>Fewer than once per six months</span>
+<span class=answer>Between once per month and once every 6 months</span>
+<span class=answer>Between once per week and once per month</span>
+<span class=answer>Between once per day and once per week</span>
+<span class=answer>Between once per hour and once per day</span>
+<span class=answer>On demand (multiple deploys per day)</span>
+<span class=answer>I don't know or NA</span></div></li><li><div>What is your lead time for changes (i.e., how long does it take to go from code committed to code successfully running in production)?</div><div class=responses><span class=answer>More than six months</span>
+<span class=answer>Between one month and six months</span>
+<span class=answer>Between one week and one month</span>
+<span class=answer>Between one day and one week</span>
+<span class=answer>Less than one day</span>
+<span class=answer>Less than one hour</span>
+<span class=answer>I don't know or NA</span></div></li></ul><h3 id=team-performance>Team performance</h3><p>For this survey, your team is the group of people you work with on a day-to-day basis to build, maintain, or support the same application or service. This group may include people who report to a different manager but share your immediate work goals; it's about the shared work, not the org chart.</p><p class=description>How would you rate your team's current performance in the following areas?<div class=responses><label>Response options:</label>
+<span class=answer>Extremely poor</span>
+<span class=answer>Moderately poor</span>
+<span class=answer>Slightly poor</span>
+<span class=answer>Neither good nor poor</span>
+<span class=answer>Slightly good</span>
+<span class=answer>Moderately good</span>
+<span class=answer>Extremely good</span></div></p><ul><li><div>Adapting to change</div></li><li><div>Being able to rely on each other</div></li><li><div>Delivering innovative solutions</div></li><li><div>Effectively collaborating with each other</div></li><li><div>Efficiently working together</div></li></ul><h3 id=test-automation>Test automation</h3><p class=description>Please think about the testing process for the primary application or service that you work on. How strongly do you agree or disagree with each of the following?<div class=responses><label>Response options:</label>
+<span class=answer>1 Extremely disagree</span>
+<span class=answer>2 Moderately disagree</span>
+<span class=answer>3 Slightly disagree</span>
+<span class=answer>4 Neither agree nor disagree</span>
+<span class=answer>5 Slightly agree</span>
+<span class=answer>6 Moderately agree</span>
+<span class=answer>7 Extremely agree</span></div></p><ul><li><div>Automated test failures are likely to indicate a real defect.</div></li><li><div>I can get feedback from automated tests in less than ten minutes</div></li><li><div>It is easy for developers to reproduce test failures.</div></li><li><div>We have the test data necessary to run our automated tests easily at every step.</div></li><li><div>When people get feedback that the system is not deployable (such as failing builds or tests), they make fixing these issues their highest priority</div></li><li><div>When the automated tests pass, I am confident the software is releasable.</div></li></ul><h3 id=time-doing-valuable-work>Time doing valuable work</h3><p class=description></p><ul><li><div>In the last 3 months, approximately what percentage of your time was spent doing work that felt valuable and worthwhile?</div><div class=responses><span class=answer>value between 0% and 100%</span></div></li></ul><h3 id=user-centricity>User centricity</h3><p class=description>Thinking about the primary application or service you work on, to what extent do you agree or disagree with the following statements?<div class=responses><label>Response options:</label>
+<span class=answer>1 Extremely disagree</span>
+<span class=answer>2 Moderately disagree</span>
+<span class=answer>3 Slightly disagree</span>
+<span class=answer>4 Neither agree nor disagree</span>
+<span class=answer>5 Slightly agree</span>
+<span class=answer>6 Moderately agree</span>
+<span class=answer>7 Extremely agree</span></div></p><ul><li><div>Creating value for our users is our focus.</div></li><li><div>The experience of our users is our top priority.</div></li><li><div>We believe that focusing on the user is key to the success of the business.</div></li><li><div>We have a clear understanding of what our users want to accomplish with our application or service.</div></li><li><div>We leverage user feedback to continuously revisit and reprioritize features.</div></li></ul><h3 id=value-stream-management>Value stream management</h3><p class=description>We are interested in learning more about how your organization or cross-functional team visualizes the flow of work from idea to production. Please answer the following questions with the primary application or service you work on in mind.</p><ul><li><div>How often, if ever, does your team collectively review all of the steps involved in taking a piece of work from its initial concept to being delivered to users/customers?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Rarely</span>
+<span class=answer>Sometimes</span>
+<span class=answer>Often</span>
+<span class=answer>Always</span>
+<span class=answer>I don't know</span></div></li><li><div>If your team identifies a significant bottleneck or friction point in your workflow, how often do you then develop an action plan to address it?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Rarely</span>
+<span class=answer>Sometimes</span>
+<span class=answer>Often</span>
+<span class=answer>Always</span>
+<span class=answer>I don't know</span></div></li><li><div>When your team begins an initiative to improve your processes, how often do you first define a specific, measurable improvement outcome (for example, ''Reduce change failure rate to &lt;10%'')?</div><div class=responses><span class=answer>Never</span>
+<span class=answer>Rarely</span>
+<span class=answer>Sometimes</span>
+<span class=answer>Often</span>
+<span class=answer>Always</span>
+<span class=answer>I don't know</span></div></li></ul><h3 id=version-control>Version control</h3><p class=description>For the primary application or service you work on, which of the following assets are managed in a version control system? (please indicate for each)<div class=responses><label>Response options:</label>
+<span class=answer>Stored in version control</span>
+<span class=answer>Not stored in version control</span>
+<span class=answer>I don't know or NA</span></div></p><ul><li><div>Application code</div></li><li><div>Application configurations</div></li><li><div>Code for automating build and configuration</div></li><li><div>Prompts for AI systems</div></li><li><div>System configurations</div></li></ul><p class=description></p><ul><li><div>Thinking about the most recent change that was committed to the primary application or service you work on, approximately how many lines were changed (added, edited, or removed) as part of that commit?</div><div class=responses><span class=answer>1—10 lines were added / edited / or deleted</span>
+<span class=answer>11—50 lines were added / edited / or deleted</span>
+<span class=answer>51—100 lines were added / edited / or deleted</span>
+<span class=answer>101—250 lines were added / edited / or deleted</span>
+<span class=answer>More than 250 lines were added / edited / or deleted</span>
+<span class=answer>I don't know</span></div></li><li><div>When actively changing code or configuration for the primary application or service you work on, approximately how frequently do you commit changes to version control?</div><div class=responses><span class=answer>I don't commit changes to version control</span>
+<span class=answer>Rarely</span>
+<span class=answer>About once a week</span>
+<span class=answer>About once a day</span>
+<span class=answer>At least twice a day</span>
+<span class=answer>At least once an hour</span>
+<span class=answer>Every few minutes</span>
+<span class=answer>I don't change code or configuration for the application or service.</span></div></li><li><div>When actively changing code or configuration for the primary application or service you work on, approximately how much do you rely on the ability to undo, revert, or rollback changes?</div><div class=responses><span class=answer>Never: I don't have this ability or rarely use it</span>
+<span class=answer>Very Little: I rarely rely on it. It's more of a theoretical safety net or for very major unforeseen issues.</span>
+<span class=answer>Occasionally: I rely on it sometimes typically as a comfort or for clear mistakes but it's not a core part of my active workflow.</span>
+<span class=answer>Heavily: I rely on it a lot. It's integral to my workflow for experimentation; managing complex changes; and quick recovery from missteps.</span>
+<span class=answer>Constantly: I rely on it all the time. It's fundamental to how I make changes; allowing for rapid iteration; risk mitigation; and frequent course correction.</span>
+<span class=answer>I don't change code or configuration for the application or service.</span></div></li></ul><h3 id=work-context>Work Context</h3><p class=description></p><ul><li><div>In the last 3 months, how stable were your objectives and goals?</div></li></ul><p class=description></p><ul><li><div>In the last 3 months, how much time at work did you have for focused work?</div><div class=responses><span class=answer>None at all</span>
+<span class=answer>A little</span>
+<span class=answer>A moderate amount</span>
+<span class=answer>A lot</span>
+<span class=answer>A great deal</span></div></li></ul><p class=description></p><ul><li><div>In the last 3 months, to what extent did you have the resources (for example, tools, funding) you needed to accomplish your primary work tasks and goals?</div><div class=responses><span class=answer>Not at all</span>
+<span class=answer>Slightly</span>
+<span class=answer>Moderately</span>
+<span class=answer>Very much</span>
+<span class=answer>Extremely</span></div></li></ul><h3 id=working-in-small-batches>Working in small batches</h3><p class=description></p><ul><li><div>For the primary application or service that you work on, approximately how long does it take a developer to complete the work assigned in a single task (for example, card, ticket, or story)?</div><div class=responses><span class=answer>Less than one hour</span>
+<span class=answer>Less than one day</span>
+<span class=answer>One day to one week</span>
+<span class=answer>One week to one month</span>
+<span class=answer>More than one month</span>
+<span class=answer>I don't know</span></div></li><li><div>For the primary application or service that you work on, approximately how many changes (for example, pull requests, merge requests, or change lists) are combined into a single release or deployment?</div><div class=responses><span class=answer>Only 1 change is included in a typical deployment</span>
+<span class=answer>2—10 changes are included in a typical deployment</span>
+<span class=answer>11—50 changes are included in a typical deployment</span>
+<span class=answer>51—100 changes are included in a typical deployment</span>
+<span class=answer>More than 100 changes are included in a typical deployment</span>
+<span class=answer>I don't know</span></div></li><li><div>Thinking about the most recent change that was committed to the primary application or service you work on, approximately how many lines were changed (added, edited, or removed) as part of that commit?</div><div class=responses><span class=answer>1—10 lines were added / edited / or deleted</span>
+<span class=answer>11—50 lines were added / edited / or deleted</span>
+<span class=answer>51—100 lines were added / edited / or deleted</span>
+<span class=answer>101—250 lines were added / edited / or deleted</span>
+<span class=answer>More than 250 lines were added / edited / or deleted</span>
+<span class=answer>I don't know</span></div></li></ul><h3 id=your-work>Your Work</h3><p class=description>In the last 3 months, which of the following tasks were you focused on at work? Please select all that apply.</p><ul><li><div>Analyzing data</div></li><li><div>Analyzing requirements</div></li><li><div>Brainstorming</div></li><li><div>Calendar management</div></li><li><div>Cleaning and organizing data</div></li><li><div>Code review</div></li><li><div>Creating & editing images</div></li><li><div>Creating & editing videos</div></li><li><div>Creating or editing reports</div></li><li><div>Creating specifications</div></li><li><div>Creating test cases</div></li><li><div>Debugging</div></li><li><div>Explaining technical concepts</div></li><li><div>External communication (for example, marketing campaign)</div></li><li><div>General proofreading and editing</div></li><li><div>Internal communication (for example, email or slack)</div></li><li><div>Literature reviews and summaries</div></li><li><div>Maintaining legacy code</div></li><li><div>Modifying existing code</div></li><li><div>None of the above</div></li><li><div>Note taking</div></li><li><div>Performance analysis</div></li><li><div>Planning and strategizing</div></li><li><div>Security analysis</div></li><li><div>Understanding technical documents / technical documentation</div></li><li><div>Writing documentation</div></li><li><div>Writing new code</div></li></ul><p class=description></p><ul><li><div>Over the past 5 days at work, approximately what percentage of your time was spent working in the office?</div><div class=responses><span class=answer>value between 0% and 100%</span></div></li></ul><p class=description>Which are the top 3 programming languages that you use at work? Please pick up to 3.</p><ul><li><div>Assembly</div></li><li><div>Bash/Shell (all shells)</div></li><li><div>C</div></li><li><div>C#</div></li><li><div>C++</div></li><li><div>Dart</div></li><li><div>Go</div></li><li><div>HashiCorp Configuration Language (HCL)</div></li><li><div>HTML/CSS</div></li><li><div>I don't code</div></li><li><div>Java</div></li><li><div>JavaScript</div></li><li><div>Kotlin</div></li><li><div>Lua</div></li><li><div>Other</div></li><li><div>Other (please specify)</div></li><li><div>PHP</div></li><li><div>PowerShell</div></li><li><div>Python</div></li><li><div>Ruby</div></li><li><div>Rust</div></li><li><div>SQL</div></li><li><div>Swift</div></li><li><div>TypeScript</div></li></ul><div class=updated>Last updated: September 22, 2025</div></article></main><footer><div class=container><div class=logo><a href=https://cloud.google.com/ target=_blank><img src=/img/cloud-logo-dark.svg></a></div><div class=links><a href=/resources/>Resources</a>
+<a href=/faq/>FAQ</a>
+<a href=/contact/>Contact Us</a></div><div class=search><form action=/search/ method=get><input type=text name=q placeholder="Search this site"></form></div><div class=license>DORA is a program run by Google Cloud. All content on this site is licensed by Google LLC under <a href=https://creativecommons.org/licenses/by/4.0/>CC BY 4.0</a>, unless otherwise specified.</div><div class=socials><a class=google-material-icons href=https://www.linkedin.com/company/doradotdev/ target=_blank aria-label="Follow us on LinkedIn">post_linkedin</a>
+<a class=google-material-icons href=https://www.youtube.com/@dora-dev target=_blank aria-label="Watch DORA videos on YouTube">post_youtube</a>
+<a class=google-material-icons href=https://github.com/dora-team/dora.dev target=_blank aria-label="This site's source code">github</a></div></div></footer></body></html>

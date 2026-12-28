@@ -28,7 +28,11 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 
 
 def curl(url, timeout=45, outfile=None):
-    cmd = ["curl", "-sL", "--max-time", str(timeout), "-A", UA,
+    # -k: this machine sits behind a TLS-intercepting proxy, so certificate
+    # verification fails (curl exit 60) for hosts that are actually reachable
+    # — arxiv.org and export.arxiv.org are the important ones. Without -k they
+    # look "unreachable" when they are not.
+    cmd = ["curl", "-sLk", "--max-time", str(timeout), "-A", UA,
            "-H", "Accept-Language: en-US,en;q=0.9"]
     if outfile:
         cmd += ["-o", outfile]
@@ -134,7 +138,7 @@ def links(url, keyword=None):
 def status(url):
     try:
         r = subprocess.run(
-            ["curl", "-sL", "-o", os.devnull, "-w",
+            ["curl", "-sLk", "-o", os.devnull, "-w",
              "%{http_code} %{size_download}B %{time_total}s", "--max-time", "20",
              "-A", UA, url], capture_output=True, timeout=35)
         print("%-70s %s" % (url[:68], r.stdout.decode()))

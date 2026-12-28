@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ZUfnpmcZUeHV46+5yYALjELwHuU</id>
+  <title>arXiv Query: search_query=&amp;id_list=2405.13565&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-28T09:10:27Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2405.13565" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2405.13565v1</id>
+    <title>AI-Assisted Assessment of Coding Practices in Modern Code Review</title>
+    <updated>2024-05-22T11:57:18Z</updated>
+    <link href="https://arxiv.org/abs/2405.13565v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.13565v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern code review is a process in which an incremental code contribution made by a code author is reviewed by one or more peers before it is committed to the version control system. An important element of modern code review is verifying that code contributions adhere to best practices. While some of these best practices can be automatically verified, verifying others is commonly left to human reviewers. This paper reports on the development, deployment, and evaluation of AutoCommenter, a system backed by a large language model that automatically learns and enforces coding best practices. We implemented AutoCommenter for four programming languages (C++, Java, Python, and Go) and evaluated its performance and adoption in a large industrial setting. Our evaluation shows that an end-to-end system for learning and enforcing coding best practices is feasible and has a positive impact on the developer workflow. Additionally, this paper reports on the challenges associated with deploying such a system to tens of thousands of developers and the corresponding lessons learned.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-22T11:57:18Z</published>
+    <arxiv:comment>To appear at the ACM International Conference on AI-Powered Software (AIware '24)</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Manushree Vijayvergiya</name>
+    </author>
+    <author>
+      <name>Małgorzata Salawa</name>
+    </author>
+    <author>
+      <name>Ivan Budiselić</name>
+    </author>
+    <author>
+      <name>Dan Zheng</name>
+    </author>
+    <author>
+      <name>Pascal Lamblin</name>
+    </author>
+    <author>
+      <name>Marko Ivanković</name>
+    </author>
+    <author>
+      <name>Juanjo Carin</name>
+    </author>
+    <author>
+      <name>Mateusz Lewko</name>
+    </author>
+    <author>
+      <name>Jovan Andonov</name>
+    </author>
+    <author>
+      <name>Goran Petrović</name>
+    </author>
+    <author>
+      <name>Daniel Tarlow</name>
+    </author>
+    <author>
+      <name>Petros Maniatis</name>
+    </author>
+    <author>
+      <name>René Just</name>
+    </author>
+    <arxiv:doi>10.1145/3664646.3665664</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3664646.3665664" title="doi"/>
+  </entry>
+</feed>

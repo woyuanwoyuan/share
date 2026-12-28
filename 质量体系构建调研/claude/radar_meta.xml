@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/EDMHHhiKKK58g4IiWPpzKsEYqx0</id>
+  <title>arXiv Query: search_query=&amp;id_list=2605.30208&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-28T08:34:46Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2605.30208" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2605.30208v2</id>
+    <title>Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency</title>
+    <updated>2026-06-12T22:21:34Z</updated>
+    <link href="https://arxiv.org/abs/2605.30208v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.30208v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI-assisted coding tools have altered software production. At Meta, significant lines of code per human-landed diff grew by 105.9% year over year and per-developer diff volume rose 51%, with agentic AI responsible for over 80% of that growth. Meanwhile, the share of diffs receiving timely review has declined, exposing a widening gap between code supply and reviewer bandwidth. We ask three questions that progress from feasibility through calibration to impact: (1) can risk-stratified automation operate at scale across diverse organizations, (2) how does tuning the risk threshold affect the trade-off between automation yield and safety, and (3) to what extent does automated review reduce end-to-end latency for AI-generated changes? We deployed RADAR (Risk Aware Diff Auto Review), a multi-stage funnel that classifies each diff by authorship and source type, applies eligibility gates, static heuristics, a machine-learned Diff Risk Score, LLM-based Automated Code Review, and deterministic validation before landing qualifying changes. We evaluate RADAR through telemetry covering 535K+ RADAR-reviewed diffs, observational before-after comparisons for policy changes, and difference-in-differences analysis of efficiency outcomes. RADAR has reviewed 535K+ diffs and landed 331K+. Relaxing the Diff Risk Score threshold from the 25th to the 50th percentile increased the approve rate to 60.31%. The revert rate for RADAR-reviewed diffs is 1/3 that of non-RADAR diffs, and the Production Incident rate is 1/50 that of non-RADAR diffs. RADAR reduces median time to close by over 330% and median diff review wall time by 35%. Risk-aware layered automation can materially reduce review bottlenecks created by AI-driven code growth without compromising production safety.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-28T16:44:07Z</published>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Chris Adams</name>
+    </author>
+    <author>
+      <name>Arjun Singh Banga</name>
+    </author>
+    <author>
+      <name>Parveen Bansal</name>
+    </author>
+    <author>
+      <name>Souvik Bhattacharya</name>
+    </author>
+    <author>
+      <name>Payal Bhuptani</name>
+    </author>
+    <author>
+      <name>Rujin Cao</name>
+    </author>
+    <author>
+      <name>Pedro Canahuati</name>
+    </author>
+    <author>
+      <name>Nate Cook</name>
+    </author>
+    <author>
+      <name>Brian Ellis</name>
+    </author>
+    <author>
+      <name>Prabhakar Goyal</name>
+    </author>
+    <author>
+      <name>Gurinder Grewal</name>
+    </author>
+    <author>
+      <name>Tianyu He</name>
+    </author>
+    <author>
+      <name>Matt Labunka</name>
+    </author>
+    <author>
+      <name>Alex Manners</name>
+    </author>
+    <author>
+      <name>David Molnar</name>
+    </author>
+    <author>
+      <name>Ging Cee Ng</name>
+    </author>
+    <author>
+      <name>Vishal Parekh</name>
+    </author>
+    <author>
+      <name>Jiefu Pei</name>
+    </author>
+    <author>
+      <name>Frederic Sagnes</name>
+    </author>
+    <author>
+      <name>James Saindon</name>
+    </author>
+    <author>
+      <name>Will Shackleton</name>
+    </author>
+    <author>
+      <name>Sid Sidhu</name>
+    </author>
+    <author>
+      <name>Gursharan Singh</name>
+    </author>
+    <author>
+      <name>Karthik Chengayan Sridhar</name>
+    </author>
+    <author>
+      <name>Matt Steiner</name>
+    </author>
+    <author>
+      <name>Pratibha Udmalpet</name>
+    </author>
+    <author>
+      <name>Sean Xia</name>
+    </author>
+    <author>
+      <name>Stacey Yan</name>
+    </author>
+    <author>
+      <name>Audris Mockus</name>
+    </author>
+    <author>
+      <name>Peter Rigby</name>
+    </author>
+    <author>
+      <name>Nachiappan Nagappan</name>
+    </author>
+  </entry>
+</feed>

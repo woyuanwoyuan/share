@@ -51,6 +51,31 @@
 - **工具选型注意**：jqwik 1.10.0 起带 Anti-AI Usage Clause；Spring Cloud Contract 2026-07 迁出 Spring；若干工具为 AGPL 或分析器非开源许可，需法务评估。
 - **可能的后续**（未经指示不主动做）：确认 12 项开工前事项后排期细化；转 Word/PPT/HTML 汇报版。
 
+## 5.3 落地实施工程设计（2026-12-28 启动并完成）
+
+- **用户指令**：方案不能只停在方向，要给出具体可落地的措施和工具设计。
+- **产出**：`落地实施设计总览.md`（入口文档：36 项措施总表、实施顺序、16 项口径裁决、第一周 10 件事、待确认汇总）；分线 `impl-2027/01-platform-gates.md`（路径分类器、门禁引擎、证据账本）、`02-dev-measures.md`、`03-test-measures.md`、`04-req-design-measures.md`、`05-org-metrics-ops.md`；共 123 个配置/代码样例，约 234 人日（估计）。
+- **已知状态**：五份分线稿之间存在口径差异（表名、规则 ID、包名、阈值等），裁决写在总览第 3 章，**分线稿本身尚未按裁决修订**；代码与 SQL 只做过语法级校验，未实际运行。
+- **口径要点**：证据账本表结构以 IM-01 为准；目录 ID 用 `REQ/DSN/DEV/TST-NN`；包名统一 `com.mm`；需求 ID 格式 `REQ-P2P-2027-014`；Pact-JVM 4.7.7；jqwik 钉住 1.9.3；PostgreSQL 16+。
+- **相关的其他文档**：`大厂质量看护体系思路对标.md`、`MobileMoney钱包质量看护体系总体方案.md`、`MobileMoney钱包质量看护体系方案与大厂对标.pptx`（18 页）。
+
+## 5.5 三套并行分析与统一索引（2026-12-28）
+
+- **统一入口**：`文档索引.md`（根目录）。第 6 节是“设计主题 → 先查哪套来源”的统一查阅入口；第 7 节是三套来源的 12 条关键分歧及处理。
+- **三套来源**：主会话文档（最完整）；`claude/`（独立复核，摘要见 `claude/分析摘要.md`，强项是落盘的监管与工程原文、肯尼亚现行法条、不变量形式化、许可证红线）；`workbuddy/`（摘要见 `workbuddy/分析摘要.md`，强项是资金核对、七阶段出口判据、近 60 个开源仓库；其“未找到出处”类结论不可靠）。
+- **因对照而修正的事实**：Anthropic 博文原文为“尚无自动收紧审批的熔断器，工程师希望先有”——钱包方案里的自动降级熔断属自建，不能写成借鉴 Anthropic。
+- **待用户裁决**：首个试点局点（中等局点 vs M-Pesa 先行；`claude/` 刷新后的草稿与主会话一致，均为中等局点先行）。**待法务确认**：肯尼亚支付数据是否须本地存储；bk-ci 与 Tencent/CodeAnalysis 许可证。
+- **GSMA 认证主体（需在本会话向用户确认一次）**：`claude/mm-fence/00-lead-verified-facts.md` 第 12 节记录“用户 2026-12-28 确认：MobileMoney Fintech 是我方项目”，并据此把 GSMA 移动货币认证当作我方义务、核实了 21 个条款号。本会话没有收到这项确认；GSMA 认证名单中该主体所附网址为 MTN 加纳 MoMo 页面。确认前，主会话文档保持条件式表述。
+- **`claude/` 目录的进展（19:15 刷新）**：已进入整合阶段——有 README、报告骨架、5 份分章草稿、整合检查清单；最终整合报告尚未生成。其 README 计划把整合报告命名为 `MobileMoney钱包质量围栏体系预研报告.md`，与主会话根目录文件同名，有覆盖风险。
+- **编号约定**：不变量以主会话 I-01～I-18 为准，`claude/` 的 INV-xx 编号不混用。
+
+## 5.4 大厂开源质量看护实现分析（2026-12-28 完成）
+
+- **文档**：`大厂开源质量看护实现与引入分析.md`。
+- **结论**：大厂的质量看护平台本身基本未开源（腾讯 Harness、字节 TestGPT-Server、Google Tricorder、Meta RADAR 等只有公开描述）；可引入的是组件级开源：阿里 open-code-review、Anthropic claude-code-action 与 security-review、Google error-prone 与 osv-scanner、OpenAI codex-action、Chaos Mesh / ChaosBlade、Sentinel、Meta Infer。
+- **自建部分**：路径分类器、门禁引擎、证据账本、分支保护规则、需求门禁、不变量断言库没有大厂开源替代，按 impl-2027 设计自建。
+- **事实更新**：阿里 HiClaw 已更名为 `agentscope-ai/AgentTeams`；腾讯云代码分析开源为 `Tencent/CodeAnalysis`（许可证待核实）；三个 AI 评审 Action 只支持 GitHub Actions，选 GitLab 时需改用 CLI。
+
 ## 5.1 MobileMoney 钱包系统质量围栏体系预研（2026-12-28 启动）
 
 - **目标**：在已认可的公式与框架下，结合国内外大厂实践，形成一份面向 MobileMoney 钱包（ToB 多局点交付、最大局点肯尼亚 M-Pesa）的端到端质量围栏体系预研报告。
