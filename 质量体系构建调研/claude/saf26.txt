@@ -1,0 +1,1881 @@
+URL:   https://www.safaricom.co.ke/images/Downloads/FY26-Earnings-Booklet-2026-7th-May-2026.pdf
+PAGES: 46   BYTES: 5964956
+------------------------------------------------------------------------
+CHARS: 100901
+===== page 1 =====
+SAFARICOM PLC
+RESULTS 
+BOOKLET
+AUDITED RESULTS FOR THE YEAR ENDED 
+31 MARCH 2026
+===== page 2 =====
+SAFARICOM PLC RESULTS BOOKLET
+2
+Contents
+1. KEY PERFORMANCE INDICATORS
+a. Safaricom Group                                                                              11
+b. Safaricom Kenya                                                                              12
+c. Safaricom Telecommunications Ethiopia (STE)                              13
+2.  FINANCIAL STATEMENTS
+a. Consolidated statement of comprehensive income                     14
+b. Consolidated statement of financial position                                15
+c. Consolidated Statement of changes in Equity                              16
+d. Consolidated Statement of cash flows                                          19
+e. Income Statement for Safaricom Group, Kenya and Ethiopia      20
+04
+KEY HIGHLIGHTS
+DR. PETER NDEGWA, 
+GROUP CEO’S 
+MESSAGE
+05
+ 08
+DILIP PAL, 
+GROUP CFIO’S 
+MESSAGE
+===== page 3 =====
+SAFARICOM PLC RESULTS BOOKLET
+3
+3. SUPPLEMENTARY INFORMATION
+ A. Accounting Policies 21
+  a) Basis of preparation 21
+  b) Measurement basis 21
+  c) Translation of foreign operations 21
+ B. Safaricom Group 21
+  a. Connectivity Revenue 21
+  b. Fixed Service and IoT Revenue 22
+  c. Direct Costs 22
+  d. Other Operating Expenses 22
+  e. Net Debt 23
+  f. Normalised growth 23
+ C. Safaricom Kenya 23
+  a. Direct Costs 23
+  b. Other Operating Expenses 24
+  c. Free cash flow 24
+  d. Finance Income & Cost 25
+ 
+D. Safaricom Telecommunications  
+  Ethiopia (STE) Plc 25
+  a. Revenue (KShs & ETB)  25
+  b. Direct Costs (KShs & ETB) 26
+  c. Other Operating Expenses   
+   (KShs & ETB) 26
+  d. Safaricom Ethiopia Consolidated   
+   summarised statement  
+   of financial position 27
+  e. Funding of Safaricom Ethiopia 27
+  f. Safaricom Ethiopia 
+   Shareholding Update 27
+  g. Ethiopia’s hyperinflationary 
+   status and exit from IAS 29 28
+4. ADDITIONAL DISCLOSURES ON SAFARICOM KENYA PERFORMANCE
+ A. Financial Services/M-PESA 29
+  a) M-PESA Revenue, Values And Volumes 29
+  b) Business Payments 31
+  c) Financial Services 32
+  d) Global Payments 33 
+ B. Connectivity Business 34
+ C. Fixed Service & IoT 35
+5. APPENDIX 
+40
+6. GLOSSARY
+a. Consolidated statement of comprehensive income 
+  –  Safaricom Group                                                            36
+b. Statement of consolidated 
+ – Safaricom Telecommunications 
+  Ethiopia (STE) Plc (in KShs & ETB)                                     37 & 38
+c. Our Group Structure                                                                 39
+===== page 4 =====
+SAFARICOM PLC RESULTS BOOKLET
+4
+SAFARICOM PLC AUDITED RESULTS FOR THE YEAR ENDED 31 MARCH 2026
+Key Highlights
+Service revenue grew  
+10.0% YoY to KShs 400.79Bn.
+Service revenue grew  
+11.5% YoY to KShs 414.14Bn.
+Connectivity revenue grew 
+6.9% to KShs 197.87Bn.
+Connectivity revenue grew 
+9.8% to KShs 211.39Bn.
+Fixed Service and IoT Revenue grew 
+12.2% YoY to KShs 20.20Bn.
+M-PESA revenue grew  
+13.4% YoY to KShs 182.73Bn.
+EBIT grew 
+15.3% to KShs 182.30Bn.
+One-month Active ARPU grew  
+1.3% to KShs 864.95
+Net Income grew 
+24.7% to KShs 119.10Bn.
+Operating Free Cash Flow rose by  
+16.7% to KShs 173.65Bn.
+One-month active customers grew 
+14.2% YoY to 50.66Mn.
+One-month Active Customers grew 
+7.6% YoY to 39.92Mn.
+One-month Active M-PESA Customers 
+grew 14.5% YoY to 40.99Mn.
+Safaricom Kenya Performance
+Safaricom Group Performance*
+Three-month active customers grew 
+25.4% YoY to 71.56Mn
+Fixed service and IoT revenue grew 
+12.8% YoY to KShs 20.01Bn.
+M-PESA revenue grew 
+13.4% YoY to KShs 182.74Bn.
+Safaricom Telecommunications Ethiopia (STE) Performance*
+Service revenue 
+grew
+86.6% YoY to 
+KShs 14.08Bn.
+Mobile incoming 
+revenue grew 
+94.8% YoY to 
+KShs 0.71Bn.
+Voice revenue grew  
+156.3% YoY to 
+KShs 3.01Bn.
+Messaging revenue 
+grew 106.6% YoY to 
+KShs 0.17Bn.
+Mobile data 
+revenue grew 
+69.0% YoY to 
+KShs 9.56Bn.
+Three-month active 
+customers grew  
+54.2% to 
+13.63Mn 
+One-month active 
+customers grew 
+48.3% to 10.75Mn
+M-PESA  
+revenue grew 
+15.2% YoY to 
+KShs 0.01Bn
+Fixed service & 
+IoT revenue grew 
+220.4% to 
+KShs 0.20Bn
+*STE & Group YoY numbers includes IAS 29 impact
+===== page 5 =====
+SAFARICOM PLC RESULTS BOOKLET
+5
+Peter Ndegwa, 
+Safaricom PLC 
+CEO commented 
+Overview 
+Financial Year 26 was a landmark year for Safaricom. Beyond delivering 
+strong commercial performance, the year carried deep symbolic and strategic 
+significance, marking 25 years of how our network, platforms, products and 
+services have transformed lives and continue to improve everyday life for 
+millions of Kenyans.
+Through nationwide celebrations, grassroots engagements and community 
+initiatives, we connected directly with Kenyans from all walks of life. 
+These engagements directly shaped improvements in network experience, 
+customer care, platform innovation and affordability, ensuring that the value 
+we create is felt widely across our ecosystem.
+We remain deeply grateful to our customers, partners and communities who 
+co created impact with us, not just by using our services, but by helping us 
+shape solutions that reflect real needs. Their voices reaffirmed our purpose of Transforming Lives and strengthened our responsibility 
+to serve Kenya as its most trusted technology and financial services partner.
+Purpose Driven Foundation Initiatives & ESG
+Through the Safaricom and M-PESA Foundations, we advanced digital inclusion, financial empowerment and youth opportunity, 
+underpinned by a strong sustainability agenda. The launch of Citizens of the Future, our flagship education programme, expanded 
+access to quality learning, digital tools and safe learning environments, creating long term opportunity for learners, teachers 
+and communities nationwide. In health, maternal and childcare improved through Uzazi Salama, while free medical camps and 
+telemedicine expanded access to quality care. Economic empowerment advanced through Wezesha Agri and Wezesha Mama, 
+supporting youth and women with skills training, grants and digital tools. These initiatives reflect our inclusive approach to innovation, 
+anchored in partnerships, purpose led brand storytelling and measurable national impact, while reinforcing Safaricom’s role as a 
+catalyst for sustainable social and economic progress.
+Operating Environment
+Safaricom continues to operate in a highly regulated environment, with evolving oversight across telecommunications, financial 
+services, data protection, and digital platforms. FY26 benefitted from a stable and more predictable macroeconomic environment 
+that enabled consistent execution and forward planning.  In Kenya, inflation remained below 5% and GDP growth averaged around 
+5%. The Kenyan shilling held stable for most of the year, supporting business confidence and consumer spending.
+For customers, this translated into continued access to affordable connectivity and financial services during a period of high living 
+costs.
+Safaricom Ethiopia
+Our purpose in Ethiopia remains to transform lives for a digital future and our vision is to establish an innovative brand loved by our 
+customers. We are building a world-class network focused on earning customer loyalty and are experimenting/learning from the
+===== page 6 =====
+SAFARICOM PLC RESULTS BOOKLET
+6
+lessons and the challenges as the business evolves, to create a digital future for our customers guided by strong values in customer 
+obsession, trust and respect, speed and innovation and compliance & integrity.  Our brand has been established as a data network 
+and our customers appreciate the superior customer experience we offer, reliable connectivity & speeds, as well as secure access 
+to the fastest data network in Ethiopia. 
+In Ethiopia, the operating environment remained stable, with GDP expanding 9.2% (2024/25) and inflation easing into single digits, 
+driven by declining food inflation. This marked the lowest inflation levels since 2018 and reinforced the National Bank of Ethiopia’s 
+achievement of its single digit inflation objective. ETB continued to depreciate against both the dollar and the Euro, with the second 
+half of the year remaining stable compared to the first half. Industry-led regulations to build a sustainable industry on Reference 
+Infrastructure Sharing Offer (RISO) and guidelines on cost of service for voice and mobile data, provided improved pricing clarity and 
+predictability in operating conditions. The combination of macro stability, ongoing regulatory driven policy changes, and disciplined 
+internal execution enabled the business to maintain momentum across our key segments.
+Customer growth remained strong, underpinned by rising usage and increasing customer density, while network investment focused 
+on optimising capacity and sweating existing assets in priority regions rather than aggressive footprint expansion. The business 
+implemented price adjustments in December 2025 across key products, with further gradual adjustments expected as part of the 
+phased implementation of the regulator mandated cost of service for voice and data. These pricing actions are supporting revenue 
+repair while maintaining affordability in a market that continues to have among the lowest telecom prices in Africa, despite sustained 
+inflationary pressures.
+Key Business Updates
+We successfully returned to the domestic bond market for the first time in over a decade, securing capital at competitive rates. 
+The strong investor appetite reflected confidence in Safaricom’s fundamentals, balance sheet strength, and long-term strategy. 
+Together with our Sustainability Linked Loan, this funding further aligns our capital structure with our sustainability commitments, 
+linking financing terms to measurable progress in carbon reduction, digital inclusion, and social impact.
+Across FY26, we maintained sharp focus on delivering scalable technology platforms that meet the evolving needs of our customers. 
+In Kenya, continued expansion of 4G+ adoption supported broadband usage and digital content growth. In Ethiopia, we sustained 
+rollout in priority towns and strengthened distribution to enhance availability and customer experience. The successful rollout of 
+Fintech 2.0 enhanced stability, capacity and fraud controls, materially improving resilience while unlocking new customer and 
+merchant experiences. This upgrade lays the foundation for platform monetisation and advanced capabilities, including AI driven 
+reconciliation and ecosystem services. The launch of Ziidi Trader marked an important milestone, broadening access to capital 
+markets and demonstrating early traction as a new driver of financial deepening and inclusion. We implemented data minimization to 
+person-to-person transactions, with recipients only seeing two names and a masked number. This reflects our ongoing commitment 
+to embedding privacy across our financial ecosystem.
+Vision 2030
+FY26 marked meaningful progress in advancing our Vision 2030- To become Africa’s leading purpose-led technology company, 
+reaffirming our commitment to transforming lives and becoming a technology company that delivers inclusive digital and financial 
+solutions across our markets. This progress was underpinned by the continued strength of our Kenya business and the steady scale 
+up of Safaricom Ethiopia, despite a more complex operating environment.
+===== page 7 =====
+SAFARICOM PLC RESULTS BOOKLET
+7
+Our ambition remains centred on delivering personalised, value adding services to our customers, while partnering with the public 
+sector and stakeholders to accelerate digitisation. Connectivity and mobile financial services continue to form the backbone of this 
+transformation. Through disciplined execution and sustained investment, we are strengthening the foundations for long term growth, 
+expanding digital inclusion, and unlocking new opportunities for individuals, businesses, and communities across the Group.
+Dividends
+During the year, an interim dividend of KShs 0.85 per ordinary share (2025: KShs 0.55) amounting to KShs 34.06Bn (2025: KShs 
+22.04Bn) was declared and paid. The directors have proposed a final dividend in respect of the year ended 31 March 2026 of KShs 
+1.15 per ordinary share (2025: KShs 0.65) amounting to a total of KShs 46.08Bn (2025: KShs 26.04Bn) to be approved at the Annual 
+general meeting (AGM) to be held on 31 July 2026. This brings the total dividend for the year to KShs 80.13Bn (2025: KShs 48.08Bn) 
+which represents KShs 2.00 per share in respect of the year ended 31 March 2026 (2025: KShs 1.20 per share). The final dividend wil 
+be payable on or about 4 September 2026 to the shareholders on the Register of Members as at the close of business on 4 August 
+2026. 
+ 
+FY27 Guidance
+Safaricom delivered a resilient performance in FY26 against a backdrop of continued macroeconomic pressure and heightened 
+geopolitical disruption affecting supply chains and energy costs. Despite these headwinds, the Group sustained strong commercial 
+momentum across both Kenya and Ethiopia, reflecting disciplined execution and reinforcing confidence in our strategic direction.
+FY26 marked the first full year of execution under Vision 2030, our ambition to become Africa’s leading purpose-led technology 
+company. This strategy is anchored in customer-centric innovation, leveraging technology to deliver relevant, impactful solutions that 
+deepen engagement, drive inclusion and create long-term value.
+In Kenya, we maintained robust performance across our core businesses, supported by strong customer activity, continued innovation 
+and resilient execution. We focused on protecting affordability while competing on value and experience, enabling us to defend 
+market leadership and deliver high-quality earnings. Our Enterprise and Digital businesses continued to scale, reflecting rising 
+demand for connectivity, cloud, fintech and integrated digital solutions. In Ethiopia, we progressed from market entry to early scale. 
+The successful launch of M-PESA, expanding network coverage and improving regulatory clarity represent important milestones 
+as the market normalises. We remain focused on disciplined investment and commercial scaling as Ethiopia transitions toward 
+becoming a sustainable second growth engine for the Group. Collectively, these outcomes underscore our commitment to protecting 
+shareholder value, strengthening business resilience and positioning the Group for sustainable long-term growth. 
+In FY27 we expect Group EBIT of KShs 180–187 billion and Group Capex of KShs 64–70 billion. Kenya EBIT is expected to be KShs 
+195–199 billion, with Ethiopia delivering an EBIT loss of KShs 12–15 billion as we continue to reduce startup losses. Kenya Capex 
+is expected to be KShs 58–61 billion, with KShs 6–9 billion in Ethiopia. FY27 guidance numbers exclude IAS 29 impact. We remain 
+confident in our ability to deliver on our strategic priorities, navigate near-term volatility and continue building a resilient, future-ready 
+organisation well positioned to capture long-term opportunities.
+Looking Ahead
+In FY27, we will accelerate growth by deepening customer value through more personalised, affordable, and integrated propositions, 
+while scaling M PESA’s next frontier across merchant solutions, credit, savings, insurance, wealth, and cross border payments. We will 
+also advance AI driven customer experience, network optimisation, and productivity across the business, strengthening our digital 
+capabilities. At the same time, we will grow Safaricom Ethiopia sustainably as mobile financial services unlock new revenue pools, 
+while reinforcing our sustainability, climate, and digital inclusion commitments.
+===== page 8 =====
+SAFARICOM PLC RESULTS BOOKLET
+8
+Business Review – Group
+We are pleased to report a strong performance for FY26, reflecting the Group’s 
+resilience and strategic focus amidst a dynamic operating environment. Group 
+Service Revenue grew by 11.5% YoY to KShs 414.1Bn, driven by double digit growth 
+in Kenya and accelerated growth in Ethiopia. Profitability improved in line with 
+revenue growth, supported by disciplined cost management and operational 
+efficiencies, enabling strong cash generation to support ongoing investment 
+and shareholder returns. Our customer base also expanded significantly, with 
+total Group three-month active customers rising by 25.4% to 71.56Mn, and one 
+month active customers increasing by 14.2% to 50.66Mn.
+In Kenya, the macroeconomic environment remained stable and supportive, with inflation contained below 5%, while GDP grew by 
+4.6% (2025), and the Kenyan shilling broadly stable at approximately 129/USD. This stability continued to support customer usage, 
+affordability and overall investor confidence. Against this backdrop, Safaricom Kenya sustained its market leadership, maintaining a 
+66.8% GSM customer market share as at December 2025, according to the Communications Authority of Kenya.
+In Ethiopia, inflation eased to single digit, 9.4% as at March 2026. However, the Birr depreciated by 23.7% against the US Dollar 
+in FY26 to 154.96 as at 31 March 2026 while it weakened by 39.6% to 180.96 against the Euro in the same period. This FX impact 
+has been reflected in our consolidated financial statements. Ethiopia is moving into a more stable, scaling business phase, clearer 
+regulation (cost of service pricing, Reference Interconnection Offer (RIO)/ Reference Infrastructure Sharing Offer (RISO) approvals), 
+improved security, rising customers, and early signs that revenue per user is getting healthier relative to costs.
+Business Review – Kenya
+1. Financial Services/M-PESA
+M-PESA delivered another strong performance, with revenue growing by 13.4% YoY to KShs 182.7Bn, driven by growth in both 
+customer numbers and usage. The number of one-month active customers grew by 14.5% YoY to 40.99Mn. Transactional momentum 
+remained robust, reflected by value growth of 8.9% to KShs 41.68Trn and volume growth of 25.1% to 46.41Bn, while chargeable 
+transactions recorded even stronger expansion, with values up 17.0% and volumes increasing by 27.6%, reinforcing the resilience and 
+depth of the M-PESA ecosystem. Chargeable transactions per active one-month customer rose by 11.5% YoY to 42.27.
+The merchant base expanded by 71.0% to 3.1Mn, driven mainly by Pochi, which grew by 81.5% to 2.1Mn, while Lipa Na M-PESA 
+merchants increased by 54.2% to 1.0Mn. Wealth management also gained traction, with AUM more than doubling to KShs 21.0Bn, driven 
+by Ziidi’s strong uptake with AUM growing >100% to KShs 18.7Bn. During the year, we launched Ziidi Trader, enabling customers to 
+seamlessly trade listed securities directly from their mobile phones. The platform expands M-PESA’s Wealth Management proposition 
+beyond savings into active investing, supporting broader retail participation in capital markets. M-PESA now contributes 45.6% of 
+total service revenue in Kenya from 44.2% in FY25.
+2. Connectivity Business
+The Connectivity Business delivered steady growth, with revenue increasing 6.9% YoY to KShs 197.9Bn, accounting for 49.4% of 
+Dilip Pal, 
+Safaricom PLC CFIO 
+commented:
+===== page 9 =====
+SAFARICOM PLC RESULTS BOOKLET
+9
+service revenue in Kenya, compared to 50.8% in the prior year. Mobile Data became the largest contributor to connectivity revenue, 
+representing 42.1%, overtaking Voice at 41.3%, underscoring the continued shift in customer usage patterns. Messaging revenue 
+declined by 11.8% YoY, driven by structural changes in customer behaviour as usage continues to migrate toward IP based and over 
+the top messaging platforms, in line with global industry trends. Mobile incoming revenue grew by 15.5% YoY to KShs 9.1Bn, while 
+content revenue increased marginally by 0.5% YoY to KShs 2.4Bn.
+ Mobile Data
+Mobile Data recorded strong performance, with revenue increasing 14.4% YoY to KShs 83.35Bn, supported by continued customer 
+growth, increased usage and device penetration. One month active mobile data customers grew 11.2% YoY to 34.13Mn, while customers 
+consuming more than 1GB per month increased 22.4% to 14.52Mn, signalling stronger engagement. Average data consumption per
+chargeable subscriber rose 16.6% YoY to 4.92GBs, while ARPU increased 2.6% YoY to KShs 274.00. We continue to enhance 
+affordability through our targeted CVM initiatives. Rate per MB declining 12.1% YoY to 5.44 cents.
+Growth was further underpinned by enhanced device penetration. The number of smartphones in our network grew 21.2% to 
+33.16Mn, expanding the addressable market for digital services. The migration toward higher capacity devices continued, with active 
+4G+ devices growing 31.8% to 30.78Mn, driven by 4G growth of 30.6% to 29.15Mn and 5G growth of 55.5% to 1.64Mn, supporting 
+sustained growth in data consumption. Mobile Data now contributes 20.8% of total service revenue in Kenya, reinforcing its role as a 
+core revenue growth pillar within the Connectivity portfolio.
+ Voice and Messaging
+Voice revenue grew 1.3% YoY to KShs 81.82Bn, supported by higher usage and a growth in customer base. Minutes of use (MOU) 
+per subscriber increased 5.4% YoY to 211.61 minutes, while one month active voice customers grew 4.7% YoY to 31.55Mn, reflecting 
+sustained engagement. This growth was partly offset by yield pressure, with the outgoing rate per minute declining 8.5% YoY to KShs 
+1.02, driven by targeted commercial offers focused on enhancing affordability and stimulating usage.
+Messaging revenue declined 11.8% YoY to KShs 11.0Bn, as messages per subscriber fell 24.0% YoY to 121.45. The decline was partially 
+mitigated by growth in the customer base, with one month active messaging customers increasing 24.7% YoY to 26.24Mn.
+3. Fixed Service & IoT
+Fixed Services and IoT revenue grew 12.2% to KShs 20.20Bn, driven by increased connections and a strengthened value proposition. 
+Growth was supported by a diversified portfolio across FTTH (Fiber to the Home), FTTB (Fiber to the Business), wholesale, and IoT 
+solutions. Fixed service and wholesale transit revenue rose by 11.7% YoY to KShs 19.07Bn, supported by strong growth in Consumer 
+revenue, which increased by 19.5% YoY to KShs 9.03Bn, and a 5.5% YoY uplift in Enterprise fixed revenue to KShs 10.04Bn. IoT 
+revenue rose by 20.8% to KShs 1.13Bn.
+Fixed connectivity continued to scale strongly, with FTTH customers increasing 35.0% YoY to 407.08k, driven by expanded fibre 
+coverage and growing demand for high speed internet. Network expansion remained robust, with homes connected growing 45.9% 
+YoY to 739.38k (532.97k six months active) and homes passed increasing 16.2% YoY to 807.02k. Enterprise fixed customers grew 19.7% 
+YoY to 83.61k, reflecting sustained uptake among SMEs and corporates seeking reliable connectivity solutions. Overall connection 
+growth was significantly supported by 5G Fixed Wireless Access (FWA), which contributed 52.3% of total connection growth, with 
+FWA customers increasing 53.0% YoY to 132.06k, while fibre customers grew 25.8% YoY to 358.64k.
+===== page 10 =====
+SAFARICOM PLC RESULTS BOOKLET
+10
+ Profitability
+Earnings Before Interest Tax, Depreciation and Amortisation (EBITDA) rose by 13.7% YoY to KShs 233.89Bn while Earnings Before 
+Interest Tax (EBIT) grew by 15.3% YoY to KShs 182.30Bn during the period. 
+Net income increased by 24.7% YoY to KShs 119.10Bn, underpinned by strong contributions from M-PESA and Mobile Data. Performance 
+was supported by continued expansion in the customer base, higher usage levels and effective monetisation.
+Business Review – Ethiopia 
+ Service Revenue
+Service revenue recorded a strong growth of 58.3% YoY to KShs 14.08Bn, driven by customer growth across all revenue lines, as well 
+as increased adoption and deeper market penetration. The revenue mix continued to evolve, with voice contribution rising to 21.4% 
+of total service revenue, up from 15.1% in FY25, reflecting accelerating traction in voice services. Mobile Data remained the dominant 
+revenue stream, accounting for 67.9% of total service revenue, compared to 75.4% in FY25, underscoring sustained demand while 
+indicating a progressively more balanced revenue structure as the business scales.
+Mobile incoming revenues contributed 5.1%, with the remaining 5.6% derived from Messaging, M-PESA and Fixed Services, supporting 
+further diversification of revenue sources. Overall, Ethiopia contributed 12.5% to total Group service revenue growth, highlighting its 
+growing strategic importance within the Group’s medium term growth portfolio. Customer momentum remained strong, with 90 
+day active customers surging 54.2% YoY to 13.63Mn, while one month active customers increased 48.3% YoY to 10.75Mn, reflecting 
+accelerating adoption and deepening engagement across the market.
+ Voice and Messaging 
+Voice revenue surged by 123.9% YoY to KShs 3.01Bn, driven by sustained growth in the customer base and rising usage levels. One 
+month active voice customers increased by 39.6% YoY to 8.50Mn, while 90 day active voice customers grew by 42.3% YoY to 11.13Mn, 
+reflecting broad based adoption and deepening engagement. Usage trends remained positive, with outgoing minutes of use per 
+subscriber increasing 13.6% YoY to 144.64, supported by improved monetisation, as ARPU increased 21.2% YoY to KShs 34.46.
+Messaging revenue rose strongly by 82.3% YoY to KShs 169.38Mn, driven by growth in customers and higher usage intensity. One 
+month active SMS customers grew 22.1% YoY to 3.64Mn, while 90 day active SMS customers increased 27.7% YoY to 6.17Mn, signalling 
+expanding reach across the customer base. Usage also strengthened, with SMS usage per subscriber rising 38.4% YoY to 24.73.
+ Mobile Data 
+Mobile Data revenue grew by 42.5% YoY to KShs 9.56Bn, driven by rapid customer acquisition and sustained increase in usage. One 
+month active mobile data customer base expanded by 48.5% YoY to 7.84Mn, while 90 day active data customers increased by 46.3% 
+YoY to 10.40Mn, reflecting accelerating adoption and deepening customer engagement. Usage remained resilient, with average data 
+consumption per subscriber rising 6.8% YoY to 6.90GB, supported by improved affordability and expanding network availability.
+Overall, Mobile Data accounted for 67.9% of total service revenue in Ethiopia, reaffirming its position as the primary revenue driver 
+while supporting the broader scaling of the business. Performance was supported by targeted Customer Value Management (CVM) 
+initiatives, which enabled more personalised bundles and sustained customer engagement. These initiatives, alongside expanding 
+network coverage and improved service quality, supported broader access, higher usage intensity and a more sustainable, diversified 
+revenue base as the business continues to mature.
+ Fixed service and Wholesale transit 
+Fixed service and wholesale transit revenue rose by 185.6% YoY to KShs 200.90Mn, supported by increased connections. 
+Year-on-Year growth rates for Safaricom Ethiopia are calculated excluding IAS 29 Impact.
+Detailed financials for the Group including separate disclosures of our Kenya and Ethiopia business operations are included in this booklet for your 
+review.
+===== page 11 =====
+SAFARICOM PLC RESULTS BOOKLET
+11
+Key Performance Indicators FY26 FY25 % Change
+90-day total active customers (Mn)  71.56  57.08 25.4%
+One month active customers (Mn)  50.66  44.36 14.2%
+Connectivity KPIs
+One month active customers (Mn)  50.15  43.92 14.2%
+     One month active voice customers (Mn)  40.05  36.21 10.6%
+     One month active Messaging customers (Mn)  29.88  24.03 24.3%
+     One month active mobile data customers (Mn)  41.97  35.97 16.7%
+M-PESA
+Number of M-PESA agents  333,339  304,214 9.6%
+Merchants (Mn)  3.20  1.86 72.0%
+     Lipa na M-PESA active merchants (k)  1,112.25  709.76 56.7%
+     Number of Pochi tills (k)  2,086.46  1,149.59 81.5%
+One month active M-PESA customers (Mn)  43.69  37.03 18.0%
+Chargeable Transaction per One Month active Customers  40.43  37.26 8.5%
+Mobile Data
+Distinct Bundle Users (Mn)  24.90  19.78 25.9%
+One month active chargeable mobile data customers (Mn)  34.78  27.90 24.7%
+Data customers using >1GB (Mn) 17.31 16.31 7.3%
+Usage per chargeable mobile data subscriber (MBs)  5,452.73  4,630.73 17.8%
+Fixed Service
+FTTH Home Customers  407,080  301,451 35.0%
+Homes passed  807,016  694,289 16.2%
+Activity rate (active customers/homes connected) 91.6% 73.0% 18.6ppt
+Fixed Enterprise customers 84,014 70,777 18.7%
+Base Stations
+2G base stations 11,044 9,934 8.1%
+3G base stations 11,040 9,931 8.1%
+4G base stations  11,080  10,078 9.9%
+5G base stations 1,901 1,724 10.3%
+1.  KEY PERFORMANCE INDICATORS 
+a. Safaricom Group
+===== page 12 =====
+SAFARICOM PLC RESULTS BOOKLET
+12
+Key Performance Indicators FY26 FY25 % Change
+90-day total active customers (Mn)  57.93  48.24 20.1%
+90-day active total customer ARPU1  640.75  659.97 (2.9%)
+One month active customers (Mn)  39.92  37.11 7.6%
+One month active customer ARPU1  864.95  854.11 1.3%
+Churn (%) 24.54% 28.43% 3.9ppt
+Connectivity KPIs
+One month active customers (Mn)  39.52  36.74 7.6%
+     One month active voice customers (Mn)  31.55  30.12 4.7%
+     One month active Messaging customers (Mn)  26.24  21.05 24.7%
+     One month active mobile data customers (Mn)  34.13  30.69 11.2%
+One month active customer ARPU1  431.33 438.52 (1.6%)
+     One month active voice customer ARPU1  222.77  233.73 (4.7%)
+     One month active Messaging customer ARPU1  34.03  43.75 (22.2%)
+     One month active chargeable mobile data ARPU1  274.00  267.11 2.6%
+M-PESA
+Number of M-PESA agents  333,011  298,890 11.4%
+Merchants (Mn)  3.13  1.83 71.0%
+     Lipa na M-PESA active merchants (Mn)  1.04  0.68 54.2%
+     Number of Pochi tills (Mn)  2.09 1.15 81.5%
+One month active M-PESA customers (Mn)  40.99  35.82 14.5%
+One month active M-PESA ARPU1  391.04  395.22 (1.1%)
+Chargeable Transactions per one month active customers  42.27  37.92 11.5%
+Merchant overdraft customers  41,033  45,150 (9.1%)
+M-PESA Visa Card Active Customers  316,477  195,196 62.1%
+Wealth Management Assets Under Management (AUM) (KShs Bn)2  20.98  9.60 >100.0%
+Value transacted (KShs Trn)3 41.68 38.27 8.9%
+Volume transacted (Bn)3  46.41 37.10 25.1%
+Mobile Data
+Distinct Bundle Users (Mn)  24.90  19.78 25.9%
+One month active chargeable mobile data customers (Mn)  26.94  22.62 19.1%
+4G Handsets  29.15  22.31 30.7%
+Data customers using >1GB (Mn)  14.52 11.86 22.4%
+Usage per chargeable mobile data subscriber (MBs)  5,037.13  4,318.34 16.6%
+Fixed Service
+FTTH Home Customers  407,080  301,451 35.0%
+FTTH ARPU1 2,297 2,355 (2.5%)
+Homes passed  807,016  694,289 16.2%
+Activity rate (active customers/homes connected) 55.1% 59.5% (4.4ppt)
+Fixed Enterprise customers  83,611  69,874 19.7%
+of which LTE  15,254  22,184 (31.2%)
+Fixed Enterprise ARPU1 9,449 10,411 (9.2%)
+of which LTE  3,437  3,354 2.5%
+Base Stations
+2G base stations  7,540  6,973 8.1%
+3G base stations  7,536  6,970 8.1%
+4G base stations  7,524  6,937 8.5%
+5G base stations  1,879  1,700 10.5%
+b. Safaricom Kenya
+1 Average Revenue Per User (ARPU) is in KShs.
+2 AUM includes both Ziidi & Mali
+3 Includes public sector disbursements, HELB, Inua Jamii & Wealth Management
+===== page 13 =====
+SAFARICOM PLC RESULTS BOOKLET
+13
+Key Performance Indicators FY26 FY25 % Change 
+90-day active customers (Mn)  13.63  8.84 54.2%
+90-day active total customer ARPU*  105.43  123.08 (14.3%)
+90-day active total customer ARPU (ETB)  119.14  95.35 25.0%
+One month active customers (Mn)  10.75  7.25 48.3%
+One month active customer ARPU*  134.22  155.72 (13.8%)
+One month active customer ARPU (ETB)  151.69  120.64 25.7%
+Connectivity KPIS
+One month active customers (Mn)  10.64  7.18 48.2%
+One month active customer ARPU*  133.51 155.68 (14.2%)
+One month active customer ARPU (ETB) 150.89 120.65 25.1%
+Voice
+90-day active total customers (Mn)  11.13  7.82 42.3%
+One month active voice customers (Mn)  8.50  6.09 39.6%
+One month active voice customer ARPU*  34.46  28.43 21.2%
+One month active voice customer ARPU (ETB)  38.89  22.81 70.5%
+M-PESA
+Total one month active M-PESA merchants  70,045  33,898 106.6%
+90-day M-PESA customers (Mn)  5.20  2.37 >100.0%
+30-day M-PESA customers (Mn)  2.69  1.21 >100.0%
+Value transacted (KShs Bn)  28.60  20.60 38.8%
+Volume transacted (Mn)  442.20  164.60 168.7%
+Mobile Data
+90-day active total customers (Mn)  10.40  7.11 46.3%
+One month active mobile data customers (Mn)  7.84  5.28 48.5%
+Usage per chargeable mobile data subscriber (MBs)**  7,067.24  6,615.64 6.8%
+One month active chargeable data ARPU*  122.12  156.29 (21.9%)
+One month active chargeable data ARPU (ETB)  138.11  120.18 14.9%
+Messaging
+90-day active total customers (Mn)  6.17  4.83 27.7%
+One month active messaging customers (Mn)  3.64  2.98 22.1%
+One month active messaging customer ARPU*  4.09  4.58 (10.7%)
+One month active messaging customer ARPU (ETB)  4.64  3.14 47.8%
+Base Stations
+2G/3G/4G base stations  3,504 2,961 18.3%
+c. Safaricom Telecommunications Ethiopia (STE)
+*Average Revenue Per User (ARPU) is in KShs (FY25 numbers excludes hyperinflationary impact). Conversion of ETB to KShs at an average 
+exchange rate of KShs 0.893 to ETB in FY26 (FY25: 1.304) **To convert to GBs, divide by 1,024.
+===== page 14 =====
+SAFARICOM PLC RESULTS BOOKLET
+14
+Group Company
+KShs Mns                                                                   Notes                                                                       FY26 FY25 FY26 FY25
+              Connectivity revenue                             3B.a 211,387.5 192,549.8 197,800.2 185,120.6 
+              M-PESA revenue                                           182,741.9 161,131.2 178,752.1 157,736.0 
+        Mobile service revenue 394,129.4 353,681.0 376,552.3 342,856.6
+      Fixed Service and IoT revenue                           3B.b                                     20,008.0 17,734.4 20,199.5 18,000.7 
+Service revenue 414,137.4 371,415.4 396,751.9 360,857.4 
+Handset revenue and other revenue 6,854.7 13,018.0 6,457.6 12,635.1 
+Other income 6,567.0 4,255.5 7,541.5 6,985.8 
+Total revenue 427,559.1 388,688.9 410,751.0 380,478.3 
+Direct costs                                                                  3B.c (104,419.6) (101,081.3) (97,117.4) (95,716.2)
+Expected credit loss on financial assets (4,013.1) (11,146.0) (6,382.0) (11,206.4)
+Contribution margin 319,126.4 276,461.6 307,251.6 273,555.7 
+Contribution margin % 74.6% 71.1% 74.8% 71.9%
+Other operating expenses                                         3B.d (98,864.4) (104,310.7) (74,452.7) (68,627.3)
+Earnings before interest, tax, depreciation and 
+amortisation (EBITDA) 220,262.0 172,150.9 232,798.9 204,928.4 
+EBITDA margin % 51.5% 44.3% 56.7% 53.9%
+Depreciation, impairement & amortisation (73,940.1) (68,100.8) (51,526.3) (47,580.9)
+Operating profit (EBIT) 146,321.9 104,050.1 181,272.6 157,347.5 
+Operating profit margin % 34.2% 26.8% 44.1% 41.4%
+Net finance cost (19,685.0) (20,909.4) (10,846.9) (14,899.4)
+Share of profit/(loss) of associate & joint venture 271.0 (1,177.5) 50.4 (1,221.5)
+Fair value remeasurement on investment properties (90.0) 25.0 (90.0) 25.0
+Hyperinflationary monetary gain - 11,222.3 - - 
+Profit before income tax 126,817.9 93,210.5 170,386.1 141,251.7 
+Income tax expense (53,141.9) (47,453.3) (52,032.2) (46,297.6)
+Profit for the year 73,676.0 45,757.2 118,353.9 94,954.1 
+Attributable to:
+Equity holders of the parent 95,608.6 69,798.7 118,353.9 94,954.1 
+Non-controlling interests (21,932.6) (24,041.5) - - 
+Profit for the year 73,676.0 45,757.2 118,353.9 94,954.1 
+Basic and diluted earnings per share (EPS)* 2.40 1.74 2.95 2.37 
+Profit for the year 73,676.0 45,757.2 118,353.9 94,954.1 
+Other comprehensive loss for the year:
+   Items that will subsequently be reclassified to profit        
+or loss in subsequent periods:  
+  Exchange differences on translation of foreign    
+operations** (17,667.3) (153,790.2) - - 
+Other comprehensive loss for the year (17,667.3) (153,790.2) - - 
+Total comprehensive income/ (loss) for the year 56,008.7 (108,033.0) 118,353.9 94,954.1 
+Attributable to: 
+Equity holders of the parent 86,037.4 (9,668.2) 118,353.9 94,954.1 
+Non-controlling interests (30,028.7) (98,364.8) - - 
+Total comprehensive income/ (loss) for year (56,008.7) (108,033.0) 118,353.9 94,954.1 
+2. FINANCIAL STATEMENTS
+a. Consolidated statement of comprehensive income
+*EPS is calculated by dividing the profit attributable to equity holders of the parent by the weighted average number of ordinary shares of 
+the company. 
+** These components of other comprehensive income do not attract any tax. 
+Effective 30th June 2025, Ethiopia is no longer classified as a hyperinflationary economy under IAS 29, following a sustained decline 
+in inflation indicators. As a result, Safaricom will discontinue reporting under the hyperinflationary accounting standard (IAS 29) for its 
+Ethiopian operations going forward. See details on page 26.
+===== page 15 =====
+SAFARICOM PLC RESULTS BOOKLET
+15
+(KShs Mns) Group Company
+As at 31-Mar-26 31-Mar-25 31-Mar-26 31-Mar-25
+Non-current assets   
+Deferred income tax 20,741.3 18,882.0 20,328.7 18,881.3 
+Property and equipment 248,886.8 247,200.9 173,968.0 160,804.3 
+Indefeasible rights-of-use 2,624.3 3,210.6 2,624.3 3,210.6 
+Investment properties 870.0 960.0 870.0 960.0 
+Intangible assets 108,165.0 111,455.8 48,870.9 31,227.9 
+Right-of-use assets 38,370.1 38,749.6 27,524.7 20,900.1 
+Investment in subsidiaries -  - 147,807.4 128,492.5 
+Investment in associates and joint venture 7,367.9 7,046.7 7,035.2 6,934.6 
+Restricted cash 8,138.8 998.6 1,394.9 998.6 
+Deferred restricted cash asset 88.2 183.3 88.2 183.3 
+Contract assets 2,846.2 2,547.5 1,743.0 1,242.9 
+Loan receivable from subsidiary -  - - 396.2 
+438,098.6 431,235.0 432,255.3 374,232.3 
+Current assets     
+Inventories 1,619.5 2,937.0 1,063.7 2,208.0 
+Trade and other receivables 39,416.9 43,739.3 28,682.1 33,919.0 
+Net cash and cash equivalents 26,955.3 29,995.7 18,617.2 15,908.3 
+Restricted cash - letter of credit 1,087.3 456.9  -    -   
+Contract assets 9,256.0 6,351.2 9,187.5 6,280.4 
+Mobile financial deposit 1,611.8 569.1  -    -   
+ 79,946.8 84,049.2 57,550.5 58,315.7 
+Total assets 518,045.4 515,284.2 489,805.8 432,548.0 
+Equity     
+Share capital 2,003.3 2,003.3 2,003.3 2,003.3 
+Share premium 2,200.0 2,200.0 2,200.0 2,200.0 
+Retained earnings 165,739.6 153,881.8 256,739.2 218,516.1 
+Share based payment reserve 1,538.1 - 1,538.1 -
+Other reserves (16,421.4) (6,432.3) -  - 
+Proposed dividend 46,075.2 26,042.5 46,075.2 26,042.5 
+Equity attributable to equity holders of the parent 201,134.8 177,695.3 308,555.8 248,761.9 
+Non-controlling interests 29,786.3 46,325.8  -    -   
+Total equity 230,921.1 224,021.1 308,555.8 248,761.9 
+Non current liabilities     
+ Borrowings 83,714.6 64,744.4 41,000.0 39,955.3 
+ Lease liabilities 48,685.7 45,626.2 28,941.3 20,890.8 
+ Payables and accrued expenses 14,569.8 20,464.5 5,198.4 2,878.5 
+ Provisions 3,018.6 3,874.6 2,653.0 3,170.4 
+ Contract liabilities 1,690.9 1,521.1 1,690.9 1,521.1 
+ Financial guarantees liability - - 287.6 614.5 
+ 151,679.6 136,230.8 79,771.2 69,030.6 
+Current liabilities     
+Current income tax 1,821.1 2,257.5 893.7 2,042.0 
+Dividend Payable 1,043.0 1,499.9 1,043.0 1,499.9 
+Shareholder loan - 404.0 -  - 
+Borrowings 25,540.4 42,686.0 19,728.5 40,499.0 
+Lease Liabilities 8,824.8 6,336.8 7,187.4 5,780.6 
+Payables and accrued expenses 80,263.9 84,571.5 57,599.8 48,962.1 
+Provisions 5,066.1 5,220.1 4,812.0 5,220.1 
+Mobile financial payable 1,611.8 569.1 -  - 
+Contract liabilities 11,273.6 11,487.4 10,214.4 10,751.8 
+ 135,444.7 155,032.3 101,478.8 114,755.5 
+Total liabilities 287,124.3 291,263.1 181,250.0 183,786.1 
+Total equity and liabilities 518,045.4 515,284.2 489,805.8 432,548.0 
+b. Consolidated statement of financial position
+===== page 16 =====
+SAFARICOM PLC RESULTS BOOKLET
+16
+GROUP
+Attributable to the equity holders of the parent
+Year ended 31 March 2026 Share capital Share premium Retained earnings Other reserves** Proposed Share based payment reserve Total Non- controlling interests Total
+KShs Mn
+At start of year 2,003.3 2,200.0 153,881.8 (6,432.3) 26,042.5 — 177,695.3 46,325.8 224,021.1
+Profit/(loss) for the year — — 95,608.6 — — — 95,608.6  (21,932.6) 73,676.0
+Other comprehensive income — —
+Exchange differences on translation of 
+foreign operations — — — (9,571.2) — — (9,571.2) (8,096.1) (17,667.3)
+Total comprehensive income for the year — — 95,608.6 (9,571.2) — — 86,037.4 (30,028.7) 56,008.7
+Transactions with owners: — —
+Dividend: — —
+- 2025 final dividends paid — — — — (26,042.5) — (26,042.5) — (26,042.5)
+- 2026 interim dividend paid — — (34,055.6) — — — (34,055.6) — (34,055.6)
+- Proposed final dividend for 2026 — — (46,075.2) — 46,075.2 — — — —
+- Capital contribution from NCI   
+  shareholders* — — — — — — — 9,451.3 9,451.3
+Redistribution of loss after shareholding 
+change — — (3,620.0) (417.9) — — (4,037.9) 4,037.9 —
+Share based payment reserve 1,538.1 1,538.1 1,538.1
+— — (83,750.8) (417.9) 20,032.7 1,538.1 (62,597.9) 13,489.2 (49,108.7)
+At end of year 2,003.3 2,200.0 165,739.6 (16,421.4) 46,075.2 1,538.1 201,134.8 29,786.3 230,921.1
+c. Consolidated statement of changes in equity
+* Capital contribution from NCI shareholders relates to the contribution of non-controlling shareholders towards investment in the equity of Safaricom Ethiopia PLC.
+** Other reserves include foreign currency translation reserve representing the cumulative position of translation gains and losses arising from translation of net assets of foreign 
+subsidiary companies to the presentation currency, adjustment on application of IAS 29 and redistribution of losses after shareholding change.
+===== page 17 =====
+SAFARICOM PLC RESULTS BOOKLET
+17
+c. Consolidated statement of changes in equity
+* Capital contribution from NCI shareholders relates to the contribution of non-controlling shareholders towards investment in the equity of Safaricom Ethiopia PLC.
+** Other reserves include foreign currency translation reserve representing the cumulative position of translation gains and losses arising from translation of net assets of foreign 
+subsidiary companies to the presentation currency, adjustment on application of IAS 29 Financial Reporting In Hyperinflationary Economies and redistribution of losses after 
+shareholding change.
+GROUP
+Attributable to the equity holders of the parent
+Year ended 31 March 2025 Share capital Share premium Retained earnings Other reserves** Proposed dividend Total Non- controlling interests Total
+KShs Mn
+At start of year 2,003.3 2,200.0 134,314.0 61,789.3 26,042.5 226,349.1 109,398.8 335,747.9
+Adjustment on application of IAS 29 - - (2,152.4) 11,245.3 - 9,092.9 8,504.4 17,597.3
+As restated 2,003.3 2,200.0 132,161.6 73,034.6 26,042.5 235,442.0 117,903.2 353,345.2
+Profit/(loss) for the year - - 69,798.7 - - 69,798.7 (24,041.5) 45,757.2
+Other comprehensive income
+Exchange differences on translation of foreign operations - - - (79,466.9) - (79,466.9) (74,323.3) (153,790.2)
+Total comprehensive income for the year - - 69,798.7 (79,466.9) - (9,668.2) (98,364.8) (108,033.0)
+Transactions with owners:
+Dividend:
+- 2024 final dividends paid - - - - (26,042.5) (26,042.5) - (26,042.5)
+- 2025 interim dividend paid - - (22,036.0) - - (22,036.0) - (22,036.0)
+- Proposed final dividend for 2025 - - (26,042.5) - 26,042.5 - - - 
+- Capital contribution from NCI   shareholders* - - - - - - 26,787.4 26,787.4
+- - (48,078.5) - - (48,078.5) 26,787.4 (21,291.1)
+At end of year 2,003.3 2,200.0 153,881.8 (6,432.3) 26,042.5 177,695.3 46,325.8 224,021.1
+===== page 18 =====
+SAFARICOM PLC RESULTS BOOKLET
+18
+ c. Statement of changes in equity
+COMPANY
+Year ended 31 March 2026 Share capital Share premium Retained earnings Share based payment  reserve Proposed dividend Total Equity
+KShs Mn
+At start of year 2,003.3 2,200.0 218,516.1 - 26,042.5 248,761.9
+Profit for the year - - 118,353.9 - - 118,353.9
+Transactions with owners:
+Dividend:
+- 2025 final dividends paid - - - - (26,042.5) (26,042.5)
+- 2026 Interim dividends paid - - (34,055.6) - - (34,055.6)
+- Proposed final dividend for 2026 - - (46,075.2) - 46,075.2 -
+Share based payment - - - 1,538.1 1,538.1
+- - (80,130.8) 1,538.1 20,032.7 (58,560.0)
+At end of year 2,003.3 2,200.0 256,739.2 1,538.1 46,075.2 308,555.8
+Year ended 31 March 2025
+At start of year 2,003.3 2,200.0 171,640.5 - 26,042.5 201,886.3
+Profit for the year - - 94,954.1 - - 94,954.1
+Transactions with owners:
+Dividend:
+- 2024 final dividends paid - - - - (26,042.5) (26,042.5)
+- 2025 Interim dividends paid - - (22,036.0) - - (22,036.0)
+- Proposed final dividend for 2025 - - (26,042.5) - 26,042.5 -
+- - (48,078.5) - - (48,078.5)
+At end of year 2,003.3 2,200.0 218,516.1 - 26,042.5 248,761.9
+===== page 19 =====
+SAFARICOM PLC RESULTS BOOKLET
+19
+Group Company
+KShs Mns FY26 FY25 FY26 FY25
+Cash flows from operating activities
+Cash generated from operations 223,368.1 183,677.5 233,605.4 200,018.8
+Interest received 1,966.6 2,671.7 1,734.7 2,252.9
+Income tax paid (55,426.9) (48,626.4) (54,627.9) (47,524.0)
+Net cash generated from operating activities 169,907.8 137,722.8 180,712.2 154,747.7 
+  
+Cash flows from investing activities
+Purchase of property and equipment (80,149.7) (60,792.7) (52,940.7) (45,162.7)
+Proceeds from disposal of property and equipment 17.9 46.4 14.7 40.8
+Acquisition of intangible assets (11,674.7) (12,238.5) (11,674.7) (12,238.5)
+Assets retirement obligations payments — (53.8) — (53.8)
+Movement in restricted cash (8,037.3) 1,074.9 (270.8) 272.0
+Dividends from subsidiaries — — 1,994.0 2,251.3
+Dividends from associates — 12.5 — — 
+Repayment of loans with joint ventures — 239.5 — 239.5
+Loans to subsidiaries — — (152.0) (90.1)
+Investment in subsidiaries — — (19,641.6) (30,161.1)
+Acquisition of intangibles- (IRU) — (1,532.5) — (1,532.5)
+Investment in associates and joint ventures — (2,270.0) — (2,270.0)
+Net cash used in investing activities (99,843.8) (75,514.2) (82,671.1) (88,705.1)
+    
+Cash flows from financing activities
+Dividends paid (60,555.0) (53,227.8) (60,555.0) (53,227.8)
+Repayment of lease liabilities- principal (3,984.4) (7,808.6) (3,154.6) (3,714.6)
+Repayment of lease liabilities- interest (6,545.4) (3,200.4) (4,597.8) (3,079.4)
+Proceeds from shareholder loan — 404.0 — — 
+Interest paid on borrowings (10,110.8) (14,893.5) (7,085.8) (12,764.8)
+Proceeds from borrowings 75,275.6 37,567.0 33,000.0 28,000.0
+Repayment of borrowings (74,178.9) (26,305.2) (52,934.4) (24,415.5)
+Capital contribution from NCI shareholders 9,451.3 26,787.4 — — 
+Net cash used in financing activities (70,647.6) (40,677.1) (95,327.6) (69,202.1)
+(Decrease)/increase in cash and cash equivalents (583.6) 21,531.5 2,713.5 (3,159.5 )
+Movement in cash and cash equivalents
+At start of year 30,024.6 22,868.2 15,912.6 19,072.1
+Net foreign exchange differences (2,451.4) (4,409.6) — — 
+Net monetary gain on cash and cash equivalents — (9,965.5) — — 
+(Decrease)/increase in cash and cash equivalents (583.6) 21,531.5 2,713.5 (3,159.5)
+At end of year 26,989.6 30,024.6 18,626.1 15,912.6
+ d. Consolidated statement of cash flows
+===== page 20 =====
+SAFARICOM PLC RESULTS BOOKLET
+20
+Safaricom 
+Kenya
+Safaricom 
+Ethiopia 
+Safaricom 
+Plc Group
+Safaricom 
+Kenya 
+Safaricom 
+Ethiopia
+% YoY
+Safaricom 
+Plc Group
+% YoYKShs Mns                                                           Note
+ Connectivity revenue 197,867.5 13,867.4 211,387.5 6.9% 85.6% 9.8%
+     Voice revenue 81,815.2 3,009.6 84,824.8 1.3% 156.3% 3.5%
+     Messaging revenue 11,000.7 169.4 11,170.1  (11.8%) 106.6%  (11.1%)
+     Mobile Data revenue 83,350.1 9,562.7 92,912.9 14.4% 69.0% 18.3%
+     Mobile Incoming revenue 9,070.9 714.9 9,475.2 15.5% 94.8% 16.5%
+     Other Mobile Service revenue 12,630.6 410.8 13,004.5 13.0% 114.1% 14.3%
+ M-PESA Revenue 182,727.5 14.4 182,741.9 13.4% 15.2% 13.4%
+Mobile service revenue 380,595.0 13,881.9 394,129.4 9.9% 85.4% 11.4%
+ Fixed service & IoT revenue 20,199.5 200.9 20,008.0 12.2% 220.4% 12.8%
+     Fixed line & wholesale transit revenue 19,068.9 200.9 18,877.4 11.7% 220.4% 12.4%
+     IoT revenue 1,130.6 - 1,130.6 20.8% - 20.8%
+Service Revenue                                                     3                                                       400,794.6 14,082.8 414,137.4 10.0% 86.6% 11.5%
+Handset revenue and other revenue 6,457.6 397.2 6,854.7  (48.9%) 3.8%  (47.3%)
+Other Income 4,836.9 2,875.7 6,567.0 13.0% 12,657.6% 54.3%
+Total Revenue 412,089.0 17,355.7 427,559.1 8.1% 119.5% 10.0%
+Direct Costs                                                             3 (97,906.0) (7,253.5) (104,419.6) 1.7% 38.7% 3.3%
+Expected credit losses on financial assets (5,663.8) (78.1) (4,013.1)  (48.8%) 47.0%  (64.0%)
+Contribution margin 308,519.2 10,023.9 319,126.4 12.7% 296.1% 15.4%
+Contribution margin % 74.9% 57.8% 74.6% 3.1ppt 25.8ppt 3.5ppt
+Other operating expenses                                    3 (74,633.5) (25,376.5) (98,864.4) 9.6% 29.9%  (5.2%)
+Operating costs- % of total revenue 18.1% 146.2% 23.1% 0.2ppt (583.5ppt) (3.7ppt)
+Earnings Before Interest, Tax, Depreciation 
+and Amortisation (EBITDA) 233,885.7 (15,352.6) 220,262.0 13.7% 54.4% 27.9%
+EBITDA margin % 56.8% -88.5% 51.5% 2.8ppt 337.5ppt 7.2ppt
+Depreciation, impairment & amortisation (51,581.8) (22,358.1) (73,940.1) 8.3% 9.3% 8.6%
+Operating profit (EBIT) 182,303.9 (37,710.7) 146,321.9 15.3% 30.4% 40.6%
+Operating profit margin % 44.2% -217.3% 34.2% 2.7ppt 467.5ppt 7.4ppt
+Net finance cost (10,520.8) (9,164.2) (19,685.0)  (24.4%) 34.0%  (5.9%)
+Share of profit of associate & joint venture 271.0 - 271.0 <100.0% - <100.0%
+Fair value adjustment to investment properties (90.0) - (90.0) >100.0% - >100.0%
+Profit before income tax 171,964.1 (46,874.9) 127,817.9 20.3% 5.8% 36.1%
+Income tax expense (52,868.4) (273.6) (53,141.9) 11.4%  (100.0%) 12.0%
+Profit after tax 119,095.7 (47,148.6) 73,676.0 24.7% 5.3% 61.0%
+Attributable to:       
+Equity holders of the parent 119,095.7 (25,215.7) 95,608.6 24.7% 2.0% 37.0%
+Non-controlling interests - (21,932.9) (21,932.6) - 8.8%  (8.8%)
+Profit for the year 119,095.7 (47,148.5) 73,676.0 24.7% 5.3% 61.0%
+*Safaricom Kenya in the table above refers to the Kenya region with all subsidiaries in Kenya consolidated therein, while Safaricom 
+Ethiopia numbers relate to the Safaricom Telecommunications Ethiopia (STE) (which consolidates Safaricom M-PESA Mobile Financial 
+Services PLC) numbers. Safaricom Group column consolidates Safaricom Kenya, STE, Vodafamily and GPE. Intercompany eliminations 
+relating to all subsidiaries under the group are reflected at group level. Safaricom Group and Ethiopia numbers include the residual impact 
+of IAS 29 reporting from prior periods.
+e. FY26 Income statement for Safaricom Group, Kenya and Ethiopia*
+===== page 21 =====
+SAFARICOM PLC RESULTS BOOKLET
+21
+ A. Accounting Policies
+a) Basis of preparation 
+These condensed consolidated financial statements for the year ended 31 March 2026 have been prepared in accordance with 
+International Accounting Standards (IAS) 34, Interim Financial Reporting and the framework concepts and the measurement and 
+recognition requirements of IFRS. These condensed consolidated financial statements do not include all the information and disclosures 
+required in the annual financial statements and should be read in conjunction with the Group’s annual financial statements for the year 
+ended 31 March 2026.
+The preparation of the financial statements in accordance with IFRS requires the use of certain critical accounting estimates and 
+management judgement in applying the Group’s accounting policies.
+b) Measurement basis
+The measurement basis used is the historical cost basis except for investment property that has been measured at fair value. 
+Under the historical cost basis, assets are recorded at the amount of cash or cash equivalents paid or the fair value of the consideration 
+given to acquire them at the time of their acquisition. Liabilities are recorded at the amount of proceeds received in exchange for the 
+obligation or, in some cases, at the amounts of cash or cash equivalents expected to be paid to satisfy the liability in the normal course 
+of business.
+c) Translation of foreign operations
+The results, cash flows and financial position of Group entities that have a functional currency different from the presentation currency 
+of the Group are translated into the presentation currency as follows:
+• Assets and liabilities, including goodwill and fair value adjustments arising on acquisition, are translated at rates of exchange ruling 
+at the reporting date
+• Specific transactions in equity are translated at rates of exchange ruling at the transaction dates 
+• Income and expenditure and cash flow items are translated at weighted average exchange rates for the period or translated at 
+exchange rates at the date of the transaction, where applicable; and 
+• Foreign exchange translation differences are recognised in Other Comprehensive Income (OCI) and accumulated in the foreign 
+currency translation reserve (FCTR), except to the extent the difference is allocated to non-controlling interests.
+An entity may have a monetary item that is receivable from a foreign operation. An item for which settlement is neither planned nor 
+likely to occur in the foreseeable future is, in substance, a part of the entity’s net investment in that foreign operation. On consolidation, 
+exchange differences arising from the translation of the net investment in foreign operations are taken to other comprehensive income 
+and accumulated in the foreign currency translation reserve.
+ B. Safaricom Group
+a. Connectivity Revenue
+3. SUPPLEMENTARY INFORMATION
+ The foregoing information was extracted from the Group’s financial statements for the year ended 31 March 2026. 
+Group Company
+KShs Mns FY26 FY25 FY26 FY25
+Voice Revenue 84,824.8 81,958.9 81,815.2 80,784.7 
+Messaging Revenue 11,170.1 12,559.4 11,000.7 12,477.4 
+Mobile Data Revenue 92,912.9 78,521.4 83,350.1 72,863.2 
+Mobile Incoming Revenue 9,475.2 8,136.7 9,070.8 7,856.5 
+Other Mobile Service Revenue 13,004.5 11,373.4 12,563.4 11,138.8
+Totals 211,387.5 192,549.8 197,800.2 185,120.6
+===== page 22 =====
+SAFARICOM PLC RESULTS BOOKLET
+22
+Group Company
+KShs Mns FY26 FY25 FY26 FY25
+M-PESA commissions (37,378.6) (37,277.7) (36,712.5) (36,745.1)
+Airtime commissions (9,412.6) (8,103.1) (6,919.5) (6,495.9)
+License fees (16,566.6) (14,787.2) (16,293.3) (14,604.4)
+Interconnect and roaming costs (9,294.2) (7,764.9) (7,700.5) (6,595.7)
+Handset costs (8,538.4) (10,892.1) (8,240.6) (10,595.0)
+Customer acquisition and retention (15,716.4) (13,208.9) (13,871.3) (11,653.3)
+Promotions and value-added services costs (Voice 
+& SMS) (5,806.0) (6,868.8) (5,785.8) (6,858.4)
+Other direct costs (1,706.8) (2,178.6) (1,593.9) (2,168.4)
+Totals (104,419.6) (101,081.3) (97,117.4) (95,716.2)
+Group Company
+KShs Mns FY26 FY25 FY26 FY25
+Fixed line and wholesale transit revenue 18,877.4  16,798.7 19,068.9   17,065.0 
+IoT Revenue 1,130.6 935.7 1,130.6 935.7 
+Totals 20,008.0  17,734.4 20,199.5  18,000.7 
+Group Company
+KShs Mns FY26 FY25 FY26 FY25
+Repairs and maintenance (383.2) (375.4) (364.4) (361.5)
+Operating lease costs - buildings* (156.3) (123.8) (69.9) (45.6)
+Operating lease costs - sites* (3,551.1) (3,063.2) (3,557.1) (3,068.3)
+Auditor's remuneration (124.3) (80.9) (88.8) (59.4)
+Computer maintenance (4,510.8) (5,067.3) (3,208.1) (3,003.8)
+Consultancy and legal fees (1,331.5) (3,306.7) (1,101.4) (2,943.6)
+Employee benefits expense (31,258.5) (29,055.0) (27,883.3) (25,383.2)
+Net foreign exchange losses, other than on 
+borrowings and cash and cash equivalent (13,433.0) (20,871.3) (452.6) 123.7 
+Office administration (931.2) (927.2) (832.1) (797.2)
+Other operating expenses (10,785.2) (10,459.3) (9,429.8) (7,270.1)
+Sales and advertising (6,417.3) (5,426.7) (6,193.0) (5,298.1)
+Network operating costs (24,424.3) (24,124.6) (20,127.1) (19,456.4)
+Travel and accommodation (1,207.3) (1,085.8) (801.4) (722.7)
+Inventory storage costs (350.3) (343.5) (343.7) (341.1)
+Totals (98,864.4) (104,310.7) (74,452.7) (68,627.3)
+b. Fixed Service and IoT Revenue
+c. Direct Costs     
+d. Other Operating Expenses
+*Relates to non-lease components of the lease e.g. service charges, VAT disallowed on payments of leases. The cost is excluded from 
+the measurement of the lease liability as provided for in IFRS 16.
+===== page 23 =====
+SAFARICOM PLC RESULTS BOOKLET
+23
+Group Company
+KShs Mns As at 31-Mar-26 31-Mar-25 31-Mar-26 31-Mar-25
+Cash and cash equivalents 26,955.3  29,995.7 18,617.2  15,908.3 
+Borrowings
+Short term borrowings (25,540.4)  (42,686.0) (19,728.5) (40,499.0)
+Long term borrowings (83,714.6)  (64,744.4) (41,000.0) (39,955.3)
+Lease liabilities (57,510.5)  (51,963.0) (36,128.7) (26,671.4)
+Total net debt (139,810.2)  (129,397.7) (78,240.0) (91,217.4)
+GROUP FY26
+Reported
+(KShs Mn) 
+YoY% 
+Reported
+YoY% 
+ excl. impact of 
+IAS 29 
+YoY% Constant 
+Currency excl. 
+impact of IAS 29
+Service Revenue 414,137.4 +11.5% +11.1% +11.9%
+EBIT 146,321.9 +40.6%      +58.5% +28.8%
+Net Income excl. Minority interest 95,608.6 +37.0% +67.3% +36.9%
+e. Net Debt
+f. Normalised growth 
+The table below represents normalised growth, which presents performance on a comparable basis. This adjusts for foreign currency 
+fluctuation on a constant currency basis (using the current year as base), to show a like-for-like comparison of results. We believe 
+that normalised growth, which is not intended to be a substitute for, or superior to reported growth, provides useful and necessary 
+information to investors and other interested parties for the following reasons:
+• It provides additional information on underlying growth of the business without the effect of certain factors unrelated to the 
+operating performance of the business; 
+• It is used for internal performance analysis; and 
+• It facilitates comparability of underlying growth with other companies, although the term normalised is not a defined term under 
+IFRS and may not, therefore, be comparable with similarly titled measures reported by other companies.
+ C. Safaricom Kenya
+a. Direct Costs
+KShs Mns FY26 FY25
+M-PESA commissions (37,375.4) (37,223.1)
+Airtime commissions (6,919.5) (6,495.9)
+License fees (16,387.9) (14,669.1)
+Interconnect and roaming costs (7,700.5) (6,595.7)
+Handset costs (8,240.6) (10,595.0)
+Customer acquisition and retention (13,871.3) (11,653.3)
+Promotions and value-added services costs (Voice & SMS) (5,788.8) (6,865.9)
+Other direct costs (1,622.0) (2,168.9)
+Totals (97,906.0) (96,266.9)
+===== page 24 =====
+SAFARICOM PLC RESULTS BOOKLET
+24
+* Relates to non-lease components of the lease e.g. service charges, VAT disallowed on payments of leases. The cost is excluded from 
+the measurement of the lease liability as provided for in IFRS 16.
+b. Other Operating Expenses 
+KShs Mns FY26 FY25
+EBITDA 233,885.7 205,782.8 
+Net Working Capital Changes 1,703.8 1,490.3 
+Other Cashflow movements
+Movement in;
+RoU assets and lease liabilities (6,369.8) (6,794.0)
+Gain on lease terminations 206.5 476.5 
+Gain (Loss) on PPE disposal (10.6) (35.7)
+Operating cash flow 229,415.7 200,919.7 
+Capital Additions (55,785.2) (52,111.2)
+Proceeds from disposal of Property, Plant & Equipment 14.7 41.1 
+Operating free cash flow 173,645.3 148,849.5 
+Net Interest paid/received (5,641.5) (10,279.0)
+Net taxation payable (55,454.6) (48,626.3)
+Free cash flow 112,549.2 89,944.2 
+c.	 Free	cash	flow	
+KShs Mns FY26 FY25
+Repairs and maintenance (365.8) (362.3)
+Operating lease cost - buildings* (69.9) (45.6)
+Operating lease cost - sites* (3,557.1) (3,068.3)
+Auditor’s remuneration (95.5) (90.3)
+Computer maintenance (3,208.1) (3,003.8)
+Consultancy (1,132.0) (2,962.3)
+Employee benefits expense (28,120.3) (25,539.9)
+Net foreign exchange gains, other than on borrowings and cash and 
+cash equivalent (343.0) 911.5 
+Office administration (842.6) (809.2)
+Other operating expenses (9,958.4) (7,858.3)
+Sales and advertising (5,609.1) (4,696.0)
+Network operating costs (20,128.8) (19,458.4)
+Travel and accommodation (859.2) (764.2)
+Inventory storage costs (343.7) (341.0)
+Totals (74,633.5) (68,088.3)
+===== page 25 =====
+SAFARICOM PLC RESULTS BOOKLET
+25
+ D. Safaricom Telecommunications Ethiopia (STE) Plc 
+KShs Mns FY26 FY25
+Finance Income
+Interest income (1,987.2) (2,382.7)
+Foreign exchange gain on cash and borrowings (290.5) (974.2)
+Amortisation of impairment loss on restricted cash (30.4) (2.1)
+Total Finance Income (2,308.1) (3,359.0)
+Finance Cost
+Interest expense 7,294.3 11,968.0 
+Foreign exchange losses on cash and borrowings 182.8 1,754.2 
+Interest on Asset Retirement Obligation (ARO) liability 386.8 442.0 
+Interest on Lease liability 4,428.4 3,079.4 
+Origination fee on credit facilities 536.7 184.4 
+Total Finance Costs  12,829.0 17,428.1
+Net Finance cost 10,520.8 14,069.1
+d. Finance Income & Cost
+a. Revenue
+KShs (Mn)* ETB (Mn)
+FY26 FY25 FY26 FY25
+Connectivity Revenue 13,867.4 7,473.4 15,672.3 6,824.1 
+       Voice revenue 3,009.6 1,174.3 3,396.1 1,078.5 
+       Messaging revenue 169.4 82.0 191.4 75.4 
+       Mobile data revenue 9,562.7 5,658.2 10,814.8 5,159.6 
+       Mobile incoming revenue 714.9 367.0 806.8 334.7 
+      Other mobile service revenue 410.8 191.9 463.2 175.9 
+M-PESA revenue 14.4 12.5 15.8 10.5 
+Mobile Service revenue 13,881.9 7,485.9 15,688.1 6,834.6 
+Fixed service & IoT revenue 200.9 62.7 226.5 57.7 
+Service revenue 14,082.8  7,548.6 15,914.6 6,892.3
+Total revenue 17,355.7 7,908.5 19,820.0  7,201.3
+===== page 26 =====
+SAFARICOM PLC RESULTS BOOKLET
+26
+KShs (Mn)* ETB (Mn)
+FY26 FY25 FY26 FY25
+M-PESA commissions (3.2) (54.6) (3.5) (50.2)
+Airtime commissions (2,493.1) (1,607.1) (2,795.1) (1,461.3)
+License fees (178.7) (118.1) (198.8) (106.0)
+Interconnect and roaming costs (2,333.5) (1,585.2) (2,606.9) (1,447.7)
+Handset costs (415.7) (297.1) (204.6) (207.3)
+Customer acquisition and retention (1,727.2) (1,555.7) (1,959.5) (1,251.4)
+Promotions and value-added services costs (Voice & SMS) (17.2) (2.9) (19.8) (2.5)
+Other direct costs (84.9) (9.6) (94.3) (8.5)
+Totals (7,253.5) (5,230.3) (7,882.5) (4,534.9)
+b. Direct Costs
+* KShs columns for revenue, direct costs and operating costs include IAS29 impact. Refer to pages 40-41 for further details.
+KShs (Mn)* ETB (Mn)
+FY26 FY25 FY26 FY25
+Repairs and maintenance (17.4) (13.1) (19.5) (12.4)
+Operating lease cost - buildings* (86.5) (78.2) (95.4) (71.4)
+Operating lease cost - sites* 6.0 5.1 6.6 4.8 
+Auditor’s remuneration (28.8) (71.1) (32.6) (62.0)
+Computer maintenance (1,302.7) (2,063.5) (1,457.0) (1,885.5)
+Consultancy (199.5) (263.8) (221.1) (214.7)
+Employee benefits expense (3,138.2) (3,515.1) (3,519.9) (3,173.4)
+Net foreign exchange gains, other than on borrowings and 
+cash and cash equivalent (13,090.0) (21,782.8) (14,206.6) (18,935.7)
+Office administration (88.5) (118.0) (100.0) (106.6)
+Other operating expenses (1,972.5) (2,601.5) (2,231.1) (2,370.5)
+Sales and advertising (808.2) (730.7) (920.6) (662.0)
+Network operating costs (4,295.6) (4,666.2) (4,804.2) (4,222.6)
+Travel and accommodation (348.1) (321.6) (385.3) (290.9)
+Inventory storage costs (6.6) (2.5) (7.5) (2.8)
+Totals (25,376.5) (36,223.0) (27,994.0) (32,005.7)
+c. Other Operating Expenses
+* KShs columns for revenue, direct costs and operating costs include IAS29 impact. Refer to pages 40-41 for further details. 
+** Relates to non-lease components of the lease e.g. service charges, VAT disallowed on payments of leases. The cost is excluded 
+from the measurement of the lease liability as provided for in IFRS 16.
+===== page 27 =====
+SAFARICOM PLC RESULTS BOOKLET
+27
+d.	 Safaricom	Ethiopia	consolidated	summarised	statement	of	financial	position
+KShs Mns 31-Mar-26 31-Mar-25
+Equity Attributable to;
+     Equity holders of parent 31,850.8 55,896.4
+     Non-controlling interest 29,786.3 41,463.3
+Non-current liabilities 72,196.0 70,693.0
+Total equity and non- current liabilities 133,833.1 168,052.7
+Non-current assets 153,315.4 185,641.4
+Current assets
+Cash and cash equivalents 7,964.5 11,534.4
+Other current assets 11,228.3 10,698.8
+Total current assets 19,192.8 22,233.2
+Current liabilities 38,675.1 39,821.9
+133,833.1 168,052.7
+Safaricom Plc’s investment in Ethiopia is held through Vodafamily Ethiopia Holding Limited, a jointly owned entity with Vodacom 
+Group Limited. Vodafamily Ethiopia Holding Limited holds a controlling interest in Global Partnership for Ethiopia (GPE) B.V., the 
+Netherlands-incorporated investment vehicle that in turn owns 100% of Safaricom Telecommunications Ethiopia Plc (STE), the licensed 
+operating company in Ethiopia. Safaricom’s indirect effective interest in STE exceeds 50%, and the Group retains control over the 
+investment. Accordingly, Vodafamily Ethiopia Holding Limited, GPE B.V. and STE are fully consolidated in Safaricom Plc’s financial 
+statements, with the interests of other consortium partners presented as non-controlling interests, notwithstanding contractual 
+“catch-up” rights held by those partners.
+USD Mn 31 March 2026 31 March 2025
+Equity 2,285 2,047
+Local currency debt 126 105
+Foreign currency debt (IFC & Standard Bank) 234 100
+Shareholder loan - 18
+Total Funding 2,645 2,270
+Deferred vendor payables 89 194
+Safaricom PLC’s Funding contribution 1,223 1,058
+e. Funding of Safaricom Ethiopia
+Safaricom Ethiopia is funded through shareholder equity, deferred vendor payments and third-party borrowings. Shareholders of GPE 
+contributed USD 2,551Mn as of 31 March 2026. This funding includes the license fee of USD 850Mn and the USD 150Mn M-PESA 
+license fee. Safaricom PLC’s contribution amounts to USD 1,223Mn. The operating entity has also borrowed from the local market and 
+is leveraged as shown in the table. Also included in the table are the closing outstanding amounts for the periods under the deferred 
+vendor payments agreements
+As at 31 Mar 2026 As at 31 Mar 2025
+Safaricom Plc 54.17% 51.67%
+Vodacom 6.02% 5.74%
+Sumitomo 23.50% 25.23%
+British International Investment (BII) 9.50% 10.11%
+IFC 6.81% 7.25%
+Total 100% 100%
+f. Safaricom Ethiopia Shareholding Update
+===== page 28 =====
+SAFARICOM PLC RESULTS BOOKLET
+28
+g.	 Ethiopia’s	hyperinflationary	status	and	exit	from	IAS	29
+Background
+Ethiopia was classified as a hyperinflationary economy in FY2022, when its three-year cumulative inflation exceeded 100%, 
+meeting the threshold under IAS 29: Financial Reporting in Hyperinflationary Economies. The surge in inflation was driven by 
+currency depreciation, fiscal imbalances, political instability, and global supply chain disruptions.
+As a result, IAS 29 was applied from December 2022, and Safaricom PLC restated its financial statements for the years ended 31 
+March 2023, 2024, and 2025 using the Consumer Price Index (CPI) - CPI measures the average change over time in prices paid 
+by households for a standard basket of goods and services and is a key indicator of inflation. This impacted the presentation of 
+income, assets, and equity, including recognition of net monetary gains.
+Macroeconomic Stabilisation and Projected Exit
+By May 2025, inflationary pressures had eased significantly. The IMF reported a three-year cumulative inflation rate of 109% as of 
+December 2024 but projected a decline to 80% in 2025 and 54% in 2026. Ethiopia’s national statistics office reported a three-year 
+rate of 92% and a 12-month rate of 14% as of May 2025. These trends, alongside improved currency stability and fiscal discipline, 
+indicate Ethiopia will fall below IAS 29 thresholds by 30 June 2025.
+IAS 29 Impact 
+The cumulative inflationary adjustments will unwind gradually through the financial statements over the coming years, in line with 
+the remaining useful lives of the restated nonmonetary assets and liabilities. These adjustments will affect revenues, direct costs, 
+and depreciation and amortisation. 
+During the year, Safaricom Plc recognised a net impact of KES 7.6 billion across revenue, direct costs, and depreciation and 
+amortisation, reflecting the unwinding of inflation-indexed balances previously recognised in respect of Ethiopia.
+The table below summarises the impact of the discontinuation of IAS 29 on the Group’s consolidated financial statements for the 
+year ended 31 March 2026.
+Profit & loss statement Mar-26 ETB Mns Mar-26 KShs Mns
+Revenue  7.4  6.6 
+Direct costs  (262.6)  (236.5)
+Depreciation - PPE  (3,753.9)  (3,379.1)
+Amortisation - RoU  (789.9)  (706.6)
+Amortisation - Intangible assets  (3,640.5)  (3,268.7)
+Total impact  (8,439.4)  (7,584.3)
+===== page 29 =====
+SAFARICOM PLC RESULTS BOOKLET
+29
+4. ADDITIONAL DISCLOSURES ON SAFARICOM KENYA PERFORMANCE
+ A. Financial Services/M-PESA
+i.	 M-PESA	Revenue	contribution,	profile	mix	and	customer	evolution
+KShs Bn FY22 FY23 FY24 FY25 FY26
+% Change 
+FY26
+% 
+Contribution 
+to Growth 
+FY26
+Consumer Payments  37.51  42.02  52.62 62.96 74.55 18.4% 53.6%
+Business Payments (C2B, 
+B2C, B2B, LNM, Pochi)  24.25  27.34  38.18  48.64 56.67 16.5% 37.2%
+Withdrawals  34.93  36.24  37.72  37.23 36.75 -1.3% -2.2%
+Financial Services (Lending, 
+Savings & Insurance)  8.53  8.69  7.93  8.39 9.99 19.1% 7.4%
+Global Payments 
+(Remittances, AliExpress)  2.48  2.90  3.47  3.89 4.76 22.3% 4.0%
+Total  107.69  117.19  139.91  161.12 182.73 13.4% 100.0%
+Service Revenue (SR) 281.11 295.18 329.81 364.28 400.79 10.0%
+% of M-PESA to SR 38.3% 39.7% 42.4% 44.2% 45.6% 1.4%
+KShs Bns FY22 FY23 FY24 FY25 FY26
+% Change 
+FY26
+% 
+Contribution 
+to Growth 
+FY26
+Global Payments  395.7  424.0  572.0  574.6  708.8 23.4% 3.9%
+Financial Services  648.0  919.3  1,056.6  1,324.1  1,930.6 45.8% 17.8%
+Withdrawals  2,277.4  2,350.8  2,530.5  2,697.3  2,863.7 6.2% 4.9%
+Deposits  4,703.7  5,530.5  5,765.4  5,774.1  5,344.0 (7.4%) (12.6%)
+Consumer Payments  4,447.4  4,942.4  6,278.3  7,730.4  9,258.7 19.8% 44.8%
+Business Payments  17,708.7  20,692.1  21,498.9  20,167.4 21,574.8 7.0% 41.2%
+Total  30,180.9  34,859.1  37,701.7  38,267.9 41,680.8 8.9% 100.0%
+Velocity in the M-PESA ecosystem continued to accelerate in FY26, driven by sustained growth across our FinTech solutions including 
+payments, lending, savings and international remittances. This reflects increasing customer engagement and higher frequency of 
+transactions across both consumer and business use cases. During the year, the total value of M-PESA transactions grew 8.9% YoY to 
+KShs 41.68Trn, while transaction volumes increased by a strong 25.1% YoY to 46.41Bn. The faster growth in volumes relative to value 
+underscores rising usage intensity, supported by broader adoption and expanded use cases.
+We continue to leverage our digital platforms, including the M-PESA Super App, to deliver an end to end, seamless customer experience 
+across the ecosystem. The Super App brings together payments, savings, lending, wealth and global payments into a single, intuitive 
+interface, enhancing convenience and driving deeper engagement. We now have 21.99Mn Consumer App sign ins, with 6.58Mn Active 
+Consumers. On the enterprise side, adoption of the Business App continued to scale, with over 458.9k active business customers using 
+the platform to accept payments, manage cash flows and access tailored financial solutions.
+M-PESA usage continues to grow as we accelerate new growth areas
+a) M-PESA Revenue, Values and Volumes
+ii. M-PESA Value of Transactions (KShs Bn)
+===== page 30 =====
+SAFARICOM PLC RESULTS BOOKLET
+30
+iii. M-PESA Total Volume of transactions (Mn)
+iv. M-PESA Chargeable and Unchargeable Value and Volume of transactions 
+PPts FY22 FY23 FY24 FY25 FY26
+Consumer Payments 89 90 89 88 87
+Withdrawals 153 154 149 138 128
+Business Payments 59 41 30 34 34
+Global Payments 63 68 61 68 67
+Financial Services 132 95 75 63 52
+Total (chargeable) 93 78 62 62 60
+v. M-PESA Take Rates – Chargeable Transactions
+*Take rates are in basis points
+KShs Mns FY22 FY23 FY24 FY25 FY26
+% Change 
+FY26
+% 
+Contribution 
+to Growth 
+FY26
+Global Payments  31.0  33.9  42.4  49.7  63.6 27.9% 0.1%
+Financial Services  1,477.6  2,384.6  3,227.7  4,117.1  6,820.1 65.7% 29.0%
+Withdrawals  1,091.4  1,142.1  1,146.7  1,094.1  1,046.5 (4.4%) (0.5%)
+Deposits  1,098.2  1,169.6  1,268.2  1,408.5  1,508.4 7.1% 1.1%
+Consumer Payments  7,586.5  10,131.2  13,587.9  18,178.3 21,764.6 19.7% 38.5%
+Business Payments  4,468.1  6,614.6  9,406.3  12,253.2 15,210.1 24.1% 31.8%
+Total  15,752.8  21,476.0  28,679.2  37,100.9 46,413.3 25.1% 100.0%
+KShs Trns FY22 FY23 FY24 FY25 FY26
+% Change 
+FY26
+% 
+Contribution 
+to Growth 
+FY26
+Chargeable Value 11.6 15.0 22.7 26.1 30.5 17.0% 129.8%
+Non-Chargeable Value 18.6 19.8 15.0 12.1 11.1 (8.4%) (29.8%)
+Total 30.2 34.9 37.7 38.3 41.7 8.9% 100.0%
+KShs Bns FY22 FY23 FY24 FY25 FY26
+% Change 
+FY26
+% 
+Contribution 
+to Growth 
+FY26
+Chargeable Volume 6.6 8.9 12.0 15.4 19.6 27.6% 45.6%
+Non-Chargeable Volume 9.1 12.6 16.7 21.7 26.8 23.3% 54.4%
+Total 15.8 21.5 28.7 37.1 46.4 25.1% 100.0%
+===== page 31 =====
+SAFARICOM PLC RESULTS BOOKLET
+31
+  
+ 
+ 
+Payments
+Value (KShs Bn) Volume (Mn) Revenue (KShs Bn)
+% 
+Contribution 
+to GrowthFY26 FY25 % YoY FY26 FY25 % YoY FY26 FY25 % YoY
+B2C  6,088.18  5,141.82 18.4%  1,013.73  914.64 10.8%  5.44  4.64 17.3% 10.0%
+C2B  7,152.54  6,823.86 4.8%  6,886.38  6,746.89 2.1%  36.30  33.74 7.6% 31.8%
+B2B  874.65  442.20 97.8%  54.40  55.15 -1.4%  0.61  0.46 33.4% 1.9%
+LNM  2,145.10  1,940.91 10.5%  4,676.80  3,079.88 51.9%  9.29  7.63 21.7% 20.6%
+Pochi  365.61  195.71 86.8%  2,446.92  1,374.64 78.0%  4.00  2.15 86.0% 23.0%
+Others*  473.78  368.89 28.4%  131.91  82.02 60.8%  1.03  0.02   >100.0% 12.6%
+Totals 17,099.86 14,913.39 14.7%  15,210.13  12,253.22 24.1%  56.67  48.64 16.5% 100.0%
+b) Business Payments
+===== page 32 =====
+SAFARICOM PLC RESULTS BOOKLET
+32
+FY26 FY25 % Change 
+Fuliza
+Value of disbursements (KShs Bn)  1,465.8  981.6 49.3%
+Value or Repayment (KShs Bn)  1,487.3  996.7 49.2%
+Repayment vs Disbursal rate 101.5% 101.5% (0.1ppt)
+Average Ticket Size (KShs)  217.9  241.2 (9.7%)
+Revenue (KShs Bn)  6.0  4.1 46.0%
+Distinct Customers (Mn)  17.7  7.9 123.7%
+KCB M-PESA
+Value of disbursements (KShs Bn)  73.8  56.6 30.3%
+Value of Repayment (KShs Bn)  73.4  55.4 32.6%
+Repayment vs Disbursal rate 99.5% 97.8% 1.7ppt
+Average Loan (KShs)  9,651  7,403 30.4%
+Revenue (KShs Bn)  1.0  0.9 10.1%
+One month active KCB M-PESA customers (Mn)  4.4  4.4 (1.3%)
+M-Shwari
+Value of disbursements (KShs Bn)  95.1  96.4 (1.3%)
+Value of Repayments (KShs Bn)  104.0  99.1 4.9%
+Repayment vs Disbursal rate 109.3% 102.8% 6.4ppt
+Average Loan (KShs)  8,992  10,285 (12.6%)
+Revenue (KShs Bn)  1.9  2.2 (14.1%)
+One month active M-Shwari customers (Mn)  7.0  7.3 (4.7%)
+Timiza       
+Value of disbursements (KShs Bn)  28.5  25.9 9.7%
+Volume transacted (Mn)  2.1  2.2 (3.9%)
+Revenue (KShs Bn)  0.4  0.4 9.4%
+Active Customers (k)  95.2  89.1 6.9%
+Merchant OD       
+Value of disbursements (KShs Bn)  42.6  45.7 (6.9%)
+Volume (Mn)  10.6  11.3 (6.3%)
+Revenue (KShs Bn)  0.4  0.4 (7.6%)
+Customers (k)  41.0  45.2 (9.1%)
+Pochi Term Loan    
+Value of disbursements (KShs Bn)  0.8  -   100.0%
+Volume (Mn)  0.03  -   100.0%
+Revenue (KShs Bn)  0.02  -   100.0%
+Customers (k)  0.7  -   100.0%
+Merchant Term Loan    
+Value of disbursements (KShs Bn)  0.3  0.2 46.4%
+Volume (Mn)  0.01  -   100.0%
+Revenue (KShs Bn)  0.01  0.005 11.7%
+Customers (k)  1.0  -   100.0%
+c) Financial Services
+i. Lending
+===== page 33 =====
+SAFARICOM PLC RESULTS BOOKLET
+33
+ FY26 FY25 % Change
+Wealth Management  
+Active Customers (Mn) 2.2  0.6 >100.0%
+Assets Under Management (KShs Bn)  21.0  9.6 >100.0%
+Revenue (KShs Bn)  0.14  0.05 >100.0%
+Insurance  
+LMM Policies issued (K)  94.4  411.0  (77.0%)
+Gross premium written for LMM devices (KShs Mn)  17.8  76.0  (76.6%)
+ii. Wealth Management and Insurance
+ FY26 FY25 % Change
+M-PESA Visa Card
+Active Customers (k)  316.5  195.2 62.1%
+Volume transacted (Mn)  8.5  6.2 36.5%
+Value transacted (KShs Bn)  12.0  8.7 38.1%
+Revenue (KShs Bn)  0.5  0.4 50.6%
+M-PESA Global (International Money Transfer)
+Distinct Customers (Mn)  1.62  1.31 23.0%
+Volume transacted (Mn)  48.6  43.1 12.6%
+Value transacted (KShs Bn)  647.5  557.1 16.2%
+Revenue (KShs Bn)  4.0  3.4 17.5%
+ d) Global Payments
+M-PESA Global (International Money Transfer)
+Launched in FY19, M-PESA Global service enables M-PESA registered customers to send and receive money from countries across the world. 
+M-PESA Global service remittance partnerships include: Western Union, MoneyGram, Ria, WorldRemit, Wave, Remitly among others.
+===== page 34 =====
+SAFARICOM PLC RESULTS BOOKLET
+34
+KShs Bn  FY22  FY23  FY24  FY25  FY26 
+% Change 
+FY26
+% Contribution 
+to Growth 
+FY26
+Voice Outgoing  83.21  80.92  79.51  80.78  81.82 1.3% 8.1%
+Messaging  10.88  11.37  12.28  12.48  11.00 (11.8%) (11.6%)
+Mobile data  48.44  53.60  63.24  72.86  83.35 14.4% 82.5%
+Other SR  9.32  9.79  10.67  11.18  12.63 13.0% 11.4%
+Mobile incoming  9.85  8.06  8.25  7.86  9.07 15.5% 9.6%
+Total  161.70  163.73  173.94  185.16  197.87 6.9% 100.0%
+Service Revenue (SR)  281.11  295.18  329.81  364.28  400.79 10.0%
+% of Connectivity to SR 57.5% 55.5% 52.7% 50.8% 49.4% (1.4%)
+Customers (K)  FY22  FY23  FY24  FY25  FY26 
+% Change 
+FY26
+Rate per MB (Cents) 8.88 6.70 6.40 6.19 5.44 (12.1%)
+Average GBs per user 2.26 3.48 3.70 4.22 4.92 16.6%
+ B. Connectivity Business
+i.	 Connectivity	Revenue	contribution	and	Profile	mix	
+ 
+4G+ Devices
+(Mn)
+Mobile Data ARPU
+(KShs)
+Mobile Data Revenue
+(KShs Bn)
+ FY26 FY25 % YoY FY26 FY25 % YoY FY26 FY25 % YoY
+Mobile Data    30.78 23.36 31.8% 274.00 267.11 2.6%        83.35 72.86 14.4%
+ii. Mobile Data
+Additional Mobile Data KPIs
+===== page 35 =====
+SAFARICOM PLC RESULTS BOOKLET
+35
+KShs Bn  FY22  FY23  FY24  FY25  FY26 
+% Change 
+FY26
+% Contribution 
+to Growth 
+FY26
+FTTH  4.19  4.94  6.48  7.56  9.03 19.5% 67.1%
+FTTB  5.86  7.14  7.25  8.23  8.56 4.0% 14.8%
+Wholesale  1.19  1.41  1.38  1.28  1.48 15.8% 9.2%
+IoT  0.47  0.76  0.84  0.94  1.13 20.8% 8.9%
+Totals  11.72  14.26  15.95  18.00  20.20 12.2% 100.0%
+Service Revenue (SR)  281.11  295.18  329.81  364.28  400.79 10.0%
+% of Connectivity to SR 4.2% 4.8% 4.8% 4.9% 5.0% 0.1%
+‘000s’  FY22  FY23  FY24  FY25  FY26 
+% Change 
+FY26
+   FTTH 166.0 195.7 248.6 301.5 407.1 35.0%
+   FTTB 48.3 52.6 59.5 69.9 83.6 19.7%
+Total Fixed Service 214.3 248.3 308.0 371.3 490.7 7.2%
+IoT Customers 1,209.7 1,495.6 1,536.0 1,658.2 1,979.1 19.4%
+C. Fixed Service & IoT
+i.  Revenue
+ii.  Customers
+===== page 36 =====
+SAFARICOM PLC RESULTS BOOKLET
+36
+5. APPENDIX
+ a. Consolidated statement of comprehensive income 
+  – Safaricom Group
+Group
+Including IAS 29 Impact Excluding IAS 29 Impact
+KShs Mns                                                                              Notes                                                                       FY26 FY25 FY26 FY25
+     Connectivity 211,387.5 192,549.8 211,387.5 193,881.8 
+Voice revenue 84,824.8 81,958.9 81,815.2 80,784.7 
+Messaging revenue 11,170.1 12,559.4 11,000.7 12,477.4 
+Mobile data revenue 92,912.9 78,521.4 83,350.1 72,863.2 
+Mobile incoming revenue 9,475.2 8,136.7 9,070.9 7,856.5 
+Other mobile service revenue 13,004.5 11,373.4 12,563.5 12,074.5 
+M-PESA revenue 182,741.9 161,131.2 182,741.9 161,139.7 
+Mobile service revenue 394,129.4 353,681.0 394,129.4 355,021.5 
+Fixed service & IoT revenue 20,008.0 17,734.4 20,008.0 17,742.0 
+Service revenue 414,137.4 371,415.4 414,137.3 372,763.5 
+Handset revenue and other revenue 6,854.7 13,018.0 6,848.1 13,169.1 
+Other income 6,567.0 4,255.5 6,567.0 4,255.8 
+Total revenue 427,559.1 388,688.9 427,552.4 390,188.3 
+Direct costs                                                                           3B.c (104,419.6) (101,081.3) (104,183.1) (101,807.4)
+Expected credit loss (ECL) on financial assets (4,013.1) (11,146.0) (4,013.1) (11,168.5)
+Contribution margin 319,126.4 276,461.6 319,356.2 277,212.4 
+Contribution margin % 74.6% 71.1% 74.7% 70.0%
+Other operating expenses                                                   3B.d (98,864.4) (104,310.7) (98,864.4) (114,388.7)
+Earnings before interest, tax, depreciation 
+and amortisation (EBITDA) 220,262.0 172,150.9 220,491.9 162,823.7 
+EBITDA margin % 51.5% 44.3% 51.6% 40.0%
+Depreciation & amortisation (73,940.1) (68,100.8) (66,585.5) (65,724.4)
+Operating profit (EBIT) 146,321.9 104,050.1 153,906.4 97,099.3 
+Operating profit margin % 34.2% 26.8% 36.0% 20.0%
+Net finance cost (19,685.0) (20,909.4) (19,685.0) (22,559.5)
+Share of associate & joint venture loss 271.0 (1,177.5) 271.0 (1,177.5)
+Fair value adjustment to investment properties (90.0) 25.0 (90.0) 25.0
+Hyperinflationary monetary gain - 11,222.3 - -
+Profit before income tax 126,817.9 93,210.5 134,402.4 73,387.3 
+Income tax expense (53,141.9) (47,453.3) (53,141.9) (47,453.3)
+Profit after tax 73,676.0 45,757.2 81,260.5 25,934.0 
+Attributable to:     
+Equity holders of the parent 95,608.6 69,798.7 99,665.4 59,568.9 
+Non-controlling interests (21,932.6) (24,041.5) (18,404.9) (33,635.0)
+Profit for the year 73,676.0 45,757.2 81,260.5 25,933.9
+===== page 37 =====
+SAFARICOM PLC RESULTS BOOKLET
+37
+Safaricom Ethiopia
+ Including IAS 29 Impact  Excluding IAS 29 Impact
+KShs Mns                                                                               Notes                                                                       FY26 FY25 FY26 FY25
+     Connectivity 13,867.4 7,473.4 13,867.4 8,805.3 
+Voice revenue 3,009.6 1,174.3 3,009.6 1,344.4 
+Messaging revenue 169.4 82.0 169.4 92.9 
+Mobile data revenue 9,562.7 5,658.2 9,562.7 6,709.8 
+Mobile incoming revenue 714.9 367.0 714.9 433.8 
+Other mobile service revenue 410.8 191.9 410.8 224.3 
+M-PESA revenue 14.4 12.5 14.4 21.0 
+Mobile service revenue 13,881.9 7,485.9 13,881.9 8,826.3 
+Fixed service & IoT revenue 200.9 62.7 200.9 70.3 
+Service revenue                                                                  3D.a 14,082.8 7,548.6 14,082.8 8,896.7 
+Handset revenue and other revenue 397.2 382.8 390.6 533.9 
+Other income 2,875.7 (22.9) 2,875.7 (22.5)
+Total revenue                                                                      3D.a 17,355.7 7,908.5 17,349.0 9,408.1 
+Direct costs                                                                          3D.b (7,253.5) (5,230.3) (7,017.1) (5,956.4)
+Expected credit loss (ECL) on financial assets (78.1) (147.4) (78.1) (169.9)
+Contribution margin 10,023.9 2,530.8 10,253.9 3,281.7 
+Contribution margin % 57.8% 32.0% 59.1% 34.9%
+Other operating expenses                                                  3D.c (25,376.5) (36,223.0) (25,376.5) (46,300.9)
+Loss before interest, tax, depreciation 
+and amortisation (15,352.6) (33,692.2) (15,122.6) (43,019.2)
+EBITDA margin % -88.5% -426.0% -87.2% -457.3%
+Depreciation & amortisation (22,358.1) (20,464.1) (15,003.7) (18,087.7)
+Operating loss (37,710.7) (54,156.3) (30,126.3) (61,106.8)
+Operating loss margin % -217.3% -684.8% -174.0% -650.0%
+Net finance cost (9,164.2) (6,840.3) (9,164.2) (8,490.4)
+Hyperinflationary monetary gain - 11,222.3 - - 
+Loss before income tax (46,874.9) (49,774.3) (39,290.5) (69,597.2)
+Income tax expense (273.6) - (273.6) - 
+Loss after tax (47,148.5) (49,774.3) (39,564.0) (69,597.2)
+b. 1. Consolidated statement of profit or loss 
+  – Safaricom Telecommunications Ethiopia (STE) Plc (in Ksh)
+===== page 38 =====
+SAFARICOM PLC RESULTS BOOKLET
+38
+Safaricom Ethiopia
+ETB Mns                                                                                   Notes                                                                  FY26 (Excl. IAS 29 Impact) FY25 (Excl. IAS 29 Impact) YoY % Change
+     Connectivity 15,672.3 6,824.1 129.7%
+Voice revenue 3,396.1 1,078.5 214.9%
+Messaging revenue 191.5 75.4 154.0%
+Mobile data revenue 10,814.7 5,159.6 109.6%
+Mobile incoming revenue 806.8 334.7 141.1%
+Other mobile service revenue 463.2 175.9 163.3%
+M-PESA revenue 15.8 10.5 50.5%
+Mobile service revenue 15,688.1 6,834.6 129.5%
+Fixed service & IoT revenue 226.5 57.7 292.5%
+Service revenue                                                                        3D.a 15,914.6 6,892.3 130.9%
+Handset revenue and other revenue 444.1 330.7 34.3%
+Other income 3,461.3 (21.7) 16,050.7%
+Total revenue                                                                            3D.a 19,820.1 7,201.3 175.2%
+Direct costs                                                                                3D.b (7,882.5) (4,534.9) 73.8%
+Expected credit loss (ECL) on financial assets (82.9) (136.5) 39.3%
+Contribution margin 11,854.6 2,529.9 368.6%
+Contribution margin % 59.8% 35.1% 24.7ppt
+Other operating expenses                                                       3D.c (27,994.0) (32,005.7)  (12.5%)
+Loss before interest, tax, depreciation 
+and amortisation (16,139.4) (29,475.8) 45.2%
+EBITDA margin % -81.4% -409.3% 327.9ppt
+Depreciation & amortisation (16,756.7) (12,794.7) 31.0%
+Operating loss (32,896.1) (42,270.5) 22.2%
+Operating loss margin % -166.0% -587% 421.0ppt
+Net finance cost (10,299.1) (6,120.1) 68.3%
+Loss before income tax (43,195.2) (48,390.6) 10.7%
+Income tax expense (311.4) - 100.0%
+Loss after tax (43,506.5) (48,390.6) 10.1%
+b. 2 Statement of profit & loss 
+ – Safaricom Telecommunications Ethiopia (STE) Plc (in ETB)
+===== page 39 =====
+SAFARICOM PLC RESULTS BOOKLET
+39
+c. Our Group Structure 
+SUBSIDIARY
+Safaricom: 50%
+Vodacom: 50%
+JOINT VENTUREM-PESA Africa 
+Limited 
+Vodafamily
+Ethiopia Holding
+Company 
+Safaricom: 90%
+Vodacom: 10%
+Vodafone: 1 share   
+100%
+100%
+90%
+59.30%
+M-PESA SA 
+(Proprietary) 
+Limited 
+Comtec 
+Integration 
+Systems
+Comtec Training
+& Management 
+Services
+(Dormant)
+Flexible 
+Bandwidth 
+Services 
+(Dormant)
+East Africa
+Device Assembly
+Kenya (EADAK)
+Limited  
+100%
+Safaricom
+Money Transfer
+Services Limited
+M-PESA
+Holdings Co.
+Limited 
+One
+Communications
+Limited 
+Safaricom
+Ventures Limited
+(formerly Instaconnect
+Limited) 
+DigiFarm
+Kenya 
+Safaricom 
+Insurance 
+Agency Ltd  
+East Africa 
+Tower Company 
+(Dormant) 
+Global 
+Partnership 
+for Ethiopia 
+B.V. 
+Safaricom Plc
+53.37%
+25%
+Safaricom
+Telecommunications
+Ethiopia Plc  
+Safaricom 
+M-PESA Mobile 
+Financial Services
+Plc
+Safaricom 
+Ethiopia
+Foundation
+0.01%
+99.99%
+0.01%
+SAFARICOM PLC 
+Safaricom
+Foundation 
+M-PESA
+Foundation 
+99.99%
+39.9% 35.0% 25.1%
+Vodafone
+Kenya Limited 
+Government 
+of Kenya Other
+SUBSIDIARIES
+The East African
+Marine System
+Limited (TEAMS) 
+Circle Gas (UK)
+Limited
+ASSOCIATES
+KEY
+32.5%
+9.53%
+ASSOCIATES
+SHAREHOLDERS
+Consolidating Entities
+Non-consolidating Entities
+Safaricom
+Spark Fund
+===== page 40 =====
+SAFARICOM PLC RESULTS BOOKLET
+40
+Glossary
+i. Description of M-PESA Profile
+Item Description
+Transfers (P2P) All person-to-person funds transfer transactions to a registered /Unregistered M-PESA subscriber (Excludes 
+transfers or payments to businesses).
+M-PESA Agents A business that has been onboarded to facilitate the transformation of cash to e-value via deposit and vice 
+versa via withdrawal. An M-PESA agent may also be authorized to onboard new subscribers onto Safaricom 
+or M-PESA as well as other sales and cross-sell activities at a commission.
+Withdrawals/ 
+Cash out
+All financial transactions that involve a customer receiving cash from an M-PESA agent or ATM, withdrawn 
+from their M-PESA wallet.
+Deposits/ Cash in All financial transactions that involve a customer giving cash to an M-PESA agent in exchange e-value into their M-PESA wallet.
+Payments
+C2B, B2C and 
+B2B
+C2B (Paybill) All person-to-business transactions which involve transfer of funds from a customer to a business 
+till (typically involving large business & excludes agent deposits or payments to medium or small businesses).
+B2C All business-to-person transactions which involve a transfer of funds from a business till to an individual 
+customer (typically done by large business & excludes agent withdrawals).
+B2B All Business-to-Business transactions which involve transfer of funds from one business till to another 
+business till (Excludes fund transfers within the same business to facilitate business operations).
+Lipa Na M-PESA 
+(LNM)
+All financial transactions that involve payments into or out of Lipa na M-PESA tills (Buy Goods & transacting 
+till).
+LNM has two major use cases;
+• Buy Goods - mainly used for one-off payments to merchants, this is done ‘on the go’, mainly face to face 
+but can also be done remotely.
+Transacting Tills/Business Tills- The M-PESA Business till is an enhancement of the existing Lipa Na M-PESA 
+Buy Goods till that enables business owners to collect payments on the till and use the money collected to 
+make other transactions directly from their till.
+Pochi La Biashara Pochi La Biashara, translated to ‘Business Wallet’ in English, is a product that allows M-PESA registered 
+customers who own informal businesses such as; food vendors, kiosk owners, boda-boda operators, second 
+hand clothes dealers, etc. to receive and separate business funds from personal funds on their M-PESA line.
+Savings and 
+Lending
+M-Shwari The M-Shwari is a micro-credit product which allows customers to borrow money or to complement their 
+savings towards an investment or enterprise.
+The M-Shwari Deposit Account is a micro-savings product which allows customers to securely store their 
+money for a specific purpose or for unexpected events.
+Safaricom provides support to NCBA (a tier 1 Kenyan Bank) in the roll-out of this product.
+KCB-M-PESA The KCB M-PESA is a micro-credit product which gives customers access to loans for an emergency or to 
+fund a project or an enterprise.
+Safaricom provides support to KCB (a tier 1 Kenyan Bank) in the roll-out of this product.
+===== page 41 =====
+SAFARICOM PLC RESULTS BOOKLET
+41
+Fuliza In partnership with Kenyan lenders, NCBA, KCB and Sidian Bank, Safaricom Kenya operates an Overdraft (OD) 
+facility dubbed ‘Fuliza’, a product that enables customers to access unsecured line of credit by overdrawing 
+on M-PESA to cover short-term cash-flow shortfalls subject to an applicable pre-determined limit. Fuliza is 
+available to all M-PESA customers, however the awarding of limits will depend on the customer’s credit 
+scoring and how long they have been using M-PESA.
+Customers who ‘opt in’ on Fuliza are charged a one-off access fee and daily maintenance fees on unpaid loan 
+amounts based on a pre-determined matrix.
+Timiza In partnership with ABSA Kenya, Timiza is a wallet solution that offers easy banking and instant loans to 
+customers. Through *848# or the Timiza app customers are able to get an instant loan, save, send money, 
+pay bills, purchase airtime, and get insurance with Timiza.
+Overdraft facility 
+for businesses 
+(Merchant OD)
+Merchant OD is a loan product in partnership with KCB Bank Kenya (KCB). The service enables business 
+owners on Lipa Na M-PESA to complete payments even with insufficient funds in their till. The service applies 
+when making transactions from a Lipa Na M-PESA Business Till to other Till Numbers and PayBill Numbers, 
+when sending money to an individual, and when withdrawing to the nominated number or at an Agent. The 
+service advances an overdraft of up to KShs 400,000 depending on the business’ limit. The overdraft is 
+offered a 2% one off fee and a tiered daily access fee after the 24-hour free period.
+M-KOPA All financial transactions associated with the M-KOPA proposition, a buy-now-pay later product from the 
+M-KOPA company e.g Devices, Solar. After an initial deposit, customers pay daily instalments via a mobile 
+money service (M-PESA) until paying off the balance. Once this repayment is complete, customers own the 
+unit outright. 
+M-KOPA provides solar home systems and other that innovatively integrate machine-to-machine technology 
+(M2M) with a micro-payment solution. The system includes embedded GSM technology for monitoring and 
+metering usage, while its pay-as-you-go service carries the advantage of no large initial cash outlay.
+After an initial deposit, customers pay daily instalments via a mobile money service (M-PESA) until paying off 
+the balance. Once this repayment is complete, customers own the unit outright. Importantly, this solution is 
+cheaper and healthier than the alternative, kerosene lamps for rural households with no electricity.
+M-KOPA solar is currently available in 750 outlets nationwide in Kenya through the Safaricom distribution 
+network.
+Taasi Pochi 
+(Pochi Term 
+Loan)
+Taasi Pochi is a short-term credit facility in partnership with Sidian Bank and Pezesha Africa Limited, (Pezesha 
+Africa Limited is a Kenyan fintech company that builds and provides digital lending infrastructure for small 
+and medium-sized businesses (SMEs) in Sub-Saharan Africa) It provides instant loans ranging from KES 1,000 
+to KES 250,000 to businesses that operate through the Pochi La Biashara wallet. To qualify, a business must 
+have at least six months of active transactions on the wallet.
+Taasi Till 
+(Merchant Term 
+Loan)
+Taasi Till (Merchant Term Loan) is a financial product provided by Safaricom in partnership with Diamond 
+Trust Bank (DTB) and Asante Finance, (Asante Financial Services Group, is a digital, credit-led neo-bank that 
+provides financial services to Micro, Small, and Medium-sized Enterprises (MSMEs) and individuals in Sub-
+Saharan Africa) targeting businesses that use the Lipa Na M-PESA Buy Goods Till. It offers short-term loans 
+ranging from KES 100 to KES 200,000, with repayment periods of 1, 7, or 21 days. Eligible businesses must 
+have operated the till for at least three months and can only hold one loan per till at a time.
+Ziidi MMF Ziidi MMF is a mobile-based money market fund jointly offered by Safaricom (NSE: SCOM), Standard 
+Investment Bank and ALA Capital Limited. The fund enables customers to invest directly from their M-PESA 
+wallets, earning daily-accrued interest credited to their Ziidi wallet. Regulated by the Capital Markets 
+Authority (CMA), Ziidi MMF offers transparent daily yields, simple onboarding via the M-PESA App or USSD 
+(3345#), and no maximum investment limit, with the daily M-PESA transaction limit of KES 500,000 and a 
+per-transaction limit of KES 250,000 applying. Ziidi Shariah complements the offering by expanding the 
+ecosystem to provide inclusive, Shariah-compliant investment options – The current yield stands at 5.8%
+Ziidi Trader Ziidi Trader is a mobile-based share-trading platform jointly offered by Safaricom (NSE: SCOM), Nairobi 
+Securities Exchange (NSE) and Kestrel Capital (EA) Limited, a licensed investment bank and stockbroker 
+in Kenya. Accessible through the M-PESA App, the platform enables customers to buy and sell NSE-listed 
+shares and corporate bonds directly from their mobile phones, monitor portfolios, and access market insights 
+through a fully digital experience. Operating under the oversight of the Capital Markets Authority (CMA), Ziidi 
+Trader ensures investor protection, transparency, and market integrity, while supporting informed long-term 
+investing through clear disclosures and investor education. The platform allows customers to begin investing 
+from as little as one share, providing a simple, secure, and fully digital access point to Kenya’s capital markets.
+===== page 42 =====
+SAFARICOM PLC RESULTS BOOKLET
+42
+IMT
+International 
+Money Transfer 
+(IMT)
+M-PESA Global 
+Safaricom Plc through its fully owned subsidiary, Safaricom Money Transfer Services Limited (SMTSL), 
+operates remittance services that allows customers to send and receive money to a beneficiary through 
+registered mobile phone numbers in partnership with third party International Money Remittance (IMT) 
+providers. Revenue is earned from transaction fees charged to customers for international money transfers 
+(inbound and outbound).
+M-PESA global enables M-PESA registered customers to send and receive money:
+1. To East Africa: Rwanda, Tanzania & Uganda.
+2. Globally: To millions of Bank accounts and over 500,000 Western Union locations globally.
+3. Through PayPal: Access funds quickly and shop around the world with PayPal mobile money service 
+with M-PESA.
+M-PESA GlobalPay Virtual VISA Card
+M-PESA GlobalPay Virtual VISA Card is a digital prepaid card, launched by Safaricom in partnership with  
+VISA, that links to a user’s M-PESA wallet. The virtual card enables users to make payments to international 
+online merchants for goods and services using their card details.
+The M-PESA GlobalPay virtual VISA card is only used to facilitate CNP (Card Not Present) global payments. 
+Local Payments (those denominated in Kenya shillings) still continue to use the pochi, buygoods or paybill 
+propositions
+AliPay 
+Partnership M-PESA is an integrated into AliPay as a payment method on AliExpress e-commerce.
+E-Commerce
+Paypal 
+Partnership
+Safaricom, PayPal and TransferTo announced a collaboration on 9 April 2018 for a new service that allows 
+movement of funds between M-PESA and PayPal accounts.
+Qualifying M-PESA customers in Kenya can link their PayPal accounts to their M-PESA wallets, enabling 
+them to easily and securely buy goods and services from merchants around the globe.
+Smart Lifestyle 
+Channels
+M-PESA 
+Consumer App
+The M-PESA App for consumers delivers the suite of M-PESA solutions to our consumers in a customer 
+centric approach. This has redesigned the M-PESA customer experience journey to reduce demand in Call 
+Centre and simplify multiple payments. It serves as a one stop shop for our customers with smartphone 
+devices for various solutions.
+M-PESA Business 
+App
+M-PESA for Business App allows merchants, agents and businesses to better visualize their collections and 
+spend, see full statements and transact directly from their M-PESA Business till.  The App provides users with 
+a faster and simpler payment experience. Its an alternative to the USSD service *234# Option 2.
+M-PESA Bill 
+Manager
+This is a service that allows customers to invoice and reconcile payments against the invoices, memorizing 
+all Paybills and account numbers and better still, a way for them to be reminded of the bill payment due 
+dates. This is a solutions targeted to billers only. It can be accessed by dialling *234# then selecting M-PESA 
+Products followed by Bill Manager.
+Insurance Safaricom Insurance Agency Limited, a subsidiary of Safaricom PLC is a fully licensed Agency offering 
+insurance services. Agency services were launched in August 2024 with insurance services embedded on 
+devices sold through Safaricom’s retail channels.
+===== page 43 =====
+SAFARICOM PLC RESULTS BOOKLET
+43
+Other 
+Disclosures
+Chargeable 
+transactions
+Chargeable transactions - Includes all complete financial transactions that are initiated by a customer that 
+are eligible for charging
+Charged transaction - Includes all complete financial transactions that are initiated by a customer for which 
+M-PESA is compensated either by the customer or a partner
+Zero-Rated (Business decision) - Includes all complete financial transactions that are initiated by a customer 
+for which M-PESA has made a business decision not to charge
+Example 1: All buy-goods transactions originating from the Safaricom dealer network are zero-rated (Including 
+those above Kes 200
+Zero-Rated (Regulatory Mandate) - Includes all complete financial transactions that are initiated by a customer 
+that we are mandated not to charge by a regulator
+Example 1: Kadogo Transactions – This is a low value financial transaction below Kes 101 on P2P transfers, 
+pochi and pay bill and below Kes 201 on buy goods that are zero-rated under the approved Central Bank of 
+Kenya Tariff. Notable exceptions may be applied to the above general rule from time to time.
+===== page 44 =====
+SAFARICOM PLC RESULTS BOOKLET
+44
+Abbreviation
+ARPU Average revenue per user
+CAGR Compound Annual Growth Rate
+Churn Total gross customer disconnections in the period divided by the average total customers in the period
+CVM Customer Value Management
+2G Second-generation Technology
+3G Third-generation Technology
+4G Fourth-generation Technology
+FTTH Fibre to the Home
+Bn Billion
+LNM Lipa na M-PESA
+LTE Long-Term Evolution
+Mn Million
+MTR Mobile Termination Rate
+MSMEs Micro Small and Medium Enterprises
+IFRS International Financial Reporting Standards
+IoT Internet of Things
+MB Megabyte
+Ppt Percentage points
+SMS Short Message Service
+ROU Rights of Use
+Trn Trillion
+AML Anti-money Laundering
+KYC Know Your Customer
+YoY Year-on-year
+AI Artificial Intelligence
+GBs Gigabytes
+===== page 45 =====
+Safaricom PLC 
+(Incorporated in the Republic of Kenya)
+Registered office
+Safaricom House, Waiyaki Way, Westlands
+P.O. Box 66827-00800, Nairobi
+Telephone: +254 722 00 3272
+Website: www.safaricom.co.ke
+Registrars
+Image Registrars Limited
+5th Floor, Absa Plaza, Loita Street
+P.O. Box 928-00100, Nairobi
+Telephone: +254 709 170 000
+Email; Info@image.co.ke
+Website: www.image.co.ke
+Auditors
+Ernst & Young LLP
+Kenya Re Towers, Off Ragati Road
+P.O. Box 44286-00100, Nairobi
+Telephone: +254 20 2886000
+Investor Relations
+Safaricom House, Waiyaki Way, Westlands
+P.O. Box 66827-00800, Nairobi
+Telephone: +254 722 00 6218/4233/4746
+Email: investorrelations@safaricom.co.ke
+Website: www.safaricom.co.ke/investor-relations
+Corporate Information

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="docx-page-size" content="A4">
+<title>MobileMoney AI 时代质量围栏体系预研报告</title>
+<style>
+:root {
+  --ff-body: "SimSun", "宋体", serif;
+  --ff-heading: "SimHei", "黑体", sans-serif;
+  --fs-body: 12pt;
+  --fs-h1: 16pt;
+  --fs-h2: 14pt;
+  --fs-h3: 12.5pt;
+  --fs-small: 10.5pt;
+  --fs-cover-title: 26pt;
+  --fs-cover-sub: 14pt;
+  --lh-body: 1.6;
+  --lh-heading: 1.35;
+  --fw-bold: 700;
+  --fw-normal: 400;
+  --color-primary: #1A4E8A;
+  --color-text: #212121;
+  --color-muted: #5A5A5A;
+  --color-border: #C9D4E0;
+  --color-bg: #F2F6FA;
+  --color-callout-bg: #EEF4FB;
+  --spacing-paragraph: 0.6em;
+  --spacing-section: 1.6em;
+  --margin-page: 2.54cm 2.6cm 2.54cm 2.6cm;
+  --page-content-width: 15.8cm;
+}
+@page { margin: 2.54cm 2.6cm; @bottom-center { content: counter(page); font-family: var(--ff-body); font-size: var(--fs-small); color: var(--color-muted); } }
+@page cover { margin: 2.54cm 2.6cm; @bottom-center { content: none; } }
+section[role="cover"] { page: cover; }
+body { max-width: var(--page-content-width); margin-left: auto; margin-right: auto; font-family: var(--ff-body); color: var(--color-text); }
+p { font-family: var(--ff-body); font-size: var(--fs-body); line-height: var(--lh-body); text-align: justify; text-indent: 2em; margin: 0 0 var(--spacing-paragraph) 0; }
+h1 { font-family: var(--ff-heading); font-size: var(--fs-h1); font-weight: var(--fw-bold); color: var(--color-primary); line-height: var(--lh-heading); text-align: left; text-indent: 0; margin: var(--spacing-section) 0 0.7em 0; }
+h2 { font-family: var(--ff-heading); font-size: var(--fs-h2); font-weight: var(--fw-bold); color: var(--color-text); line-height: var(--lh-heading); text-align: left; text-indent: 0; margin: 1.2em 0 0.55em 0; }
+h3 { font-family: var(--ff-heading); font-size: var(--fs-h3); font-weight: var(--fw-bold); color: var(--color-primary); line-height: var(--lh-heading); text-align: left; text-indent: 0; margin: 1em 0 0.45em 0; }
+table { border-collapse: collapse; width: 100%; margin: 0.4em 0 1em 0; }
+caption { font-family: var(--ff-heading); font-size: var(--fs-small); font-weight: var(--fw-bold); color: var(--color-primary); text-align: left; text-indent: 0; margin-bottom: 0.3em; }
+th { font-family: var(--ff-heading); font-size: var(--fs-small); font-weight: var(--fw-bold); color: var(--color-primary); background: var(--color-bg); border: 1px solid var(--color-border); padding: 5px 7px; text-align: left; text-indent: 0; line-height: var(--lh-body); }
+td { font-family: var(--ff-body); font-size: var(--fs-small); color: var(--color-text); border: 1px solid var(--color-border); padding: 5px 7px; text-align: left; text-indent: 0; line-height: var(--lh-body); vertical-align: top; }
+ul, ol { margin: 0 0 var(--spacing-paragraph) 0; }
+li { font-family: var(--ff-body); font-size: var(--fs-body); line-height: var(--lh-body); text-align: justify; text-indent: 0; }
+.cover-kicker { font-family: var(--ff-heading); font-size: var(--fs-cover-sub); color: var(--color-muted); text-align: center; text-indent: 0; margin-top: 5.5cm; }
+.cover-title { font-family: var(--ff-heading); font-size: var(--fs-cover-title); font-weight: var(--fw-bold); color: var(--color-primary); text-align: center; text-indent: 0; line-height: var(--lh-heading); margin: 0.6em 0; }
+.cover-sub { font-family: var(--ff-body); font-size: var(--fs-cover-sub); color: var(--color-text); text-align: center; text-indent: 0; margin: 0.4em 0; }
+.cover-meta { font-family: var(--ff-body); font-size: var(--fs-body); color: var(--color-muted); text-align: center; text-indent: 0; margin-top: 3.2cm; }
+.toc-title { font-family: var(--ff-heading); font-size: var(--fs-h1); font-weight: var(--fw-bold); color: var(--color-primary); text-align: center; text-indent: 0; margin-bottom: 1em; }
+.toc-list, .toc-list ol, .toc-list ul { list-style: none; }
+.toc-list li { font-family: var(--ff-body); font-size: var(--fs-body); text-indent: 0; text-align: left; margin: 0.35em 0; }
+.toc-list ol li { font-size: var(--fs-small); color: var(--color-muted); margin: 0.2em 0 0.2em 1.5em; }
+.executive-summary td { background: var(--color-callout-bg); border: 1px solid var(--color-border); padding: 10px 12px; }
+.executive-summary p { text-indent: 0; margin: 0 0 0.4em 0; }
+.note { font-size: var(--fs-small); color: var(--color-muted); text-indent: 0; }
+</style>
+</head>
+<body>
+
+<section role="cover">
+  <p class="cover-kicker">MobileMoney 质量围栏预研团队</p>
+  <p class="cover-title">MobileMoney AI 时代<br>质量围栏体系预研报告</p>
+  <p class="cover-sub">资金不变量第 0 层门禁 · 数据不动证据动 · 可立项方案</p>
+  <p class="cover-meta">版本 v1.0（供立项汇报）｜2026 年 12 月 28 日</p>
+  <p class="cover-meta">读者：MobileMoney Fintech 质量看护人及技术管理层</p>
+</section>
+
+<section role="cover">
+<nav class="doc-toc" aria-label="文档目录">
+  <p class="toc-title">目录</p>
+  <ol class="toc-list">
+    <li><a href="#section-1">1. 执行摘要</a></li>
+    <li><a href="#section-2">2. 基线评审结论：继承什么、修正什么</a></li>
+    <li><a href="#section-3">3. 大厂机制对比矩阵（浓缩）</a></li>
+    <li><a href="#section-4">4. 领域约束：为什么通用围栏不够用</a>
+      <ol>
+        <li><a href="#section-4-1">4.1 资金守恒是监管义务，不是最佳实践偏好</a></li>
+        <li><a href="#section-4-2">4.2 数据不出境是硬约束且在收紧</a></li>
+        <li><a href="#section-4-3">4.3 ToB 多局点：版本碎片化、配置漂移、监管异构、审计穿透</a></li>
+      </ol>
+    </li>
+    <li><a href="#section-5">5. 质量围栏体系设计要点</a>
+      <ol>
+        <li><a href="#section-5-1">5.1 两层门禁：第 0 层资金不变量 + 第 1 层七阶段回路</a></li>
+        <li><a href="#section-5-2">5.2 三级否决序风险分级（前面的判定否决后面的）</a></li>
+        <li><a href="#section-5-3">5.3 跨局点飞轮："数据不动，证据动"四步</a></li>
+        <li><a href="#section-5-4">5.4 围栏成本分级：变更风险 × 局点资源</a></li>
+        <li><a href="#section-5-5">5.5 分级器六项自校准（缺一不上线）</a></li>
+        <li><a href="#section-5-6">5.6 反假通过</a></li>
+      </ol>
+    </li>
+    <li><a href="#section-6">6. 路线图与成对度量</a>
+      <ol>
+        <li><a href="#section-6-1">6.1 三阶段路线图（每阶段带验收判据）</a></li>
+        <li><a href="#section-6-2">6.2 十对成对指标（每个效率指标配一个稳定性护栏，防 Goodhart）</a></li>
+      </ol>
+    </li>
+    <li><a href="#section-7">7. 风险与反证（立项必须正视）</a></li>
+    <li><a href="#section-8">8. 证据附录</a>
+      <ol>
+        <li><a href="#section-8-1">8.1 证据分级定义（本报告统一口径）</a></li>
+        <li><a href="#section-8-2">8.2 核心来源精选（完整清单见各分册）</a></li>
+        <li><a href="#section-8-3">8.3 证据缺口诚实清单（合并三分册"未找到公开证据"节）</a></li>
+        <li><a href="#section-8-4">8.4 设计决策性质对照（沿用 05§8 口径，摘要）</a></li>
+      </ol>
+    </li>
+  </ol>
+</nav>
+</section>
+
+<section role="body" data-page-restart="1">
+
+<p class="note">场景：云原生容器化金融钱包，ToB 交付非洲/中亚/南美 unbanked 地区，最大局点肯尼亚 M-Pesa。本报告为五份预研分册（01 PPT 独立分析 / 02 国内大厂调研 / 03 国外大厂调研 / 04 领域约束调研 / 05 体系设计）的浓缩提炼，细节与全部来源见各分册。</p>
+
+<h1 id="section-1">1. 执行摘要</h1>
+
+<table class="executive-summary">
+<tbody>
+<tr><td>
+<p><strong>核心主张（一句话）</strong>：在通用七阶段质量围栏之上，加一层"资金不变量第 0 层门禁"——测试全绿但账不平，照样不放行；用"可逆性+硬资格排除"替代主观风险打分起步，用"数据不动、证据动"重建跨局点反馈飞轮，用"变更风险×局点资源"二维矩阵控制围栏自身成本，并让风险分级器自身被抽样复核与逃逸率校准看护。</p>
+</td></tr>
+</tbody>
+</table>
+
+<p><strong>三个继承点</strong>（基线 PPT 骨架正确，直接继承）：</p>
+<ul>
+<li><strong>乘法公式是木桶判据</strong>：质量看护 = 确定性门禁 × 独立验证 × 证据链 × 人在环治理 × 反馈飞轮，任一因子归零整体归零；阿里云金融可信框架独立提出同构公式，相互印证。</li>
+<li><strong>门禁的对象是状态转换而非代码</strong>："审批可被说服，门禁不可绕过"，每次状态转换须有可执行判据、具名 owner、例外到期；Google SRE 错误预算政策是公开范本。</li>
+<li><strong>可控自治</strong>：AI 自治每升一级，门禁/证据/审计要求提高而非降低；配套成对指标防 Goodhart、反假通过清单与诚实收录负向证据的纪律。</li>
+</ul>
+
+<p><strong>五个缺口的解法</strong>（本预研的领域特化）：</p>
+<table>
+<caption>表 1 基线五缺口与解法对照</caption>
+<thead><tr><th>基线缺口</th><th>解法</th><th>关键依据</th></tr></thead>
+<tbody>
+<tr><td>① 资金不变量未升为一级门禁</td><td>L0-1~L0-7 第 0 层门禁（写入期约束+旁路核对+双跑四对比）</td><td>肯尼亚 Reg 25 监管义务；蚂蚁 TRaaS；建行双机并行</td></tr>
+<tr><td>② ToB 多局点维度缺失</td><td>one-track 单主干+GitOps overlay+"数据不动证据动"四步飞轮</td><td>爱立信 15 年 one-track；Argo CD；AREX 序列化期脱敏</td></tr>
+<tr><td>③ 围栏自身成本未分级</td><td>风险×资源二维矩阵+S 档最小围栏集；资金档不降级、中心代跑</td><td>GitHub 三档验证成本实证；微众单位账户成本口径</td></tr>
+<tr><td>④ 正向数据多为厂商自报</td><td>厂商自报数字一律不进 ROI；收益测算只用本项目试点实测基线</td><td>METR/DORA A 级负向证据比自报更硬</td></tr>
+<tr><td>⑤ 分级器自身无人验证</td><td>六项自校准闭环（抽样复核/逃逸率/干净记录 runbook 等），缺一不上线</td><td>Anthropic 自报漏检 17%；RADAR runbook 纪律</td></tr>
+</tbody>
+</table>
+
+<p><strong>立项建议</strong>：批准三阶段路线（0-90 天制度+最小围栏 → 3-6 月验证自动化+飞轮管道 → 6-12 月分级器+多局点推广）。Phase 1 启动包全部为纯策略/低算力项，不依赖采购大厂平台；重资产项全部后置且带准入门槛。</p>
+
+<p style="border-left:3px solid var(--color-primary);background:var(--color-callout-bg);padding:8px">&nbsp;&nbsp;<strong>三条不可妥协底线</strong>：账不平不放行；合规人防不因 AI 降档；厂商自报数字不进 ROI。</p>
+
+<h1 id="section-2">2. 基线评审结论：继承什么、修正什么</h1>
+
+<p>基线《AI时代质量看护体系深度调研报告》PPT（28 页）是一份优秀的"通用范式层"预研：乘法公式给出失效判定而非能力清单；七阶段控制回路+三条贯穿线结构完整；反证纪律罕见诚实（主动收录 METR 慢 19%、DORA 稳定性恶化、Google AutoCommenter A/B 无提速等负向数据）。骨架直接继承。</p>
+
+<p>但到 MobileMoney 落地存在五个缺口（见表 1），本质是缺一次<strong>领域特化</strong>：PPT 隐含"一家公司、一条流水线、一个生产环境"假设，而我们是同一钱包内核交付多国多局点、监管异构、数据不出境、局点资源受限的 ToB 金融交付方。</p>
+
+<h2>两处 PPT 口径修正（引用前必读）</h2>
+
+<p><strong>修正一：蚂蚁 HOP 不是资金核对系统。</strong>HOP 是蚂蚁密算开源的高阶程序（High-Order Program）大模型可信应用框架，以 act/check/check final/commit 算子约束大模型可靠性（官方新闻稿可证）。资金核对/双跑证据应引 <strong>TRaaS 旁路实时核对</strong>与<strong>建行双机并行四对比</strong>，二者不可混用。本方案把 HOP 用于其正确位置：执行协议的可逆性分层。</p>
+
+<p><strong>修正二：DORA 2024 交付吞吐是 −1.5%，不是 +2.1%。</strong>AI 采用率每 +25%，交付吞吐 <strong>−1.5%</strong>、交付不稳定性 <strong>+7.2%</strong>；+2.1% 实为个人生产力口径，PPT 混用。这一修正强化而非削弱结论：吞吐与稳定性必须成对度量。</p>
+
+<p>另有命名核实修正（不影响机制本体）：Google "TAP 推测性测试"非官方术语，官方口径为"乐观合入+失败概率模型选测"；字节内部单测工具名"TestGPT"未找到官方出处；GitHub "71% 可操作/29% 沉默"三数未找到官方原文，不予引用。</p>
+
+<h1 id="section-3">3. 大厂机制对比矩阵（浓缩）</h1>
+
+<p>十家对比，五要素映射（门禁/独立验证/证据链/风险分层/反馈飞轮，★=该家最强项），可迁移性分三档：直接迁移 / 改造迁移 / 不宜照搬。证据等级为本报告统一口径（详见 §8.1）。<strong>所有提效/检出率数字均为厂商自报，未经独立审计。</strong></p>
+
+<table>
+<caption>表 2 国内外大厂质量看护机制对比矩阵</caption>
+<thead><tr><th>厂商</th><th>核心机制</th><th>五要素覆盖</th><th>最强启示</th><th>证据</th><th>可迁移性</th></tr></thead>
+<tbody>
+<tr><td>腾讯</td><td>CodeBuddy AICR（P0/P1 阻断+文件:行号证据+支付 diff 双签）；WeTest MR 门禁+量化红线+假通过治理；Security PoC 实证</td><td>门禁★/证据链/飞轮；独立验证弱</td><td>评审约束模板+治理红线纯流程可复制；"漏洞结论靠可执行 PoC 不靠模型自述"</td><td>B（自报：检出 +44%、微信交付周期 −31%）</td><td>直接（模板/红线/假通过清单）；PoC 平台改造（私有化+局点隔离）</td></tr>
+<tr><td>字节</td><td>LLM 单测+流量蒸馏+编译/路径/断言工程闭环；SmartEye 精准测试；Fastbot 遍历；AgentKit 裁判 Agent 六维评测</td><td>独立验证★/飞轮/分层</td><td>"模型生成≠有效测试，必须过工程验证闭环"；"crash 率低可能是测试器自己坏了"——测量器自身反证</td><td>B；Fastbot 开源 A（自报：人效 +40%）</td><td>改造（流量蒸馏须局点内脱敏，回流结构非数据）；万台真机遍历不宜照搬</td></tr>
+<tr><td>阿里</td><td>AutoWonder 多 Agent 流水线（开源）："AI 评审≠门禁通过、通过≠授权合入"；工单携带版本+证据流转；问答≠审批；回执核对</td><td>五要素齐全★</td><td>交接纪律可直接抄进现有多 Agent/人工混合流程；"换轮≠外部操作没发生"</td><td>开源 A + 官方 B（自报：八成工单自主完成）</td><td>直接（纪律）；全量数字人小队暂缓（先单 Agent+人工评审起步）</td></tr>
+<tr><td>蚂蚁</td><td>TRaaS 旁路实时核对（明细/汇总/自校验+时效分层+变更前规则先行+熔断）；SOFAActs 全因子校验（返回值+DB+异常）；HOP act/check final/commit 可逆性协议</td><td>独立验证★/门禁/飞轮</td><td>资金不变量第 0 层门禁最直接的工业证据；"按可逆性分层比风险打分更硬"；"提交后不重试"即幂等纪律</td><td>TRaaS B；SOFAActs/HOP 开源 A（自报：千亿级秒级核对、可靠性 99%+）</td><td>直接（旁路核对形态+HOP 算子语义写进执行协议）；密态计算暂缓</td></tr>
+<tr><td>华为</td><td>可信一号文（可信&gt;功能&gt;进度，Committer 制度）；CodeArts Check 门禁（2000+ 规则）；质量 Subagent 分工；灰度+环境变量基线管理</td><td>门禁★/证据链/人在环</td><td>"质量优先级不可被进度说服"的最高层制度表达；环境变量基线对比治理局点配置漂移</td><td>B；信通院 4+ 评级依据 AIIA/T 0215-2025 标准（自报：鸿蒙千行错误率 −80%+）</td><td>直接（章程+Committer+灰度基线）；码道平台改造（绑定华为云生态）；"军规十条"流传版 D 级不引原文</td></tr>
+<tr><td>Google</td><td>AutoCommenter（抑制/盲评/有用率飞轮）；Critique OWNERS+readability 硬门禁；TAP 乐观合入+绿色主干+自动回滚；SRE 错误预算</td><td>门禁★/飞轮★</td><td>错误预算=最纯粹的状态转换门禁；A/B 显示评审总时长无显著变化——"评论有用率 80%"不等于质量提升</td><td>论文 B；SRE 官方 B</td><td>直接（错误预算政策，纯策略+监控）；TAP 全量依赖图/自训 T5 不宜照搬（无此算力与语料）</td></tr>
+<tr><td>Meta</td><td>RADAR 多级漏斗（来源分类→硬资格排除 SOX→DRS 风险分→LLM 评审→确定性验证+延迟落地）；TestGen-LLM 四层过滤器</td><td>风险分层★/独立验证★</td><td>合规责任不可由模型置信度承担（SOX 代码永不进自动漏斗）；"假设 LLM 产出大概率不合格，用确定性过滤器筛"</td><td>RADAR 预印本 C；TestGen FSE 论文 B（自报：回滚 1/3、事故 1/50 系观察性对比含选择偏差）</td><td>直接（硬资格排除+四层过滤器，第④层特化为资金断言）；DRS 分级器改造（冷启动+自校准）</td></tr>
+<tr><td>Microsoft/GitHub</td><td>微软 AI 评审覆盖 &gt;90% PR（建议不直接提交、commit 归因）；Copilot 多审查者投票/聚合+Lite/Balanced/Max 三档成本分层；agent PR 红旗清单（CI gaming 硬阻断）</td><td>独立验证/分层★/飞轮</td><td>消误报靠投票而非更强模型；档位=按变更风险配置验证成本；dotnet/runtime 自报 agent PR 验证税更高</td><td>官方 B；CORE FSE 论文 B；dotnet 复盘 B/C（自报：6000 万+评审）</td><td>直接（红旗清单+PR 三问）；三档机制改造（自建投票/聚合，价格为成本结构参照非预算依据）</td></tr>
+<tr><td>Anthropic</td><td>六层检查+回滚兜底；0/1/2 风险分级人审（agent 不算人、批准绑定 commit）；Approvals 结果数据校准分类器；"Any incidents are now an eval"每日外环</td><td>五要素全覆盖★（人在环+飞轮最完整）</td><td>分类器用事故/revert 等结果数据而非评审评论校准；官方自报分类器漏检 ~17%、93% 权限弹窗被盲批——分类器不能替代高风险人防</td><td>官方 B（自报：revert −40%+，前后对比无对照组）</td><td>直接（0/1/2 路径规则版+commit 绑定+事故 eval）；"96% 变更 ≤1 人审"激进水位不宜照搬（消费级软件可分钟级回滚，钱包错账不可逆）</td></tr>
+<tr><td>JPMorgan</td><td>ARC-V 需求驱动多智能体验证：ESRA 需求 rubric 评分+AC2 验收标准↔代码映射+PA 独立复核；修复行→引入 commit→ticket 全链路回溯</td><td>证据链★/独立验证/左移</td><td>唯一强监管金融机构公开样本：需求人批+双人 peer review 不因 AI 减免——与 RADAR 排除 SOX 同构；90 人团队规模与我们相仿</td><td>FSE 2026 论文 B（自报：79% 为 precision 口径，样本有限）</td><td>改造（需求 rubric+AC 映射对 ToB 局点需求尤其值钱；GPT-4o-mini 级模型成本可承受）</td></tr>
+</tbody>
+</table>
+
+<p><strong>跨厂商共同结论</strong>（多个独立样本收敛，可信度最高）：</p>
+<ul>
+<li><strong>AI 验证可以加层，合规人防不能减层</strong>——Meta（SOX 排除）、Anthropic（计费/凭据路径永远要人）、JPMorgan（双人评审保留）三家独立收敛。</li>
+<li><strong>模型产出必须过确定性过滤器/独立核验，模型无裁量权</strong>——Meta 四层过滤器、字节工程闭环、AgentKit 裁判 Agent、HOP check final、微软 CORE 同构。</li>
+<li><strong>分级器/测量器自身必须被验证</strong>——RADAR runbook 60 天干净记录、Fastbot VC 覆盖率交叉验证、Claude Approvals 结果数据外环同构。</li>
+<li><strong>证据强度排序：开源代码 &gt; 第三方评级 &gt; 同行评审论文 &gt; 具名演讲 &gt; 发布会数字</strong>；全部正向提效数字为厂商自报，无一经过独立审计。</li>
+</ul>
+
+<h1 id="section-4">4. 领域约束：为什么通用围栏不够用</h1>
+
+<h2 id="section-4-1">4.1 资金守恒是监管义务，不是最佳实践偏好</h2>
+
+<p><strong>肯尼亚 NPS Regulations 2014 Reg 25</strong>：PSP 客户资金全部进入信托基金，余额<strong>任何时点不得低于应付客户的电子货币负债</strong>（客户资金 100% 备付），须逐日核算证明；Reg 10 规定信托管理失败可直接吊照。加纳 BoG 2026 指令（专用结算账户与运营账户严格隔离）同构。资金守恒校验器可做成共性内核，科目映射做成局点配置。</p>
+
+<p><strong>Reg 43/43(2)</strong>：单笔/月度限额是 CBK 可调整的<strong>监管配置项</strong>（2023 年起单笔 KES 250,000），必须版本化并纳入配置门禁与漂移检测。Reg 44/45 要求按面值赎回、禁放贷。</p>
+
+<p>工程侧金标准齐备：Beancount/TigerBeetle 把借贷平衡做成<strong>写入期约束</strong>（非测试级）；Stripe 幂等语义+dedup-in-commit（去重与资金移动同事务）；建行双机并行"报文/批量/数据/账务四对比"（全量生产流量双发，差异清零才切流）；支付宝实时核对+熔断止血。</p>
+
+<h2 id="section-4-2">4.2 数据不出境是硬约束且在收紧</h2>
+
+<ul>
+<li>肯尼亚 DPA 2019 Sec 50 + 2021 Reg 26：支付系统落入"受保护计算机系统"，须境内服务器/数据中心处理；个人数据出境须保障证明，敏感数据双要件。</li>
+<li>尼日利亚 CBN 通函：<strong>2027-01-01 起支付交易数据强制境内存储管理</strong>（硬期限）。</li>
+<li>乌兹别克 ZRU-547 Art 27-1：2026 年修法放宽一般个人数据，但<strong>电信用户数据仍锁境内</strong>——钱包与运营商强绑定（USSD/手机号实名），钱包用户数据大概率被认定为电信用户数据（此为推断，须当地法务确认）。</li>
+</ul>
+
+<p>结论：<strong>生产数据（含事故现场）默认不出境，反馈飞轮必须按"数据不动、证据动"重构</strong>（§5.3）。</p>
+
+<h2 id="section-4-3">4.3 ToB 多局点：版本碎片化、配置漂移、监管异构、审计穿透</h2>
+
+<p>同一内核多国交付：局点版本不齐、M-Pesa 参数≠其他局点、各国央行要求各异。电信与银行两个 ToB 重交付行业给出同一答案：<strong>单主干代码+版本化局点参数+GitOps 漂移门禁+分批放量</strong>（爱立信 one-track 15+ 年、建行"一套模型两套代码"）。</p>
+
+<p><strong>Reg 23 外包条款</strong>：外包不改变 PSP 对客户义务，合同须保证 CBK 对第三方（即我们）穿透监督——既是合规义务，也是把"脱敏证据回传+质量责任契约"写入客户合同的抓手。</p>
+
+<p>巴西 Pix 监管 SLA（50% 交易 2.8 秒 / 99% 交易 4.6 秒内结算）须纳入性能门禁；MED 欺诈追回机制要求预留监管级冲正/追偿账务能力。</p>
+
+<h1 id="section-5">5. 质量围栏体系设计要点</h1>
+
+<h2 id="section-5-1">5.1 两层门禁：第 0 层资金不变量 + 第 1 层七阶段回路</h2>
+
+<p>第 1 层任何阶段的全绿证据<strong>不能豁免</strong>第 0 层；第 0 层核对差异直接触发发布冻结与熔断。"资金正确性 &gt; 功能 &gt; 进度"写入交付章程（华为可信一号文同构）。</p>
+
+<table>
+<caption>表 3 第 0 层七项资金不变量门禁（L0-1~L0-7）</caption>
+<thead><tr><th>#</th><th>不变量</th><th>关键判据</th><th>触发时机</th></tr></thead>
+<tbody>
+<tr><td>L0-1</td><td>借贷平衡</td><td>每笔分录按币种求和=0（容差 0）；整数最小货币单位、禁 float；舍入残差入真实科目</td><td>写入期（引擎/DB 约束级）+CI 静态规则</td></tr>
+<tr><td>L0-2</td><td>资金守恒</td><td>信托/备付余额 ≥ 客户电子货币负债任何时点成立（Reg 25）；缓存余额=append-only 日志重放；更正只用冲正分录</td><td>旁路核对实时/准实时+逐日核算报表</td></tr>
+<tr><td>L0-3</td><td>幂等</td><td>幂等键=业务自然键；去重约束+分录+余额更新同一事务原子提交；重试语义契约化；不可逆操作提交后不重试</td><td>写入期约束+契约测试门禁</td></tr>
+<tr><td>L0-4</td><td>三环对账</td><td>内部不变量（实时）/在途 suspense 账龄告警/外部渠道逐笔匹配；任一差异=sev-0 停线</td><td>实时→T+H→T+1 按局点资源分档</td></tr>
+<tr><td>L0-5</td><td>限额熔断</td><td>监管限额 Git 化受控配置；核对不一致自动熔断止血；预留受控冲正/追偿通道</td><td>配置变更门禁+运行时熔断</td></tr>
+<tr><td>L0-6</td><td>双跑四对比</td><td>大版本/迁移：生产流量双发影子内核，报文/批量/数据/账务四对比差异清零才切流；回滚≠账本回滚，须预演资金补偿</td><td>大版本发布前置门禁</td></tr>
+<tr><td>L0-7</td><td>变更前规则先行</td><td>触碰资金路径的变更，发布前必须新增对应核对规则，核对覆盖率纳入准出</td><td>发布门禁前置项</td></tr>
+</tbody>
+</table>
+
+<p>独立验证要求：核对引擎旁路无侵入、与实现完全解耦——<strong>实现方不能自证账平</strong>；影子双跑验收对象必须含账务副作用，不只是接口返回值。</p>
+
+<p>第 1 层七阶段（需求→设计→开发→测试→发布→运行→复盘）每次状态转换满足门禁三要素（可执行判据/具名 owner/例外到期）。关键判据举例：需求阶段 AC 强制 Given/When/Then 且含资金不变量条目（JPMorgan ESRA 式 rubric）；开发阶段 0/1/2 人审+批准绑定 commit+CI 削弱零命中；发布阶段错误预算充足+L0-6/L0-7 前置+回滚预案含资金补偿并演练过；复盘阶段根因定位到"哪一层本应拦住它"+事故→eval 未建不算复盘完成。资金/监管路径<strong>无例外通道</strong>。</p>
+
+<h2 id="section-5-2">5.2 三级否决序风险分级（前面的判定否决后面的）</h2>
+
+<ul>
+<li><strong>硬资格排除（第一优先）</strong>：资金账务/清结算/对账/密钥/监管报送路径，无论 AI 置信度多高一律人审——Meta SOX 排除、Anthropic 永远要人路径、JPMorgan 不降档三独立样本共同结论。</li>
+<li><strong>可逆性二分（第二优先）</strong>：不可逆操作（支付/退款/写生产库/外发通知）=高危，无需分级器判断；显式标记 requires_commit、只在提交阶段执行、提交后不重试；check final 交未参与执行的子智能体独立核验（HOP 算子语义写进执行协议即可，不必引入框架）。</li>
+<li><strong>路径规则版 0/1/2 人审（起步形态）</strong>：资金/监管路径 2 人、局点配置 1 人+参数校验、文档 0 人；由变更内容定级而非作者；agent 批准不算人；批准绑定 commit（新 commit 重批）；问答≠审批、产物变更原批准作废。</li>
+<li><strong>分类器后置（6-12 月才引入）</strong>：用结果数据（事故/revert/fix-forward/灰度失败）而非评审评论校准，必须带 §5.5 自校准闭环才准上生产，阈值比 Meta 默认更保守。</li>
+</ul>
+
+<h2 id="section-5-3">5.3 跨局点飞轮："数据不动，证据动"四步</h2>
+
+<p><strong>第一步：局点内录制+序列化期脱敏</strong>（AREX 式：敏感字段在序列化阶段即不落库，非"先录后洗"；白名单+黑名单+采样率三重控制）。<strong>第二步：结构资产回流</strong>——出境的只有失败模式骨架/路径模式/用例模板/配置基线差异等非个人证据；基线"飞轮天然断裂"判断据此修正：回流的是结构不是数据。<strong>第三步：中心影子复现</strong>——骨架+合成数据复现失败模式；确定性资金逻辑精确比对且含账务副作用，AI 组件用方向性差异指标。<strong>第四步：eval 集复用与每日外环</strong>——事故 eval 每日跑，评审器任何变更对全集重打分；肯尼亚事故的失败骨架可用于中亚局点回归。</p>
+
+<p>合同抓手：Reg 23 外包条款+Elisa 式失败自动回传通道+爱立信三段式质量责任契约。<strong>构件级证据齐备，端到端流程无公开范本，属自建资产 [设计推断]</strong>；"脱敏骨架是否构成个人数据"须逐局点法务确认。</p>
+
+<h2 id="section-5-4">5.4 围栏成本分级：变更风险 × 局点资源</h2>
+
+<p>原则：<strong>按变更风险分配验证算力，而非按局点贫富一刀切</strong>。风险轴 R3（资金/不可逆）→R0（文档）；资源轴 L（M-Pesa 级：全量录制+实时核对+全量双跑）/ M（采样+准实时+抽样双跑）/ S（最小围栏集）。</p>
+
+<p><strong>关键设计决策 [设计推断]</strong>：R3 档不因局点资源降档——资源受限局点的资金变更验证移到中心 testbed/影子环境代跑（飞轮管道反向复用），局点本地只保留写入期约束+运行期最小核对。这解决"成本分级"与"资金正确性不可妥协"的张力。</p>
+
+<p><strong>S 档最小围栏集（底线不可再减，全为低算力/纯策略项）</strong>：L0-1/2/3 写入期约束（边际运行成本≈0）、日级对账+在途账龄告警、路径规则分级+资金路径 2 人+commit 绑定、GitOps 漂移检测+selfHeal、错误预算发布冻结、PR 三问+CI 削弱硬阻断、低采样脱敏结构回传。最小集保住乘法公式五因子不归零，裁掉的只是重算力验证的局点本地执行。</p>
+
+<h2 id="section-5-5">5.5 分级器六项自校准（缺一不上线）</h2>
+
+<ul>
+<li>① 自动放行变更定期抽样人工复核（起步 10% [设计推断]，复核员独立于作者）；</li>
+<li>② 以结果数据为 ground truth 的逃逸率校准+每日外环（漏检惩罚权重高于误报）；</li>
+<li>③ 60 天干净记录 runbook（零事故+低回滚率+每日上限+denylist，任一破坏即降回人审）；</li>
+<li>④ 历史数据调优+留出集测试后才上生产，任何 prompt/模型变更对事故 eval 全集重打分；</li>
+<li>⑤ 测量器自身反证——双跑差异率是分级器校准信号（判"低风险"却双跑出账务差异=漏检实锤），用独立维度验证分级器而非其自身输出；</li>
+<li>⑥ 第二分类器兜底"低级别但是否仍需人"，CODEOWNERS 敏感路径永远要人。</li>
+</ul>
+
+<p>核心依据：Anthropic 官方自报分类器漏检 ~17%、93% 权限弹窗被盲批——<strong>分类器只是纵深防御的一层，不能替代高风险人防</strong>。</p>
+
+<h2 id="section-5-6">5.6 反假通过</h2>
+
+<p><strong>AI 产出四层过滤器</strong>（Meta Assured LLMSE 哲学）：构建→执行→N 次重跑无 flaky→<strong>第④层特化：资金不变量断言/变异分数替代纯覆盖率</strong>（100% 行覆盖可对应 4% 变异分数，覆盖率是弱代理）；执行层校验返回值+DB 落库+异常全因子，防"返回值对但走降级分支"；四层全过才可见人。</p>
+
+<p>流程级：PR 三问必答（怎么测的——贴输出而非说"做完了"/风险/怎么回滚含资金补偿）；删测试、skip lint、"|| true"、降阈值一律硬阻断且升 2 人；假通过清单（脚本未跑完判通过/空断言/失败自动重试掩盖/把 bug 编码为预期行为）；agent 互评 3 轮上限后交人裁决；评审全量基线+问题编号化核销；外部操作回执核对；性能主张无 benchmark 不得合入。</p>
+
+<h1 id="section-6">6. 路线图与成对度量</h1>
+
+<h2 id="section-6-1">6.1 三阶段路线图（每阶段带验收判据）</h2>
+
+<h3>Phase 1（0-90 天）：制度+最小围栏，M-Pesa 先行</h3>
+<p>交付：交付章程；L0-1/2/3 写入期约束+L0-4 日级对账；路径规则 0/1/2+commit 绑定+agent 不算人；PR 三问+CI 削弱阻断；GitOps overlay+漂移检测；按局点签发错误预算；Reg 23 合同条款模板。</p>
+<p>验收：资金路径变更 100% 走 2 人+核对规则先行且抽查零绕过；对账差异发现到止血达试点基线时限；CI 削弱演练全拦截；漂移注入在下个 reconcile 周期被收敛+告警；信托余额逐日核算报表可出。</p>
+
+<h3>Phase 2（3-6 月）：验证自动化+飞轮管道</h3>
+<p>交付：四层过滤器接 CI；M-Pesa+1 中小局点录制脱敏试点；结构回流→中心影子复现→eval 集 v1；事故每日 eval 外环；首个大版本双跑四对比；修复行→commit→ticket 回溯工具化；需求 rubric+AC↔代码映射试点；S 档在 1 个 unbanked 局点验证。</p>
+<p>验收：AI 测试 100% 过四层才可见人且逐层通过率可查；脱敏落盘抽检零个人数据+法务签核；首个事故走完"骨架回流→中心复现→eval 固化"全流程；双跑差异清零后切流被实际执行一次；资金类新需求 rubric 全覆盖；S 档局点五因子审计不归零。</p>
+
+<h3>Phase 3（6-12 月）：分级器+成本精细化+多局点推广</h3>
+<p>交付：分类器（六项校准全备）灰度上线；抽样复核+逃逸率看板；runbook 机制；二维成本矩阵铺开；跨局点证据索引；<strong>尼日利亚 2027 本地化合规改造完成</strong>。</p>
+<p>验收：分类器上线前留出集报告+抽样复核运行 ≥60 天；自动放行逃逸率不高于人审基线，任一逃逸触发降级复盘；硬排除路径零自动放行（审计证明）；每局点绿色基线+升级欠账看板运行；每千笔交易验证成本可度量且下降。</p>
+
+<h2 id="section-6-2">6.2 十对成对指标（每个效率指标配一个稳定性护栏，防 Goodhart）</h2>
+
+<table>
+<caption>表 4 成对度量指标表</caption>
+<thead><tr><th>#</th><th>效率指标</th><th>稳定性护栏</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>AI 代码占比</td><td>AI 代码线上缺陷密度/返工率</td></tr>
+<tr><td>2</td><td>交付吞吐</td><td>交付不稳定性（revert+事故+fix-forward 率）</td></tr>
+<tr><td>3</td><td>PR 评审墙钟时间</td><td>逃逸缺陷率（生产 bug/千变更）</td></tr>
+<tr><td>4</td><td>自动放行比例</td><td>抽样复核逃逸率+分级器漏检率</td></tr>
+<tr><td>5</td><td>AI 评审采纳率</td><td>已知干净 PR 上的有害误报率</td></tr>
+<tr><td>6</td><td>需求交付周期</td><td>需求遗漏导致的生产缺陷占比</td></tr>
+<tr><td>7</td><td>测试生成效率</td><td>变异分数/资金断言覆盖（非行覆盖率）</td></tr>
+<tr><td>8</td><td>对账/双跑验证耗时</td><td>核对覆盖率（全分母）+差异检出时延</td></tr>
+<tr><td>9</td><td>围栏单位成本（每千笔验证成本）</td><td>资金差异事故数（0 容忍口径）</td></tr>
+<tr><td>10</td><td>局点升级速度（升级欠账下降）</td><td>局点间行为一致性（AC↔代码映射差异数）</td></tr>
+</tbody>
+</table>
+
+<p><strong>ROI 纪律</strong>：收益测算只用 Phase 1 建立的本项目试点实测基线；METR/DORA/dotnet 负向证据作为风险预算输入；"零人审比例"不得成为 KPI。</p>
+
+<h1 id="section-7">7. 风险与反证（立项必须正视）</h1>
+
+<table>
+<caption>表 5 负向证据与风险清单</caption>
+<thead><tr><th>风险/反证</th><th>内容</th><th>等级</th><th>对本方案的含义</th></tr></thead>
+<tbody>
+<tr><td>METR RCT（2025-07）</td><td>16 名资深开发者 246 任务随机分配：用 AI 实测<strong>慢 19%</strong>，自评却快 20%（感知与实测背离）。后续（2026-02）官方声明早期结果已过时（回访 −18%/新开发者 −4%，区间跨 0），证据强度减弱</td><td>A</td><td>提效感知不可信，ROI 只认实测；对"AI 提速"预期保持保守</td></tr>
+<tr><td>DORA 2024/2025</td><td>AI 采用 +25% → 吞吐 <strong>−1.5%</strong>、不稳定性 <strong>+7.2%</strong>（近 3.9 万人调查，相关性非因果）；2025 吞吐转正但稳定性惩罚持续；J 曲线=转型初期低谷（验证税+角色转变）；仅 24% 高度信任 AI 输出</td><td>A</td><td>立项须预留 J 曲线低谷期预算；吞吐与稳定性强制成对（指标对 2）</td></tr>
+<tr><td>Anthropic 自报失效</td><td>审批分类器漏检 ~17% 真实过度行为；93% 权限弹窗被直接批准（审批疲劳实证）</td><td>B（自报失效数据，可信度较高）</td><td>分级器不能替代高风险人防；用意图级重批治理审批疲劳；六项自校准是准入条件</td></tr>
+<tr><td>dotnet/runtime 十个月</td><td>agent PR 评审评论多 43%、52.3% 需人类补 commit、会写出"把 bug 编码为预期行为"的测试</td><td>B/C</td><td><strong>验证税真实存在</strong>：AI 产码提速可能被评审/修复成本吃掉；四层过滤器+反假通过是对冲手段</td></tr>
+<tr><td>RADAR 数据口径</td><td>回滚 1/3、事故 1/50 为观察性对比，选择偏差未消除（低风险 diff 本就被选入漏斗）；"关闭时间缩短 330%"数学上不可能，弃用</td><td>对自报数据的批判性复核</td><td>即使机制方向正确，其效果数字也不可直接进 ROI</td></tr>
+<tr><td>More Code, Less Reuse（2026-01）</td><td>agent 代码引入更多冗余与技术债，评审者反而更放心批准</td><td>B（预印本，转引未核读全文）</td><td>长期维护成本纳入度量；评审者对 AI 代码的"虚假安心"需警惕</td></tr>
+<tr><td>验证税与围栏自身成本</td><td>证据链/双跑/逐笔对账/全量审计是重成本，unbanked 局点资源受限</td><td>基线缺口③</td><td>二维成本矩阵+S 档最小集+中心代跑是本方案的直接回应</td></tr>
+<tr><td>本方案自身的设计推断项</td><td>端到端回流流程、R3 中心代跑、S 档裁剪组合、各阈值数值均无公开范本</td><td>[设计推断]</td><td>全部标注在案（§8.3），以 Phase 1/2 试点数据验证后才推广</td></tr>
+</tbody>
+</table>
+
+<p><strong>结论</strong>：负向证据（A 级独立实证）比正向数据（厂商自报）更硬。本方案的方向由机制存在性与监管义务支撑，而非任何厂商的提效数字；所有推断项以试点验证为推广前提。</p>
+
+<h1 id="section-8">8. 证据附录</h1>
+
+<h2 id="section-8-1">8.1 证据分级定义（本报告统一口径）</h2>
+
+<ul>
+<li><strong>A</strong>：监管原文/法律条文/标准；独立第三方实证（METR RCT、DORA 大样本）；同行评审论文中的机制描述；可复核的开源代码。</li>
+<li><strong>B</strong>：官方文档/官方博客/具名演讲/官方新闻稿——<strong>厂商自报数据一律注明未经独立审计</strong>。</li>
+<li><strong>C</strong>：权威媒体/技术社区报道；预印本（未经同行评审）。</li>
+<li><strong>D</strong>：二手转述、自媒体线索，或机制名/数字未找到官方出处——不采信。</li>
+</ul>
+
+<p>口径映射说明：国内分册原口径将厂商官方材料记 B、媒体记 C；国外分册将同行评审论文记 B、厂商官方博客记 C、预印本记 C。本报告统一后，国外厂商官方博客升记 B（性质仍为自报）、同行评审论文机制描述可记 A/B（数据仍自报）。各分册原标注保留可查，引用时以"是否自报、是否可复核"为实质判据。</p>
+
+<h2 id="section-8-2">8.2 核心来源精选（完整清单见各分册）</h2>
+
+<p><strong>监管/领域（A 为主）</strong>：Kenya NPS Regulations 2014（kenyalaw.org，Reg 23/24/25/43 条文页已核实）；Kenya DPA 2019 Sec 25/48/49/50 + 2021 Reg 26；CBK 限额新闻稿（Reg 43(2)）；尼日利亚 CBN 2026 本地化通函（律所+媒体双源，C）；乌兹别克 ZRU-547 Art 27-1（lex.uz，A）及 2026 修法（C 交叉）；巴西 BCB Resolution No.1 与 SPI 年报（A/B）；建行双机并行（《金融电子化》署名文，B）；Beancount/TigerBeetle 设计文档（B/开源）；Stripe 幂等 API 文档（B）；AREX 官方文档（B）；Argo CD 官方 diffing 文档（B）；爱立信 one-track/Elisa CI/CD 官方博客与指南（B）。</p>
+
+<p><strong>机制（开源可复核，A）</strong>：AutoWonder（github.com/aliyun/alibabacloud-autowonder）；SOFAActs（github.com/alipay/sofa-acts）；HOP3（github.com/hoplogic/hop3）；Fastbot（github.com/bytedance/Fastbot_Android）。</p>
+
+<p><strong>机制（论文，B）</strong>：Google AutoCommenter（arXiv:2405.13565，AIware 2024）；Google MCR（ICSE-SEIP 2018）；Meta TestGen-LLM（FSE 2024，arXiv:2402.09171）；微软 CORE（FSE 2024）；JPMorgan ARC-V（FSE 2026 Industry，DOI 10.1145/3803437.3805221）。</p>
+
+<p><strong>机制（官方一手，B）</strong>：Anthropic code review 与 Approvals（claude.dev 博客 2026-10/12）+ auto mode 失效数据（anthropic.com/research）；GitHub agentic review 官方博客/文档；SRE 错误预算政策（sre.google）；蚂蚁 TRaaS 产品文档（antdigital.com）；华为可信全员信多源全文；腾讯 WeTest 官方实践文；《腾讯2025研发大数据报告》（自报）。</p>
+
+<p><strong>负向（A）</strong>：METR（metr.org 2025-07 博客+论文+2026-02 更新）；DORA 2024/2025（dora.dev）。<strong>预印本（C）</strong>：Meta RADAR（arXiv:2605.30208，含 alphaxiv 批判性评述）。</p>
+
+<h2 id="section-8-3">8.3 证据缺口诚实清单（合并三分册"未找到公开证据"节）</h2>
+
+<p><strong>命名/数字未获官方出处（D 级，不采信）</strong>：字节"TestGPT"官方命名；蚂蚁"ATS"内部测试平台（公开对应物为 SOFAActs 与阿里云 ATS，两者不同源）；蚂蚁 TrustScore≥0.89 灰度门槛；华为"编码军规"官方正式文本（流传版自称未经考证）；腾讯"人工检出率仅 60%"等自媒体数字；GitHub "71%/29%/5.1 条"三数；Google "TAP 推测性测试"术语。</p>
+
+<p><strong>内部效果数据未公开</strong>：华为内部灰度拦截率/Committer 拦截量；腾讯 AICR 内部拦截数据；各大厂提效数字均无独立审计。</p>
+
+<p><strong>监管条款待原文复核</strong>：肯尼亚 Reg 25/43/44/45 逐字原文（条文页存在已核实、细节经双二手源交叉，kenyalaw 全文抓取被拒，落地前须下载官方 PDF 逐字复核）；加纳 Act 987 信托具体条款号未找到公开原文；尼日利亚 Guidelines 2021 节号系转述待原文复核；哈萨克个人数据本地化条款号仅 D 级线索须法务核实；乌兹别克 PP-153 原文未抓取；工行 ECOS 切换细节仅百科级汇编。</p>
+
+<p><strong>无公开范本、属本项目自建 [设计推断]</strong>：跨局点事故脱敏回流的端到端成文流程（构件级证据齐备：AREX 脱敏+GitOps 复制+Elisa 回传通道）；电信业"局点×版本×门禁基线矩阵"方法论；R3 中心代跑组合；S 档最小围栏裁剪组合；抽样率 10%/例外 7 天/静默 24h 等全部阈值数值。以上均须试点验证，不构成已证事实。</p>
+
+<h2 id="section-8-4">8.4 设计决策性质对照（沿用 05§8 口径，摘要）</h2>
+
+<p><strong>证据支撑</strong>：第 0 层门禁（监管+TRaaS+建行）；硬资格排除（三独立样本）；可逆性协议（HOP 开源）；0/1/2 路径规则起步与分类器后置（Anthropic 官方建议原文）；agent 不算人+commit 绑定；one-track+GitOps；错误预算；四层过滤器与第④层资金特化；60 天 runbook；结果数据校准；修复行回溯。</p>
+
+<p><strong>设计推断（试点验证）</strong>：写入期约束具体选型；飞轮端到端流程；R3 不降档+中心代跑；S 档组合；全部数值阈值；跨局点证据索引矩阵；合同文本设计；断言集与指标定义细节。</p>
+
+<p><strong>结语</strong>：本方案不承诺任何未经实测的提效数字。它承诺的是：账不平不放行的第 0 层底线、合规人防不因 AI 降档的治理纪律、数据不出境约束下仍可运转的跨局点飞轮、以及一套让"验证者自身被验证"的自校准机制——这四件事在监管条文、开源代码与多个独立工业样本中都有据可查，值得立项。</p>
+
+</section>
+
+</body>
+</html>

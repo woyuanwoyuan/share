@@ -7,3 +7,6 @@
 # Python 缓存
 __pycache__/
 *.pyc
+
+# Office 打开文档时生成的锁文件
+~$*

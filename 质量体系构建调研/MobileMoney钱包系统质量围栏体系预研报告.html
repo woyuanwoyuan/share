@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MobileMoney 钱包系统质量围栏体系预研报告</title>
+<style>
+:root{--bg:#F5F7F6;--paper:#FFFFFF;--ink:#1C2630;--ink-2:#4A5763;--mute:#7A8791;--rule:#D8E0DE;--teal:#0E5E56;--teal-2:#E3EFEC;--blue:#2F4B7C;--blue-2:#E6ECF5;--ochre:#9A6A00;--ochre-2:#F7EEDB;--plum:#6E3D8E;--rose:#A33A5B;--code-bg:#1D2A2B;--code-fg:#E4ECEA;--nav-w:272px;
+--font:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Hiragino Sans GB",sans-serif;
+--mono:"Cascadia Mono",Consolas,"DejaVu Sans Mono",Menlo,"SF Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 var(--font);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--teal);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--ochre);outline-offset:2px}
+code{font:0.88em/1.6 var(--mono);background:#EDF1F0;border:1px solid var(--rule);border-radius:3px;padding:0 .35em;word-break:break-all}
+strong{font-weight:700;color:#0F1A24}
+.nav{position:fixed;top:0;left:0;bottom:0;width:var(--nav-w);background:#F0F4F2;border-right:1px solid var(--rule);overflow-y:auto;padding:20px 0 40px;z-index:30;font-size:14px;line-height:1.5}
+.nav-title{display:block;padding:0 20px 14px;font-weight:700;font-size:14px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule);margin-bottom:8px;letter-spacing:.02em}
+.nav ol{list-style:none;margin:0;padding:0}
+.nav li{margin:0}
+.nav .grp>div{display:flex;align-items:stretch}
+.nav a{display:block;flex:1;padding:6px 8px 6px 20px;color:var(--ink-2);text-decoration:none;border-left:3px solid transparent}
+.nav .sub a{padding-left:36px;color:var(--mute);font-size:13px}
+.nav a:hover{color:var(--teal);background:#E8EFED}
+.nav a.on{color:var(--teal);border-left-color:var(--teal);background:var(--teal-2);font-weight:600}
+.nav .grp.collapsed>.sub{display:none}
+.nav .tog{width:34px;border:0;background:none;color:var(--mute);cursor:pointer;font:14px var(--font);flex:none}
+.nav .tog::before{content:"▾"}
+.nav .grp.collapsed .tog::before{content:"▸"}
+.nav .tog:hover{color:var(--teal)}
+.nav-foot{padding:16px 20px 0;font-size:12px;color:var(--mute);border-top:1px solid var(--rule);margin-top:12px}
+main{margin-left:var(--nav-w);padding:48px 56px 80px}
+.page{max-width:860px;margin:0 auto}
+.hd{padding-bottom:28px;border-bottom:1px solid var(--rule);margin-bottom:36px}
+.hd h1{font-size:34px;line-height:1.3;font-weight:800;margin:0 0 14px;letter-spacing:-.01em}
+.hd .meta{margin:0 0 10px;color:var(--ink-2);font-size:15px}
+.hd .meta b{color:var(--ink);font-weight:600}
+.hd .lede{margin:0;color:var(--ink-2);font-size:16px}
+h2,h3{font-weight:700;line-height:1.4;scroll-margin-top:16px}
+h2{font-size:26px;margin:3rem 0 1rem;padding-top:1.4rem;border-top:2px solid var(--ink)}
+h2:first-of-type{border-top:0}
+h3{font-size:19px;margin:2.2rem 0 .8rem;color:#0F1A24}
+p{margin:0 0 1rem}
+ul,ol{padding-left:1.6em;margin:0 0 1.1rem}
+li{margin:.3rem 0}
+li::marker{color:var(--mute)}
+.lead-label{font-weight:700;margin:1.6rem 0 .5rem;break-after:avoid}
+hr{border:0;height:0;margin:2.8rem 0 -3rem}
+blockquote{margin:0 0 1.2rem;padding:10px 18px;border-left:3px solid var(--teal);background:var(--teal-2);color:var(--ink-2);font-size:15px;line-height:1.8}
+blockquote a{color:var(--teal)}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);color:var(--mute);font-size:13px}
+.tag{display:inline-block;font-size:.76em;font-weight:700;line-height:1.7;padding:0 .5em;margin:0 .2em 0 .05em;border-radius:3px;border:1px solid;vertical-align:.12em;white-space:nowrap;font-family:var(--font)}
+.tag.fact{color:#0B5C8A;background:#E4EFF6;border-color:#B7D2E3}
+.tag.ind{color:var(--blue);background:var(--blue-2);border-color:#C3D0E5}
+.tag.judg{color:var(--ochre);background:var(--ochre-2);border-color:#E8D3A6}
+.tag.rep{color:var(--plum);background:#F1E9F5;border-color:#DCCBE6}
+.tag.self{color:var(--rose);background:#F8E8EC;border-color:#EBBFCB}
+.tag.hypo{color:#3F5A66;background:#EAF0F2;border-color:#C9D6DA}
+.tag.orig{color:#1F6E3F;background:#E6F2E9;border-color:#BBDCC2}
+h3 .tag,h2 .tag{font-size:.72em}
+.tw{position:relative;margin:1rem 0 1.6rem}
+.tw.ovf{overflow-x:auto;overscroll-behavior-x:contain;padding-bottom:1px}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;background:var(--paper)}
+thead th{position:sticky;top:0;z-index:2;background:#E9EFED;text-align:left;font-weight:700;color:#0F1A24;border-top:2px solid var(--ink);border-bottom:1px solid #B9C6C3;padding:9px 12px;vertical-align:bottom}
+tbody td{padding:8px 12px;border-bottom:1px solid var(--rule);vertical-align:top;min-width:5.5em}
+tbody tr:nth-child(even) td{background:#F7F9F9}
+tbody tr:last-child td{border-bottom:2px solid #B9C6C3}
+td:first-child{font-weight:600;color:#0F1A24;min-width:6em}
+th.num{width:2.5em;text-align:center}
+td strong{color:var(--teal)}
+@media (max-width:960px){table{min-width:640px}}
+.ascii-wrap{overflow-x:auto;margin:1rem 0 1.4rem;border-radius:6px;background:var(--code-bg)}
+pre.ascii{margin:0;padding:18px 22px;font:14px/1.7 var(--mono);color:var(--code-fg);tab-size:4}
+pre.ascii .w{font-family:var(--font)}
+pre.ascii.cw .w{display:inline-block;width:calc(var(--cw)*2);font-size:calc(var(--cw)*2);line-height:inherit;text-align:center;overflow:hidden;vertical-align:top}
+pre.ascii.cw{line-height:calc(var(--cw)*2*1.25)}
+.ov{margin:1.4rem 0 1.2rem;padding:0;border:1px solid var(--rule);background:var(--paper);border-radius:6px;overflow:hidden}
+.ov figcaption{font-size:13px;color:var(--mute);padding:10px 18px;border-bottom:1px solid var(--rule)}
+.ov ul{list-style:none;margin:0;padding:0}
+.ov-fly{background:var(--teal);color:#fff;padding:14px 18px}
+.ov-fly .ov-name{font-weight:700;font-size:15px;margin-bottom:4px}
+.ov-fly ul{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px}
+.ov-fly li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#9ED3C9;margin-right:7px;vertical-align:2px}
+.ov-stages{list-style:none;margin:0;padding:14px 18px 6px;display:grid;grid-template-columns:repeat(7,1fr);gap:8px;counter-reset:st}
+.ov-stages li{position:relative;border-top:2px solid #B9C6C3;padding:6px 2px 8px;counter-increment:st}
+.ov-stages .ov-name{font-weight:700;font-size:14px;margin-bottom:2px}
+.ov-stages .ov-name::before{content:counter(st);font-size:11px;color:var(--mute);margin-right:6px;font-weight:600;font-variant-numeric:tabular-nums}
+.ov-stages ul{font-size:12px;line-height:1.55;color:var(--ink-2)}
+.ov-stages li+li::after{content:"";position:absolute;left:-5px;top:8px;width:2px;height:14px;background:var(--rule)}
+.ov-base{display:flex;gap:16px;align-items:baseline;padding:12px 18px;background:#EEF2F7;border-top:1px solid var(--rule)}
+.ov-base .ov-name{font-weight:700;font-size:14px;color:var(--blue);white-space:nowrap}
+.ov-base .ov-body{font-size:13px;color:var(--ink-2)}
+.ov-lines{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule)}
+.ov-line{padding:12px 18px;border-left:3px solid;display:flex;gap:10px;align-items:baseline}
+.ov-line:nth-child(1){border-color:var(--teal)}
+.ov-line:nth-child(2){border-color:var(--ochre)}
+.ov-line:nth-child(3){border-color:var(--plum)}
+.ov-line .ov-name{font-weight:700;font-size:14px;white-space:nowrap}
+.ov-line .ov-body{font-size:12.5px;color:var(--ink-2)}
+@media (max-width:1200px){.ov-stages{grid-template-columns:repeat(4,1fr)}.ov-stages li+li::after{display:none}}
+@media (max-width:640px){.ov-stages{grid-template-columns:repeat(2,1fr)}.ov-base,.ov-lines{flex-direction:column;grid-template-columns:1fr}}
+.nav-toggle{display:none;position:fixed;top:12px;left:12px;z-index:40;height:40px;padding:0 14px;border:1px solid var(--rule);border-radius:20px;background:var(--paper);color:var(--ink);font:14px var(--font);cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.nav-backdrop{display:none}
+@media (max-width:960px){
+ .nav{transform:translateX(-100%);transition:transform .22s ease;box-shadow:0 0 0 1px var(--rule);width:min(86vw,320px)}
+ body.nav-open .nav{transform:none}
+ .nav-toggle{display:block}
+ .nav-backdrop{display:block;position:fixed;inset:0;background:rgba(20,30,40,.35);z-index:25;opacity:0;pointer-events:none;transition:opacity .2s}
+ body.nav-open .nav-backdrop{opacity:1;pointer-events:auto}
+ main{margin-left:0;padding:76px 18px 60px}
+ .hd h1{font-size:27px}
+ h2{font-size:22px}
+}
+@media print{
+ .nav,.nav-toggle,.nav-backdrop{display:none!important}
+ body{background:#fff;font-size:11.5pt}
+ main{margin:0;padding:0;max-width:none}
+ .page{max-width:none}
+ h2{break-before:auto;break-after:avoid;page-break-after:avoid}
+ h3,.lead-label{break-after:avoid}
+ tr,blockquote,.ov,figure{break-inside:avoid}
+ .tw{overflow:visible!important}
+ table{min-width:0!important;font-size:10pt}
+ thead th{position:static}
+ .ascii-wrap{overflow:visible!important}
+ pre.ascii{white-space:pre-wrap;font-size:9pt}
+ pre.ascii.cw .w{display:inline;width:auto;font-size:inherit}
+ pre.ascii.cw{line-height:1.6}
+ a[href^="http"]{color:var(--ink)}
+ a[href^="http"]::after{content:" (" attr(href) ")";font-size:.78em;color:var(--mute);word-break:break-all}
+ .ov-fly{background:#fff;color:#000;border:2px solid var(--teal)}
+ .ov-fly li::before{background:#000}
+}
+</style>
+</head>
+<body>
+<button id="nav-toggle" class="nav-toggle" type="button" aria-controls="toc" aria-expanded="false">目录</button>
+<div id="nav-backdrop" class="nav-backdrop" aria-hidden="true"></div>
+<nav id="toc" class="nav" aria-label="目录"><a class="nav-title" href="#top">目录</a></nav>
+<main id="top"><div class="page" id="content">
+<header class="hd">
+<h1>MobileMoney 钱包系统质量围栏体系预研报告</h1>
+<p class="meta"><b>版本 v1.0（预研稿）</b>｜日期 2026-12-28｜预研稿</p>
+<p class="lede">本报告把质量看护框架落到云原生容器化的 MobileMoney 钱包上，给出七阶段门禁、资金安全不变量与“可控自治”的落地路线，供离线阅读。</p>
+</header>
+<blockquote>AI 时代 · ToB 多局点交付 · 云原生容器化金融钱包<br>版本 v1.0（预研稿）｜日期 2026-12-28｜编制：主会话（lead）+ 六条并行调研线<br>配套材料：<code>mm-research/00-charter.md</code>（章程）、<code>mm-research/01</code>～<code>06</code>（调研简报）、<code>mm-research/07-lead-outline.md</code>（大纲）</blockquote>
+<hr>
+<h2 id="h2-1">0. 执行摘要</h2>
+<h3 id="h2-1-1">0.1 一段话</h3>
+<p>本报告把已认可的通用框架——<strong>质量看护 = 确定性门禁 × 独立验证 × 证据链 × 人在环治理 × 反馈飞轮</strong>，以及<strong>七阶段控制回路 + 三条贯穿线</strong>——落到一个具体对象上：云原生容器化的 MobileMoney 钱包，ToB 交付到非洲、中亚、南美，最大局点为肯尼亚 M-Pesa。结论是：这套框架可以直接沿用，但要补三样东西才能真正护住钱包——<strong>一组不随局点变化的“资金安全不变量”</strong>、<strong>一套随产品版本交付到每个局点的门禁基线与证据包</strong>、<strong>一张按变更风险限定 Agent 自治上限的矩阵</strong>。终点仍是“可控自治”：自治级别只能用证据换，不能按时间表升。</p>
+<h3 id="h2-1-2">0.2 十条核心结论</h3>
+<ol><li><strong>不变量是跨局点的“宪法”，门禁强度才按局点裁剪。</strong> 调研线 MM-03 提出 18 条资金安全不变量，其中 4 条必选：余额总和等于托管资金（I-01）、同一幂等键至多一次资金变动（I-06）、交易状态唯一且单向迁移（I-07）、迁移前后三项总和逐项相等（I-18）。多国监管差异极大，但这四条在任何局点都不能放宽。</li><li><strong>行业已把“余额守恒”写成认证底线。</strong> GSMA 移动货币认证原则 1 要求托管账户资金等于流通中电子货币负债总额（<a href="https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/wp-content/uploads/2018/04/GSMA-Mobile-Money-Certification-Principles-English.pdf" target="_blank" rel="noopener noreferrer">GSMA 认证原则</a>）。不变量不是我们的发明，而是把行业要求做成可执行的代码。</li><li><strong>M-Pesa 的历史说明发布门禁是第一优先级。</strong> 2015 年 G1→G2 迁移用了 320 人、8 轮演练、约 12.5 小时切换窗（<a href="https://www.cio.de/article/3681075/safaricom-to-open-m-pesa-apis-completes-data-center-migration.html" target="_blank" rel="noopener noreferrer">CIO</a>）；2025-09-22 以 3 小时窗口切到云原生平台，自报 6,000 TPS（<a href="https://www.safaricom.co.ke/media-center-landing/press-releases/safaricom-announces-largest-m-pesa-upgrade-yet-ushering-in-the-next-generation-of-innovation" target="_blank" rel="noopener noreferrer">Safaricom 新闻稿</a>）。两次都靠“多轮演练 + 退出方案”过关。</li><li><strong>停机在肯尼亚已是监管事件，半完成交易是常态。</strong> 2018-12-08 停机超 5 小时，信息通信部长责令两家监管机构联合调查（<a href="https://www.businessdailyafrica.com/bd/news/safaricom-probed-over-costly-m-pesa-outage-6505310" target="_blank" rel="noopener noreferrer">Business Daily</a>）；2024-01 Paybill 故障周一宣布解决、周二复发（<a href="https://www.citizen.digital/article/safaricom-confirms-m-pesa-paybill-service-is-down-n335308" target="_blank" rel="noopener noreferrer">Citizen Digital</a>）。“状态未知”必须是一等公民，恢复公告必须有数据门槛。</li><li><strong>国内外大厂的机制收敛到同一骨架。</strong> 腾讯的“门禁是机制不是流程”与 Harness 三层（协议/管线/纪律）、字节的 Spec + 权限沙箱 + 质量门禁、阿里的实现与验证分离、华为的“确定性锚点”，与 Meta RADAR 的风险分层漏斗、Anthropic 的 0/1/2 人审批、AWS Greenlight 的“规则放在 Agent 之外”是同一套思路：在状态转换处设不可绕过的门、生成与验证分离、证据落盘、人只在触发条件出现时介入。</li><li><strong>可直接用于钱包的硬规则来自公开实践。</strong> 腾讯 Harness 规定 DDL/DML 不允许 AI 自动执行、Critical 问题必须人审签字、同一用例 3 轮未修通即停（<a href="https://github.com/QianJinGuo/wiki-public/blob/main/entities/harness-engineering-exploration-tencent-tech.md" target="_blank" rel="noopener noreferrer">公开整理稿</a>，转述）；Meta RADAR 把 SOX 范围代码排除在自动合入之外（<a href="https://ar5iv.labs.arxiv.org/html/2605.30208" target="_blank" rel="noopener noreferrer">论文</a>）。映射到钱包：<strong>资金路径永不自动放行</strong>。</li><li><strong>独立验证要落在“上下文”和“位置”上，不是落在“人”上。</strong> 阿里要求实现与验证由不同 Agent 承担；AWS Greenlight 把经自动推理证明的规则放在 Agent 看不到、改不了的执行引擎里（<a href="https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents" target="_blank" rel="noopener noreferrer">Amazon</a>）。对钱包的含义：调账、退费、限额这类 Agent 的额度与双人复核必须由 Agent 之外的策略引擎执行。</li><li><strong>监管正在把“供应商可被审计、可被访问、可退出”变成硬要求。</strong> 肯尼亚现行外包指引把“提供移动金融服务渠道或技术”列为重大外包示例（律所转述）；2026-09-10 肯尼亚央行发布 27 份审慎指引修订稿及《人工智能》《网络安全》《第三方技术服务提供者》三份草案，拟 2027-01-01 生效，是否定稿尚未核实（<a href="https://bowmanslaw.com/insights/kenya-central-banks-draft-prudential-guidelines-and-related-banking-frameworks/" target="_blank" rel="noopener noreferrer">Bowmans</a>）。审计轨迹、7 年留存、年度灾备测试、重大变更提前 30 天批准——这些都应翻译成流水线里的门禁。</li><li><strong>多局点交付的核心是“可搬运的证据包 + 局点本地可执行的门禁 + 中心可见的偏差”。</strong> Kubernetes 只维护最近 3 个小版本（<a href="https://kubernetes.io/releases/version-skew-policy/" target="_blank" rel="noopener noreferrer">版本偏差策略</a>），版本矩阵的目标是在窗口内收敛；离线局点的信任链可以不断，但签名、漏洞库、运行时规则都要当作数据制品随包搬运。</li><li><strong>先在中等规模局点跑通闭环，M-Pesa 作为设计目标而非首个试点。</strong> 自治升级以“连续零资金类逃逸 + 门禁反证有效 + 回滚演练通过”为条件，发生资金类逃逸则自动降级。</li></ol>
+<h3 id="h2-1-3">0.3 总图</h3>
+<figure class="ov" aria-labelledby="ov-cap"><figcaption id="ov-cap">总图（分层卡片重绘，内容与下方原图一致）</figcaption><div class="ov-fly"><div class="ov-name">治理与反馈飞轮</div><ul><li>度量字典</li><li>事故→评测集</li><li>客户审计证据包</li><li>自治级别升降</li><li>季度复盘</li></ul></div><ol class="ov-stages"><li><div class="ov-name">需求</div><ul><li>可测验收标准</li><li>不变量写入 Spec</li><li>需求工单对标标准</li><li>变更风险定级</li></ul></li><li><div class="ov-name">设计</div><ul><li>状态机与幂等设计</li><li>威胁建模</li><li>数据驻留</li><li>可测 NFR</li><li>局点合规配置包</li></ul></li><li><div class="ov-name">开发</div><ul><li>资金路径白名单</li><li>AI 评审 + 独立验证</li><li>SAST/SCA</li><li>溯源</li><li>数据库变更人工确认</li></ul></li><li><div class="ov-name">测试</div><ul><li>属性测试/变异</li><li>幂等与并发</li><li>契约</li><li>影子账比对</li><li>混沌</li><li>压测</li><li>评测集</li></ul></li><li><div class="ov-name">发布</div><ul><li>签名与校验</li><li>预检</li><li>准生产验证</li><li>金丝雀局点</li><li>迁移对账</li><li>可逆/回退</li><li>窗口审批</li></ul></li><li><div class="ov-name">运行</div><ul><li>SLO 与业务不变量监控</li><li>对账 T+0/T+1</li><li>事件上报时钟</li><li>AI 运维护栏</li><li>灾备演练</li></ul></li><li><div class="ov-name">复盘</div><ul><li>事故分类 → 根因 → 不变量/用例/规则更新 → 门禁再反证</li></ul></li></ol><div class="ov-base"><div class="ov-name">质量数据底座</div><div class="ov-body">需求 ID→Spec→代码→测试→发布→事故 的证据账本 · 用例/评测集 · 指标</div></div><div class="ov-lines"><div class="ov-line"><div class="ov-name">证据链</div><div class="ov-body">每段可审计</div></div><div class="ov-line"><div class="ov-name">人在环治理</div><div class="ov-body">资金路径必有人</div></div><div class="ov-line"><div class="ov-name">反馈飞轮</div><div class="ov-body">结果驱动</div></div></div></figure>
+<div class="ascii-wrap"><pre class="ascii">┌──────────────────────────────────────────────────────────────────────────────────────────┐
+│  <span class="w">治</span><span class="w">理</span><span class="w">与</span><span class="w">反</span><span class="w">馈</span><span class="w">飞</span><span class="w">轮</span>   <span class="w">度</span><span class="w">量</span><span class="w">字</span><span class="w">典</span> <span class="w">·</span> <span class="w">事</span><span class="w">故</span><span class="w">→</span><span class="w">评</span><span class="w">测</span><span class="w">集</span> <span class="w">·</span> <span class="w">客</span><span class="w">户</span><span class="w">审</span><span class="w">计</span><span class="w">证</span><span class="w">据</span><span class="w">包</span> <span class="w">·</span> <span class="w">自</span><span class="w">治</span><span class="w">级</span><span class="w">别</span><span class="w">升</span><span class="w">降</span> <span class="w">·</span> <span class="w">季</span><span class="w">度</span><span class="w">复</span><span class="w">盘</span>      │
+├──────────────────────────────────────────────────────────────────────────────────────────┤
+│  <span class="w">复</span><span class="w">盘</span>   <span class="w">事</span><span class="w">故</span><span class="w">分</span><span class="w">类</span> <span class="w">→</span> <span class="w">根</span><span class="w">因</span> <span class="w">→</span> <span class="w">不</span><span class="w">变</span><span class="w">量</span>/<span class="w">用</span><span class="w">例</span>/<span class="w">规</span><span class="w">则</span><span class="w">更</span><span class="w">新</span> <span class="w">→</span> <span class="w">门</span><span class="w">禁</span><span class="w">再</span><span class="w">反</span><span class="w">证</span>                              │
+│  <span class="w">运</span><span class="w">行</span>   SLO <span class="w">与</span><span class="w">业</span><span class="w">务</span><span class="w">不</span><span class="w">变</span><span class="w">量</span><span class="w">监</span><span class="w">控</span> <span class="w">·</span> <span class="w">对</span><span class="w">账</span> T+0/T+1 <span class="w">·</span> <span class="w">事</span><span class="w">件</span><span class="w">上</span><span class="w">报</span><span class="w">时</span><span class="w">钟</span> <span class="w">·</span> AI <span class="w">运</span><span class="w">维</span><span class="w">护</span><span class="w">栏</span> <span class="w">·</span> <span class="w">灾</span><span class="w">备</span><span class="w">演</span><span class="w">练</span>      │
+│  <span class="w">发</span><span class="w">布</span>   <span class="w">签</span><span class="w">名</span><span class="w">与</span><span class="w">校</span><span class="w">验</span> <span class="w">·</span> <span class="w">预</span><span class="w">检</span> <span class="w">·</span> <span class="w">准</span><span class="w">生</span><span class="w">产</span><span class="w">验</span><span class="w">证</span> <span class="w">·</span> <span class="w">金</span><span class="w">丝</span><span class="w">雀</span><span class="w">局</span><span class="w">点</span> <span class="w">·</span> <span class="w">迁</span><span class="w">移</span><span class="w">对</span><span class="w">账</span> <span class="w">·</span> <span class="w">可</span><span class="w">逆</span>/<span class="w">回</span><span class="w">退</span> <span class="w">·</span> <span class="w">窗</span><span class="w">口</span><span class="w">审</span><span class="w">批</span>    │
+│  <span class="w">测</span><span class="w">试</span>   <span class="w">属</span><span class="w">性</span><span class="w">测</span><span class="w">试</span>/<span class="w">变</span><span class="w">异</span> <span class="w">·</span> <span class="w">幂</span><span class="w">等</span><span class="w">与</span><span class="w">并</span><span class="w">发</span> <span class="w">·</span> <span class="w">契</span><span class="w">约</span> <span class="w">·</span> <span class="w">影</span><span class="w">子</span><span class="w">账</span><span class="w">比</span><span class="w">对</span> <span class="w">·</span> <span class="w">混</span><span class="w">沌</span> <span class="w">·</span> <span class="w">压</span><span class="w">测</span> <span class="w">·</span> <span class="w">评</span><span class="w">测</span><span class="w">集</span>            │
+│  <span class="w">开</span><span class="w">发</span>   <span class="w">资</span><span class="w">金</span><span class="w">路</span><span class="w">径</span><span class="w">白</span><span class="w">名</span><span class="w">单</span> <span class="w">·</span> AI <span class="w">评</span><span class="w">审</span> + <span class="w">独</span><span class="w">立</span><span class="w">验</span><span class="w">证</span> <span class="w">·</span> SAST/SCA <span class="w">·</span> <span class="w">溯</span><span class="w">源</span> <span class="w">·</span> <span class="w">数</span><span class="w">据</span><span class="w">库</span><span class="w">变</span><span class="w">更</span><span class="w">人</span><span class="w">工</span><span class="w">确</span><span class="w">认</span>       │
+│  <span class="w">设</span><span class="w">计</span>   <span class="w">状</span><span class="w">态</span><span class="w">机</span><span class="w">与</span><span class="w">幂</span><span class="w">等</span><span class="w">设</span><span class="w">计</span> <span class="w">·</span> <span class="w">威</span><span class="w">胁</span><span class="w">建</span><span class="w">模</span> <span class="w">·</span> <span class="w">数</span><span class="w">据</span><span class="w">驻</span><span class="w">留</span> <span class="w">·</span> <span class="w">可</span><span class="w">测</span> NFR <span class="w">·</span> <span class="w">局</span><span class="w">点</span><span class="w">合</span><span class="w">规</span><span class="w">配</span><span class="w">置</span><span class="w">包</span>               │
+│  <span class="w">需</span><span class="w">求</span>   <span class="w">可</span><span class="w">测</span><span class="w">验</span><span class="w">收</span><span class="w">标</span><span class="w">准</span> <span class="w">·</span> <span class="w">不</span><span class="w">变</span><span class="w">量</span><span class="w">写</span><span class="w">入</span> Spec <span class="w">·</span> <span class="w">需</span><span class="w">求</span><span class="w">工</span><span class="w">单</span><span class="w">对</span><span class="w">标</span><span class="w">标</span><span class="w">准</span> <span class="w">·</span> <span class="w">变</span><span class="w">更</span><span class="w">风</span><span class="w">险</span><span class="w">定</span><span class="w">级</span>                 │
+├──────────────────────────────────────────────────────────────────────────────────────────┤
+│  <span class="w">质</span><span class="w">量</span><span class="w">数</span><span class="w">据</span><span class="w">底</span><span class="w">座</span>   <span class="w">需</span><span class="w">求</span> ID<span class="w">→</span>Spec<span class="w">→</span><span class="w">代</span><span class="w">码</span><span class="w">→</span><span class="w">测</span><span class="w">试</span><span class="w">→</span><span class="w">发</span><span class="w">布</span><span class="w">→</span><span class="w">事</span><span class="w">故</span> <span class="w">的</span><span class="w">证</span><span class="w">据</span><span class="w">账</span><span class="w">本</span> <span class="w">·</span> <span class="w">用</span><span class="w">例</span>/<span class="w">评</span><span class="w">测</span><span class="w">集</span> <span class="w">·</span> <span class="w">指</span><span class="w">标</span>         │
+├──────────────────────────────────────────────────────────────────────────────────────────┤
+│  <span class="w">三</span><span class="w">条</span><span class="w">贯</span><span class="w">穿</span><span class="w">线</span>   <span class="w">证</span><span class="w">据</span><span class="w">链</span><span class="w">（</span><span class="w">每</span><span class="w">段</span><span class="w">可</span><span class="w">审</span><span class="w">计</span><span class="w">）</span>  <span class="w">人</span><span class="w">在</span><span class="w">环</span><span class="w">治</span><span class="w">理</span><span class="w">（</span><span class="w">资</span><span class="w">金</span><span class="w">路</span><span class="w">径</span><span class="w">必</span><span class="w">有</span><span class="w">人</span><span class="w">）</span>  <span class="w">反</span><span class="w">馈</span><span class="w">飞</span><span class="w">轮</span><span class="w">（</span><span class="w">结</span><span class="w">果</span><span class="w">驱</span><span class="w">动</span><span class="w">）</span>   │
+└──────────────────────────────────────────────────────────────────────────────────────────┘</pre></div>
+<h3 id="h2-1-4">0.4 给质量看护人的三句话</h3>
+<ol><li><strong>先把闸建在状态转换上，再谈 AI。</strong> 资金路径白名单、DDL/账务配置人工确认、门禁反证演练——这三件事与是否使用 AI 无关，却决定了 AI 时代是否安全。</li><li><strong>把证据包当产品能力做，不要当项目文档做。</strong> 肯尼亚、坦桑尼亚、尼日利亚、巴西的监管都会审到供应商；一次采集、多局点复用的证据包是 ToB 交付的护城河。</li><li><strong>自治级别用证据换。</strong> 每升一级，门禁、证据与审计的要求要更严；任何资金类逃逸都应触发自动降级。</li></ol>
+<hr>
+<h2 id="h2-2">1. 背景、范围与方法</h2>
+<h3 id="h2-2-1">1.1 委托背景与交付形态</h3>
+<div class="tw"><table>
+<thead><tr><th>维度</th><th>内容</th></tr></thead><tbody>
+<tr><td>委托方角色</td><td>MobileMoney Fintech 的质量看护人</td></tr>
+<tr><td>产品</td><td>云原生、容器化的金融钱包系统</td></tr>
+<tr><td>商业模式</td><td>ToB，交付给银行覆盖不足（unbanked）地区的运营商/机构</td></tr>
+<tr><td>交付区域</td><td>非洲、中亚、南美</td></tr>
+<tr><td>最大局点</td><td>肯尼亚 M-Pesa</td></tr>
+<tr><td>目标</td><td>AI 时代端到端构建质量围栏体系，对标腾讯、字节、阿里、Google 等</td></tr>
+</tbody></table></div>
+<p><strong>本报告采用的假设</strong>（委托方未提供，均需确认后校准）：</p>
+<ul><li><span class="tag hypo">假设 A</span>技术栈为 Kubernetes + 容器化微服务 + 消息中间件 + 关系型/分布式数据库，已有 CI/CD 流水线。</li><li><span class="tag hypo">假设 B</span>运营局点数量在 10–30 个量级，同一时间多版本并存；局点位于客户数据中心或本地云，网络受限甚至离线。</li><li><span class="tag hypo">假设 C</span>已有个体级 AI 编码助手使用，尚未统一溯源与门禁；Agent 用于研发尚在试点；面向客户的 AI 功能（风控、客服、评分）规模未知。</li><li><span class="tag hypo">假设 D</span>客户以运营商/持牌支付服务商为主，部分为银行。</li></ul>
+<h3 id="h2-2-2">1.2 既定前提</h3>
+<p>来源：<a href="AI时代质量看护体系深度调研报告.md">AI时代质量看护体系深度调研报告.md</a>（第 2.5–2.8 节、第 12 章）。</p>
+<ul><li>公式：<strong>质量看护 = 确定性门禁 × 独立验证 × 证据链 × 人在环治理 × 反馈飞轮</strong>。</li><li>框架：七阶段控制回路（需求 / 设计 / 开发 / 测试 / 发布 / 运行 / 复盘）+ 三条贯穿线（证据链 / 人在环治理 / 反馈飞轮）+ 质量数据底座。</li><li>结论：终点不是“无人”，而是“<strong>可控自治</strong>”；自治等级 L1（工具接入）→ L5（规模生产）越高，门禁与证据要求越强。</li></ul>
+<h3 id="h2-2-3">1.3 方法与证据分级</h3>
+<ul><li>六条并行调研线（国内大厂、国际大厂、行业风险、多国监管、云原生多局点、AI 治理），由主会话交叉验证后整合。各线原文、完整表格与全部来源见 <code>mm-research/</code>。</li><li>本报告沿用三类标注：<strong><span class="tag fact">事实</span></strong>公开事实（带 URL）；<strong><span class="tag ind">归纳</span></strong>对公开案例的归纳；<strong><span class="tag judg">判断</span></strong>作者建议。另有 <strong><span class="tag rep">转述</span></strong>（仅据二手资料，未取得原文）与 <strong><span class="tag self">自报</span></strong>（企业自述数据，口径未公开）。</li><li>证据优先级：监管/标准原文 &gt; 论文 &gt; 官方工程文章/文档 &gt; 权威媒体 &gt; 二手转述。</li><li>关键局限：本环境的网页抓取不支持 PDF，多份监管与行业 PDF 仅通过搜索摘要交叉验证，已在各调研稿中逐条标注；肯尼亚 2026-09 草案是否定稿、Safaricom 交易量、GSMA 欺诈占比等为待核实项（见第 9.3 节）。</li></ul>
+<h3 id="h2-2-4">1.4 本报告不覆盖</h3>
+<p>中国、美国、欧盟的监管细节与通用 AI 标准（已在主报告与 <code>research/04-standards-governance.md</code> 覆盖）；具体工具选型与实施方案；投入与预算测算。</p>
+<hr>
+<h2 id="h2-3">2. MobileMoney 钱包的质量画像</h2>
+<blockquote>本章素材来自 <code>mm-research/03-mobile-money-quality.md</code>。</blockquote>
+<h3 id="h2-3-1">2.1 业务与技术特征</h3>
+<div class="tw"><table>
+<thead><tr><th>特征</th><th>质量含义</th></tr></thead><tbody>
+<tr><td>账户体系：用户钱包、代理浮存（agent float / e-float）、商户、佣金、互操作</td><td>“余额之和 = 托管余额”是所有不变量之母；浮存错账同时是流动性与账务风险</td></tr>
+<tr><td>多通道：USSD、STK、智能机 App、代理 App、商户 API、银行互操作</td><td>核心是单点；弱网重试与回调丢失使“状态未知”成为常态</td></tr>
+<tr><td>弱网、低识字率用户</td><td>重试放大重复扣款；错误转账几乎无法追回（肯尼亚判例：12,000 KShs 仅追回 483 KShs，<a href="https://new.kenyalaw.org/akn/ke/judgment/kehc/2026/12609/eng@2026-07-30/source.pdf" target="_blank" rel="noopener noreferrer">KEHC E1441/2026</a>）</td></tr>
+<tr><td>峰值：发薪日、节假日、促销</td><td>容量不足 → 超时 → 重试 → 重复扣款</td></tr>
+<tr><td>多货币与汇率、跨境汇款</td><td>换算双向一致性需要属性测试</td></tr>
+<tr><td>欺诈主战场在“人”</td><td>GSMA 2024 年 34 国调研（转述）：身份欺诈 90.38%、社会工程 88.46%、内鬼 86.54%、SIM swap 78.85%</td></tr>
+<tr><td>ToB 多局点</td><td>一套核心在不同监管强度下运行</td></tr>
+</tbody></table></div>
+<h3 id="h2-3-2">2.2 质量风险清单（按严重度，<span class="tag judg">判断</span>排序）</h3>
+<div class="tw"><table>
+<thead><tr><th>级别</th><th>风险</th><th>行业证据</th></tr></thead><tbody>
+<tr><td>极高</td><td>R1 账务一致性破坏；R2 弱网重试导致重复扣款/入账</td><td>GSMA 认证原则 1；<a href="https://help.gcash.com/hc/en-us/articles/30281393343769-Multiple-charges-for-load-payment" target="_blank" rel="noopener noreferrer">GCash 退款政策</a></td></tr>
+<tr><td>高</td><td>R3 交易状态不确定；R4 内鬼/代理欺诈；R5 SIM swap；R6 代理流动性；R7 核心停机</td><td>2024-01 Paybill 故障；Migori 代理侵占判例；2018/2024 停机</td></tr>
+<tr><td>中高</td><td>R8 峰值容量；R9 汇率差错</td><td>2016 年博彩推动交易量（<a href="https://www.bloomberg.com/news/articles/2016-05-09/vodafone-mobile-money-volumes-boosted-by-sports-betting-in-kenya" target="_blank" rel="noopener noreferrer">Bloomberg</a>）</td></tr>
+<tr><td>中</td><td>R10 第三方依赖；R11 监管合规偏差；R12 低识字率 UX；R13 数据驻留/PII；R14 多渠道不一致</td><td>2025-02 巴西 Pix 多行故障；MTN Ghana 数据泄露</td></tr>
+</tbody></table></div>
+<h3 id="h2-3-3">2.3 资金安全不变量（18 条，4 条必选）</h3>
+<p>验证方式：PT 属性测试、FV 形式化验证、UT 单元测试、RE 对账、PC 生产校验、HC 人工抽检。</p>
+<div class="tw"><table>
+<thead><tr><th>ID</th><th>不变量</th><th>验证</th><th>阶段</th></tr></thead><tbody>
+<tr><td><strong>I-01 ★</strong></td><td>任何时刻 Σ(所有账户余额) = 托管账户资金 + 在途资金</td><td>RE（T+0 分钟级 + T+1 日终）、PC、HC</td><td>运行、复盘</td></tr>
+<tr><td>I-02</td><td>每笔交易借贷分录金额相等且不少于两条</td><td>UT、PT、FV</td><td>开发、测试</td></tr>
+<tr><td>I-03</td><td>余额只能通过成对分录变动，不存在“裸更新”</td><td>静态分析、PC</td><td>开发、运行</td></tr>
+<tr><td>I-04</td><td>佣金分账守恒：佣金 + 商户净额 + 平台收入 + 税费 = 手续费</td><td>UT、PT、RE</td><td>测试、运行</td></tr>
+<tr><td>I-05</td><td>代理浮存：e-float 变动 = 现金变动镜像，净头寸可追溯</td><td>RE、HC</td><td>运行</td></tr>
+<tr><td><strong>I-06 ★</strong></td><td>同一幂等键至多产生一次资金变动</td><td>UT、PT（并发重放）、混沌</td><td>开发、测试</td></tr>
+<tr><td><strong>I-07 ★</strong></td><td>一笔交易在任一时刻只有一个状态，只能沿合法路径单向迁移</td><td>FV（TLA+）、UT、PC</td><td>设计、测试、运行</td></tr>
+<tr><td>I-08</td><td>终态唯一且不可变：终态后任何重试/回调不改变资金</td><td>PT、RE</td><td>测试、运行</td></tr>
+<tr><td>I-09</td><td>“状态未知”是显式状态：超时后先查询再决定，不盲目重试</td><td>架构规则、契约测试、混沌</td><td>设计、测试</td></tr>
+<tr><td>I-10</td><td>冲正与原交易一一对应，冲正总额 ≤ 原金额</td><td>UT、RE、HC</td><td>测试、运行</td></tr>
+<tr><td>I-11</td><td>汇率换算双向一致，误差 ≤ 声明舍入界</td><td>PT、UT</td><td>开发、测试</td></tr>
+<tr><td>I-12</td><td>余额不得为负，除非产品显式允许且有额度上限</td><td>PT、PC、FV</td><td>测试、运行</td></tr>
+<tr><td>I-13</td><td>限额（单笔/日/代理/KYC 层级）在并发下不被突破</td><td>PT、混沌</td><td>测试</td></tr>
+<tr><td>I-14</td><td>互操作交易：本方记账与对方对账文件逐笔一致，差异进入差错队列</td><td>RE（双边）、契约测试</td><td>测试、运行</td></tr>
+<tr><td>I-15</td><td>托管资金与运营资金隔离，自动化流程不得在两者间划转</td><td>架构规则、PC、HC</td><td>设计、运行、复盘</td></tr>
+<tr><td>I-16</td><td>所有资金变动均有不可篡改审计日志（谁/何时/何渠道/何幂等键）</td><td>UT、PC、HC</td><td>开发、运行</td></tr>
+<tr><td>I-17</td><td>任一节点/可用区故障后，账务状态可恢复到一致快照</td><td>混沌、灾备演练</td><td>测试、发布、运行</td></tr>
+<tr><td><strong>I-18 ★</strong></td><td>发布/迁移前后：Σ余额、Σ挂账、Σ在途逐项相等</td><td>RE、HC</td><td>发布</td></tr>
+</tbody></table></div>
+<blockquote>★ 为必选四条：任何一条缺失都无法向监管或客户证明资金安全。其余按局点监管强度裁剪。<span class="tag judg">判断</span></blockquote>
+<h3 id="h2-3-4">2.4 事故案例 → 根因 → 本可拦截的围栏</h3>
+<div class="tw"><table>
+<thead><tr><th>事故</th><th>根因（公开信息）</th><th>本可拦截的围栏</th></tr></thead><tbody>
+<tr><td>2018-12-08 M-Pesa 停机超 5 小时</td><td>“数据库退化”</td><td>数据库退化领先告警 + 自动切换只读；容量/退化混沌演练</td></tr>
+<tr><td>2024-01 Paybill 间歇性故障，“部分交易未完成”，宣布解决后复发</td><td>未公开</td><td>半完成交易自动识别与 T+0 补单/冲正；恢复公告需成功率回到基线并持续 N 分钟</td></tr>
+<tr><td>G1 时代服务延迟（平台托管于德国）</td><td>光纤中断、故障需跨国处理</td><td>数据驻留与就近运维本身是韧性设计</td></tr>
+<tr><td>SIM swap 导致账户被盗刷（多起诉讼）</td><td>通过了运营商核验流程</td><td>SIM swap 冷静期 + 高风险交易二次验证</td></tr>
+<tr><td>错误转账追回不完整</td><td>收款号码输错一位</td><td>收款人姓名确认；错误转账快速冻结 SLA</td></tr>
+<tr><td>代理浮存侵占（Migori 案）</td><td>内部人员经手浮存</td><td>代理账日终对账 + 职责分离</td></tr>
+</tbody></table></div>
+<p>四条归纳：核心平台是单点；“宣布恢复”常早于“真正恢复”；半完成交易是常态；欺诈损失多发生在信任链而非加密链。</p>
+<h3 id="h2-3-5">2.5 为什么不能直接照搬大厂</h3>
+<div class="tw"><table>
+<thead><tr><th>大厂前提</th><th>钱包现实</th><th>裁剪原则</th></tr></thead><tbody>
+<tr><td>单一法域、内部产品</td><td>十余个法域、持牌方承担监管责任</td><td>合规做成按局点配置；供应商提供证据包</td></tr>
+<tr><td>高密度生产流量，可做自动金丝雀统计</td><td>低流量局点样本不足</td><td>用业务不变量（余额守恒、对账为零）替代统计检验</td></tr>
+<tr><td>Monorepo、全局测试调度</td><td>多仓、容器化、离线交付</td><td>用变更影响分析代替全局调度；门禁必须能在局点本地执行</td></tr>
+<tr><td>SOX 等单一合规边界</td><td>各国监管映射不同</td><td>把“合规排除”做成按局点可配置的清单</td></tr>
+<tr><td>零人工合入可接受</td><td>受监管金融系统</td><td>资金路径始终有人；零人工仅限非资金路径</td></tr>
+</tbody></table></div>
+<hr>
+<h2 id="h2-4">3. 国内外大厂对标：机制拆解</h2>
+<blockquote>本章素材来自 <code>mm-research/01-cn-vendors.md</code> 与 <code>mm-research/02-global-vendors.md</code>；两份简报各含完整机制总表（28 行与 19 行）与全部来源。</blockquote>
+<h3 id="h2-4-1">3.1 五要素横向：谁做得最成熟，共同原则是什么</h3>
+<div class="tw"><table>
+<thead><tr><th>要素</th><th>代表实践</th><th>共同设计原则</th><th>证据可信度</th></tr></thead><tbody>
+<tr><td>确定性门禁</td><td>Google presubmit + Tricorder；Amazon 部署流水线；Microsoft 受治理管道模板；腾讯分层设闸；华为 Committer 制度</td><td>绑定状态转换、不可绕过；误报率是准入条件；公司底线 + 团队加严</td><td>高（多为“覆盖率”数据）</td></tr>
+<tr><td>独立验证</td><td>Anthropic 全新上下文子 agent 复查 + 投票过滤；AWS 自动推理与 Greenlight；阿里实现/验证分离；美团高阶审低阶、跨厂商互审</td><td>验证者与生成者不同上下文；规则放在被验证对象之外；非 AI 锚点兜底</td><td>中（自报）</td></tr>
+<tr><td>证据链</td><td>Anthropic PR 模板“如何测试/如何回滚”由人签核；HSBC 代码数字孪生；阿里交付含完整 trace；腾讯阶段落盘</td><td>证据由人签核；Agent 的批准不算证据；事故可追溯到变更</td><td>中</td></tr>
+<tr><td>人在环治理</td><td>Anthropic 0/1/2 人审批、批准绑定 commit；Meta SOX 排除 + 延迟窗口；腾讯 DDL/DML 人工确认、Critical 人审签字</td><td>风险分级由变更决定；高风险路径永远有人；人保留暂停/回滚权</td><td>中</td></tr>
+<tr><td>反馈飞轮</td><td>Anthropic 以事故/回退/fix-forward 等结果信号建评测集；Google Tricorder “Not useful”点击率；字节线上问题回流评测样本；华为异常变探针</td><td>以结果而非评论为信号；持续重评分；指标恶化自动收紧</td><td>中低（自报、观察性）</td></tr>
+</tbody></table></div>
+<h3 id="h2-4-2">3.2 最值得钱包复制的十个机制</h3>
+<div class="tw"><table>
+<thead><tr><th class="num">#</th><th>机制</th><th>来源</th><th>解决的风险</th><th>阶段</th><th>钱包落地形态<span class="tag judg">判断</span></th></tr></thead><tbody>
+<tr><td>1</td><td>门禁对象是状态转换；系统判断不可绕过</td><td>腾讯（转述）</td><td>人情放行、疲劳</td><td>发布</td><td>提交→合入→发布→局点推广，每个箭头设闸</td></tr>
+<tr><td>2</td><td>判据反证：故意删断言、断依赖，看门是否真拦</td><td>腾讯（转述）</td><td>假门禁、仪表盘化</td><td>测试、复盘</td><td>每季度对账务断言做反证演练并留记录</td></tr>
+<tr><td>3</td><td>快/慢门禁 + 变更影响分析</td><td>腾讯（转述）</td><td>全量回归过慢被绕过</td><td>测试</td><td>快门禁每次提交；慢门禁（核心账务）合入前</td></tr>
+<tr><td>4</td><td>DDL/DML 不允许 AI 自动执行；Critical 必须人审签字；3 轮不收敛即停</td><td>腾讯 Harness（转述）</td><td>高风险写操作失控；AI 自修自过</td><td>开发、发布</td><td>扩展到账务调整、限额/费率/汇率配置</td></tr>
+<tr><td>5</td><td>AC 可测化（WHEN→THEN SHALL），Spec 与测试用例同源；设计即机器可读契约</td><td>腾讯 Harness（转述）</td><td>需求口径漂移</td><td>需求、设计</td><td>账务需求 AC 直接写成不变量</td></tr>
+<tr><td>6</td><td>合规范围代码排除自动合入；运行簿 60 天零事故才可自动</td><td>Meta RADAR<span class="tag fact">事实</span></td><td>合规代码误入自动通道</td><td>开发</td><td><strong>资金路径永不自动放行</strong>；Agent 技能/模板按运行簿准入</td></tr>
+<tr><td>7</td><td>Agent 批准不算人类批准；批准只对一个 commit 有效；评审轮次上限</td><td>Anthropic<span class="tag self">自报</span></td><td>用 bot 凑审批数；Agent 互相修订无限循环</td><td>开发</td><td>在 Git 平台分支保护层面固化</td></tr>
+<tr><td>8</td><td>规则放在 Agent 之外（自动推理证明后部署到独立执行引擎）</td><td>AWS Greenlight<span class="tag fact">事实，预览阶段</span></td><td>概率式 Agent 越界</td><td>运行</td><td>调账/退费/限额 Agent 的额度、频次、双人复核由策略引擎执行</td></tr>
+<tr><td>9</td><td>以结果（事故、回退、金丝雀未晋级）而非评论构建评测集；外环每日监控，指标越界自动收紧</td><td>Anthropic<span class="tag self">自报</span></td><td>评测与真实风险脱节</td><td>运行、复盘</td><td>上线前先用本单位历史事故与回退回放校准门禁</td></tr>
+<tr><td>10</td><td>人人对齐 → 人机对齐；人工定范围/风险级，AI 扫描填充</td><td>美团<span class="tag fact">事实，团队自述</span></td><td>规范停留文档；AI 全自动用例漏高危场景</td><td>设计、测试</td><td>规范固化为 AI 编码时强制加载的规则；测试由人定风险级</td></tr>
+</tbody></table></div>
+<h3 id="h2-4-3">3.3 国内与国际做法的差异</h3>
+<div class="tw"><table>
+<thead><tr><th>维度</th><th>国内大厂</th><th>国际大厂</th><th>对钱包的含义</th></tr></thead><tbody>
+<tr><td>切入点</td><td>平台 + 门禁 + 组织动员，先建不可绕过的闸</td><td>研究 + 风险校准，先用数据决定哪里该严</td><td>先建闸，再积累事故数据校准阈值</td></tr>
+<tr><td>独立验证</td><td>独立 SubAgent 评分、跨厂商互审</td><td>投票式发现过滤、形式化兜底</td><td>资金核心只对少数不变量做形式化或确定性校验</td></tr>
+<tr><td>证据链</td><td>过程文件即状态、trace 作为交付物</td><td>签名与可验证证言、evidence ledger</td><td>两者并用：trace + 制品签名</td></tr>
+<tr><td>公开程度</td><td>演讲预告、团队博客、岗位描述</td><td>论文与实验多</td><td>引用国内数据须标自报/转述</td></tr>
+<tr><td>金融机构</td><td>微众 Agent 过程评估接入门禁（议题摘要）</td><td>JPMorgan ARC-V 需求侧验证；HSBC 业务约束 Harness</td><td>幂等/重试模式必须显式写成约束与技能</td></tr>
+</tbody></table></div>
+<h3 id="h2-4-4">3.4 对钱包“直接适用、需裁剪、暂缓”的清单</h3>
+<ul><li><strong>直接适用</strong>：资金路径白名单与强制评审；门禁反证；快/慢门禁；AC 可测化；数据库变更人工确认；固定回归题集；线上问题回流；交付物含 trace；Pre-PR；部署安全三问（能否监控、能否回滚、依赖是否就绪）；Stripe 式“重复提交同一请求、处理所有错误类型”列为上线必测（<a href="https://edge.stripe.com/docs/development/checklist" target="_blank" rel="noopener noreferrer">Stripe 上线清单</a>）。</li><li><strong>需裁剪</strong>：DRS 类风险分（需先积累本地事故数据）；自动金丝雀统计判定（低流量局点用业务不变量替代）；生产混沌（限预生产与影子环境，生产限低峰、小比例、自动停止）；知识图谱（先对核心账务域做最小追溯）；独立评分阈值（腾讯 ≥95 为单团队经验值）。</li><li><strong>暂缓</strong>：15 角色多 Agent 研发小组（需成熟 Spec、门禁与基准题集作前提）；全量知识图谱；为零人工合入而做的多向量风险决策树（Anthropic 自述因“过严”而放弃）。</li></ul>
+<hr>
+<h2 id="h2-5">4. 监管与标准 → 门禁与证据</h2>
+<blockquote>本章素材来自 <code>mm-research/04-regulation-standards.md</code>，含 38 行核心映射表与 15 国对照表。多数银行类指引直接约束的是银行法下持牌机构；移动货币运营商依国家支付系统法持牌，其义务来自支付条例与 PSP 指引，但银行合作伙伴与监管实践会把银行类要求传导到同一套系统上。<span class="tag judg">判断</span></blockquote>
+<h3 id="h2-5-1">4.1 肯尼亚（重点）</h3>
+<div class="tw"><table>
+<thead><tr><th>文件</th><th>与钱包系统直接相关的要求</th><th>证据</th></tr></thead><tbody>
+<tr><td>《国家支付系统条例》2014 第 29 条</td><td>从发起到完成的准确、可完全访问的交易审计轨迹；交易记录至少保存 7 年；每月报告欺诈与重大中断；每年提交独立系统安全审计报告</td><td><span class="tag rep">转述</span></td></tr>
+<tr><td>同上第 54 条</td><td>对指定支付系统的“重大变更或增强”须提前 30 天报央行批准</td><td><span class="tag rep">转述</span></td></tr>
+<tr><td>央行《支付服务商网络安全指引》2019</td><td>无有效持续监控时，季度漏洞扫描、年度渗透测试、半年漏洞评估</td><td><span class="tag orig">原文</span>官方页</td></tr>
+<tr><td>央行外包指引 CBK/PG/16（2013）</td><td>提供移动金融服务渠道或技术被列为“重大外包”示例，持牌方须事先获央行批准</td><td><span class="tag rep">转述</span></td></tr>
+<tr><td>《数据保护法》2019 第 25、41–42、48 条</td><td>默认数据保护；技术与组织安全措施；跨境传输须有合法依据</td><td><span class="tag orig">原文</span>片段</td></tr>
+<tr><td>ODPC《人工智能指引》2026-07</td><td>高风险 AI（含信用评分与金融决策）强制数据保护影响评估、人工复核、定期算法审计</td><td><span class="tag orig">原文</span>片段</td></tr>
+<tr><td>2026-09-10 草案包（拟 2027-01-01 生效，<strong>是否定稿未核实</strong>）</td><td>第三方技术服务：签约前获批、合同必备条款（SLA、审计与监管访问、数据所有权、分包、事件通知、退出）、年度独立渗透测试、云专项（数据位置、集中度、共享责任矩阵、退出策略）；AI 指引：智能体 AI 定为高风险、部署前获批、人工复核权、AI 登记册；业务连续性：年度 BIA 明确 RTO/RPO、至少年度测试、24 小时内报告</td><td><span class="tag rep">转述</span>律所解读</td></tr>
+</tbody></table></div>
+<p><strong>勘误</strong>：调研启动时引用的“PSP Regulations（2023）”未能在 Kenya Law、央行官网及多家律所解读中检索到；各来源一致以 2014 年条例为现行法规。</p>
+<h3 id="h2-5-2">4.2 多国差异对照（摘要）</h3>
+<div class="tw"><table>
+<thead><tr><th>国家</th><th>数据本地化</th><th>业务连续性与报告</th><th>外包/第三方</th><th>AI 治理</th></tr></thead><tbody>
+<tr><td>肯尼亚</td><td>无法规级硬性要求；跨境依数据保护法</td><td>草案：年度 BIA/RTO/RPO、24 小时报告</td><td>重大外包事前批准；关键技术服务签约前批准</td><td>草案：部署前批准；ODPC：高风险 AI 强制 DPIA</td></tr>
+<tr><td>坦桑尼亚</td><td><strong>强</strong>：主数据中心境内</td><td>恢复站点远离主站</td><td>云与境外安排事前批准</td><td>未见专门规则</td></tr>
+<tr><td>乌干达</td><td>待核实</td><td>事件即时 + 季度报告</td><td>可要求服务商鉴证报告</td><td>未见专门规则</td></tr>
+<tr><td>尼日利亚</td><td><strong>强</strong>：支付交易数据境内（2027-01-01 起）</td><td>重大变更触发漏洞评估</td><td>外包不转移责任</td><td>自动化 AML 方案须模型验证</td></tr>
+<tr><td>加纳 / 赞比亚 / 埃及 / 莫桑比克</td><td>各有专项要求（埃及：场所外基础设施须批准；莫桑比克：云与数据中心地点要求）</td><td>加纳：合同含事件响应承诺</td><td>加纳：监管直接检查权、退出与数据销毁；赞比亚：第三方访问审计</td><td>—</td></tr>
+<tr><td>哈萨克斯坦 / 乌兹别克斯坦</td><td><strong>强</strong>：个人数据境内存储</td><td>系统不间断运行要求</td><td>—</td><td>—</td></tr>
+<tr><td>巴西</td><td>无硬性本地化；跨境用标准合同条款</td><td>Pix 参与者 24×7 SOC、半年渗透测试</td><td>外包报备；<strong>IT 服务提供者接入央行网络须注册</strong></td><td>AI 法案在审</td></tr>
+<tr><td>秘鲁 / 墨西哥 / 哥伦比亚</td><td>无硬性本地化</td><td>墨西哥：半年渗透测试</td><td>秘鲁：外包风险评估</td><td>哥伦比亚：技术转移通告</td></tr>
+</tbody></table></div>
+<h3 id="h2-5-3">4.3 行业专项标准</h3>
+<ul><li><strong>GSMA 移动货币认证</strong>：8 项原则、近 300 项准则、独立评估；其中“人员与合作伙伴管理”“系统安全”“数据隐私”与供应商直接相关。持牌客户若为认证方，其评估会直接审到供应商。<span class="tag fact">事实</span></li><li><strong>PCI DSS v4.0.1</strong>：钱包涉及卡数据时适用；原“未来生效”条款已于 2025-03-31 起全部强制。<span class="tag fact">事实</span></li><li><strong>ISO/IEC 27001、ISO 22301、ISO/IEC 42001、NIST AI RMF</strong>：自愿性框架，作为对客户的组织级证据，不替代本地法规。</li></ul>
+<h3 id="h2-5-4">4.4 核心映射（精选，完整 38 行见 MM-04）</h3>
+<div class="tw"><table>
+<thead><tr><th>要求来源</th><th>要求要点</th><th>翻译成的门禁（阶段）</th><th>需留存的证据</th><th>落地方式</th></tr></thead><tbody>
+<tr><td>肯尼亚条例第 29 条</td><td>完整审计轨迹、7 年留存</td><td>审计日志写入不可篡改存储；字段完整性校验（开发、测试）；保留期策略即代码（设计、运行）</td><td>日志 schema、WORM 配置、抽样回放</td><td>产品内建</td></tr>
+<tr><td>肯尼亚条例第 54 条</td><td>重大变更提前 30 天获批</td><td>变更分级标记“需监管批准”，发布门禁拦截直至批准文件录入（发布）</td><td>变更分级清单、批准文件</td><td>产品内建 + 项目侧</td></tr>
+<tr><td>肯尼亚 PSP 网络安全指引</td><td>季度扫描、年度渗透</td><td>扫描排期合规检查；高危漏洞阻断发布（测试）</td><td>扫描与渗透报告</td><td>产品内建</td></tr>
+<tr><td>肯尼亚 PG/16 与 2026 草案</td><td>重大外包/关键技术服务事前批准；合同必备条款</td><td>交付准入门禁：无持牌方外包批准文件不得进入生产（发布）；合同条款与产品能力对照（需求）</td><td>尽职调查包、批准函、共享责任矩阵</td><td>项目侧</td></tr>
+<tr><td>肯尼亚 2026 草案 PG14</td><td>年度 BIA、RTO/RPO、年度测试、24 小时报告</td><td>RTO/RPO 配置化并纳入灾备演练用例（测试、运行）</td><td>演练报告（实测 RTO/RPO）</td><td>产品内建 + 项目侧</td></tr>
+<tr><td>肯尼亚 2026 草案 AI 指引；ODPC AI 指引</td><td>部署前批准；智能体高风险；人工复核权；高风险 AI 强制 DPIA</td><td>AI 功能登记册与“监管批准”字段作为发布前置（需求、发布）；决策日志 + 人工复核工作流（设计、运行）</td><td>登记册、DPIA、决策日志、复核工单</td><td>产品内建 + 项目侧</td></tr>
+<tr><td>坦桑尼亚 / 尼日利亚 / 哈萨克斯坦</td><td>主数据中心或支付/个人数据境内</td><td>部署区域白名单；主库、备份、日志、灾备全部境内；跨境流阻断（设计、发布）</td><td>部署清单、数据流图</td><td>产品内建</td></tr>
+<tr><td>巴西 Res. BCB 498/2025</td><td>IT 服务提供者接入央行网络须注册</td><td>巴西局点供应商准入检查（需求）</td><td>注册证明</td><td>项目侧</td></tr>
+<tr><td>GSMA 认证原则 3/5/8</td><td>外包实体管理、系统安全、数据隐私</td><td>供应商控制项映射到认证准则；证据包按准则组织（全阶段）</td><td>自评映射表、控制证据</td><td>产品内建 + 项目侧</td></tr>
+</tbody></table></div>
+<h3 id="h2-5-5">4.5 ToB 供应商的三项合规能力<span class="tag judg">判断</span></h3>
+<ol><li><strong>局点合规配置包（jurisdiction profile）</strong>：把数据驻留区域、记录保留期、事件报告时限、审计字段、审批要求做成按局点选择的配置，随 Git 走。不变量不参数化，门禁强度参数化。</li><li><strong>不可篡改审计轨迹 + 保留期即代码</strong>：这是最普遍的硬要求，也是 AI 决策日志的基础。</li><li><strong>客户审计证据包</strong>：审计报告、渗透测试报告、SBOM、共享责任矩阵、退出方案、鉴证报告——按年度刷新，一次采集、多客户复用。</li></ol>
+<hr>
+<h2 id="h2-6">5. 参考架构：七阶段控制回路 × 三条贯穿线（钱包版）</h2>
+<blockquote>本章整合 MM-03、MM-05 与两条大厂调研线的结论，是作者建议。<span class="tag judg">判断</span>每一道门禁都标注它保护的不变量。</blockquote>
+<h3 id="h2-6-1">5.1 三层基线</h3>
+<div class="tw"><table>
+<thead><tr><th>层</th><th>内容</th><th>变更规则</th></tr></thead><tbody>
+<tr><td>不变量层</td><td>I-01～I-18（必选四条不可裁剪）</td><td>任何局点不得放宽；修改需治理委员会批准</td></tr>
+<tr><td>产品门禁基线层</td><td>随产品版本交付到每个局点的门禁规则、策略库、断言、评测集</td><td>局点可加严、不可放宽；放宽须书面例外并到期</td></tr>
+<tr><td>局点配置层</td><td>合规配置包、同步窗口、限额参数、渠道矩阵</td><td>局点可配置，受基线层校验</td></tr>
+</tbody></table></div>
+<h3 id="h2-6-2">5.2 七阶段门禁表</h3>
+<p class="lead-label"><strong>需求</strong></p>
+<div class="tw"><table>
+<thead><tr><th>项</th><th>内容</th></tr></thead><tbody>
+<tr><td>关键活动</td><td>需求工单对标组织标准（JPMorgan ARC-V 思路）；AC 写成 WHEN→THEN SHALL；每条账务需求标注它保护的不变量；变更风险定级（R0–R6，见 6.2）</td></tr>
+<tr><td>入口/出口准则</td><td>出口：AC 可测、不变量已声明、风险级别已定、数据驻留影响已评估</td></tr>
+<tr><td>门禁</td><td>需求模板机器校验；高风险需求（调账、退费、限额、汇率）具名批准；AI 功能进入登记册；跨境数据流有合法依据</td></tr>
+<tr><td>证据</td><td>可测 AC 列表、风险级别、批准记录、DPIA（如适用）</td></tr>
+<tr><td>AI 增强点</td><td>歧义检测、AC 草拟、工单质量评分</td></tr>
+<tr><td>人工介入点</td><td>高风险需求批准；需求原话不得由 AI 复述替代</td></tr>
+</tbody></table></div>
+<p class="lead-label"><strong>设计</strong></p>
+<div class="tw"><table>
+<thead><tr><th>项</th><th>内容</th></tr></thead><tbody>
+<tr><td>关键活动</td><td>交易状态机与幂等设计（“状态未知”显式化）；威胁建模（SIM swap、社会工程、代理欺诈）；数据驻留与部署区域；NFR 可测化（RTO/RPO、峰值容量）</td></tr>
+<tr><td>门禁</td><td>设计评审含资金不变量检查；托管资金隔离架构规则；部署区域白名单；消息 Schema 向后兼容；数据库变更采用扩展-收缩</td></tr>
+<tr><td>证据</td><td>状态机模型、威胁模型、数据流图、ADR、兼容性设计记录</td></tr>
+<tr><td>AI 增强点</td><td>生成滥用用例、辅助威胁建模、架构约束校验（华为 Security Subagent 可在生成阶段终止）</td></tr>
+<tr><td>人工介入点</td><td>架构变更评审；托管隔离设计确认</td></tr>
+</tbody></table></div>
+<p class="lead-label"><strong>开发</strong></p>
+<div class="tw"><table>
+<thead><tr><th>项</th><th>内容</th></tr></thead><tbody>
+<tr><td>关键活动</td><td>资金路径白名单（CODEOWNERS + 路径分类器，修改白名单本身即高风险变更）；AI 评审 + 独立验证；SAST/SCA/密钥扫描；PR 溯源标注；Pre-PR</td></tr>
+<tr><td>门禁</td><td>资金路径 ≥2 名具名评审且与风险分解耦；Agent 批准不计人类批准、批准绑定 commit；DDL/DML 及账务配置不允许 AI 自动执行；裸更新余额的静态扫描为零；Critical 问题人审签字；评审轮次上限</td></tr>
+<tr><td>证据</td><td>PR 元数据（AI 参与度）、trace、批准与 commit 哈希绑定、扫描结果</td></tr>
+<tr><td>AI 增强点</td><td>AI 评审（须给出文件与行号证据）、属性测试与反例生成、幂等约束作为 Agent 可读规则</td></tr>
+<tr><td>人工介入点</td><td>资金路径评审；Critical 问题签字；数据库脚本双签</td></tr>
+</tbody></table></div>
+<p class="lead-label"><strong>测试</strong></p>
+<div class="tw"><table>
+<thead><tr><th>项</th><th>内容</th></tr></thead><tbody>
+<tr><td>关键活动</td><td>属性测试与变异测试（分录平衡、幂等并发重放、限额并发、汇率双向）；契约测试（超时后先查再重试、回调重放）；影子账逐笔比对；全链路压测（按局点日历的峰值）；混沌（预生产）；AI 功能评测集与红队</td></tr>
+<tr><td>门禁</td><td>必选不变量断言全部通过；重复提交同一请求 N 次结果一致；变异得分门槛（资金核心）；flaky 治理；AI 功能按语言分层 golden set 达标；门禁反证通过</td></tr>
+<tr><td>证据</td><td>属性测试报告、模型检查输出、压测报告、评测集版本与签认</td></tr>
+<tr><td>AI 增强点</td><td>人工定范围与风险级、AI 扫描填充用例（美团路线 B）；LLM 引导式模糊测试（字节 TestGPT-Server 思路，限接口健壮性）</td></tr>
+<tr><td>人工介入点</td><td>评测集由业务/风险/合规签认；账务语义断言由人定义</td></tr>
+</tbody></table></div>
+<p class="lead-label"><strong>发布</strong></p>
+<div class="tw"><table>
+<thead><tr><th>项</th><th>内容</th></tr></thead><tbody>
+<tr><td>关键活动</td><td>制品签名与 SBOM；局点入库校验；升级预检；准生产验证；金丝雀局点；迁移对账三等式；按局点时区的同步窗口；“需监管批准”变更拦截</td></tr>
+<tr><td>门禁</td><td>签名与证明校验失败即拒收；预检（版本路径、废弃 API、备份状态、当前对账平衡）任一不过即停；交易成功率与对账差异率在阈值内才推广；迁移前后 Σ余额/Σ挂账/Σ在途相等并具名复核；高风险发布双签</td></tr>
+<tr><td>证据</td><td>签名、SBOM、预检报告、分析运行记录、迁移对账报告、批准文件</td></tr>
+<tr><td>AI 增强点</td><td>发布说明生成、异常指标诊断</td></tr>
+<tr><td>人工介入点</td><td>发布负责人批准发布说明；核心局点客户确认窗口；每局点放行确认</td></tr>
+</tbody></table></div>
+<p class="lead-label"><strong>运行</strong></p>
+<div class="tw"><table>
+<thead><tr><th>项</th><th>内容</th></tr></thead><tbody>
+<tr><td>关键活动</td><td>SLO 与业务不变量在线校验；T+0 分钟级 + T+1 日终对账；半完成交易自动识别与补单/冲正；事件上报时钟（按局点时限）；代理日终对账；漂移监控；年度灾备切换演练</td></tr>
+<tr><td>门禁</td><td>Σ余额 = 托管资金的在线断言告警；负余额与非法状态迁移计数为零；恢复公告需成功率回到基线并持续 N 分钟；配置漂移即事件；AI 运维默认只读、写操作白名单 + 审批 + 自动停止；断网时禁用自动写操作</td></tr>
+<tr><td>证据</td><td>对账报告、事件时间线、演练实测 RTO/RPO、操作审计日志</td></tr>
+<tr><td>AI 增强点</td><td>异常检测、根因诊断、变更建议（只读）</td></tr>
+<tr><td>人工介入点</td><td>生产写操作四眼；资金类事件对客户与监管通报（由持牌方负责）</td></tr>
+</tbody></table></div>
+<p class="lead-label"><strong>复盘</strong></p>
+<div class="tw"><table>
+<thead><tr><th>项</th><th>内容</th></tr></thead><tbody>
+<tr><td>关键活动</td><td>无责复盘；事故 → 变更 → eval 的追溯；线上问题写回用例库与判据；门禁再反证；客户审计证据包刷新；自治级别升降审议</td></tr>
+<tr><td>门禁</td><td>每起 P0/P1 事故必须产出至少一条用例/规则/评测样本更新；证据包年度刷新</td></tr>
+<tr><td>证据</td><td>复盘记录、eval 集版本增量、门禁变更记录</td></tr>
+<tr><td>AI 增强点</td><td>事故聚类、异常变探针、自动生成回归用例（华为）</td></tr>
+<tr><td>人工介入点</td><td>治理委员会季度审议；复盘结论独立确认</td></tr>
+</tbody></table></div>
+<h3 id="h2-6-3">5.3 多局点升级流水线</h3>
+<div class="ascii-wrap"><pre class="ascii"><span class="w">①</span> <span class="w">构</span><span class="w">建</span><span class="w">与</span><span class="w">签</span><span class="w">名</span> <span class="w">→</span> <span class="w">②</span> <span class="w">打</span><span class="w">包</span> <span class="w">→</span> <span class="w">③</span> <span class="w">局</span><span class="w">点</span><span class="w">入</span><span class="w">库</span><span class="w">校</span><span class="w">验</span> <span class="w">→</span> <span class="w">④</span> <span class="w">预</span><span class="w">检</span> <span class="w">→</span> <span class="w">⑤</span> <span class="w">准</span><span class="w">生</span><span class="w">产</span><span class="w">验</span><span class="w">证</span> <span class="w">→</span> <span class="w">⑥</span> <span class="w">金</span><span class="w">丝</span><span class="w">雀</span><span class="w">局</span><span class="w">点</span> <span class="w">→</span> <span class="w">⑦</span> <span class="w">全</span><span class="w">量</span><span class="w">推</span><span class="w">广</span> <span class="w">→</span> <span class="w">⑧</span> <span class="w">回</span><span class="w">退</span><span class="w">（</span><span class="w">异</span><span class="w">常</span><span class="w">分</span><span class="w">支</span><span class="w">）</span></pre></div>
+<div class="tw"><table>
+<thead><tr><th>步骤</th><th>门禁</th><th>人工介入点</th></tr></thead><tbody>
+<tr><td>① 构建与签名</td><td>扫描通过、签名成功、SBOM 与来源证明生成</td><td>无</td></tr>
+<tr><td>② 打包</td><td>镜像 + 签名 + 证明 + 信任根 + 漏洞库 + 规则打成离线包，包本身签名</td><td>发布负责人批准发布说明</td></tr>
+<tr><td>③ 局点入库校验</td><td>校验失败即拒收</td><td>失败时通知局点值班</td></tr>
+<tr><td>④ 预检</td><td>版本路径、废弃 API、磁盘与备份、当前对账是否平衡</td><td>核心局点由客户确认窗口</td></tr>
+<tr><td>⑤ 准生产验证</td><td>回归、压测、契约测试通过</td><td>测试负责人签收</td></tr>
+<tr><td>⑥ 金丝雀局点</td><td>交易成功率、对账差异率在阈值内</td><td>观察期满由值班与客户共同放行</td></tr>
+<tr><td>⑦ 全量推广</td><td>每局点独立门禁，遵守同步窗口</td><td>每局点放行确认</td></tr>
+<tr><td>⑧ 回退</td><td>应用层自动回退；数据层前滚修复</td><td>事故分级与复盘会</td></tr>
+</tbody></table></div>
+<p>依据：Argo CD Sync Windows 支持按集群、按时区配置允许/禁止同步（<a href="https://argo-cd.readthedocs.io/en/stable/user-guide/sync_windows/" target="_blank" rel="noopener noreferrer">文档</a>）；Argo CD 只记录同步了什么，“谁批准”需从 Git 评审记录关联成审计链（<a href="https://www.qovery.com/blog/argocd-multi-cluster-audit-trail-rbac-who-approved-deploy" target="_blank" rel="noopener noreferrer">Qovery</a>，厂商博客）。</p>
+<h3 id="h2-6-4">5.4 受限/离线网络的裁剪</h3>
+<ul><li><strong>信任包</strong>：交付物定义为一个带清单的信任包——镜像及其签名与证明、SBOM、信任根、漏洞库、运行时规则、Helm/Kustomize 清单、升级包、预检工具。缺任何一项，局点侧门禁只能降级为人工检查。</li><li><strong>签名验证</strong>：cosign 隔网验证需用 <code>--trusted-root</code> 显式传入信任根；签名是镜像旁的独立制品，通用复制工具可能丢签名，应使用 <code>cosign copy</code>（<a href="https://www.chainguard.dev/docs/open-source/sigstore/cosign/verifying-in-air-gapped-environments.md" target="_blank" rel="noopener noreferrer">Chainguard 文档</a>）。</li><li><strong>GitOps</strong>：中心直连式不适用于不可达局点，改用拉模型代理或局点自治（<a href="https://github.com/argoproj-labs/argocd-agent" target="_blank" rel="noopener noreferrer">argocd-agent</a>，仍在 argoproj-labs，成熟度待评估）。</li><li><strong>遥测</strong>：局点部署采集网关，本地缓冲、恢复后补传；核心 SLI 在局点本地可见（<a href="https://opentelemetry.io/docs/collector/deploy/other/agent-to-gateway/" target="_blank" rel="noopener noreferrer">OpenTelemetry agent-to-gateway</a>）。</li><li><strong>已知问题</strong>：Kyverno 隔离网下的签名与证明校验曾因联网取元数据失败，相关问题 2026-07 才关闭，证明路径 2026-08 仍有报告（<a href="https://github.com/kyverno/kyverno/issues/15690" target="_blank" rel="noopener noreferrer">#15690</a>、<a href="https://github.com/kyverno/kyverno/issues/17109" target="_blank" rel="noopener noreferrer">#17109</a>）。</li></ul>
+<h3 id="h2-6-5">5.5 证据链数据模型</h3>
+<p>需求 ID → Spec（含不变量声明、风险级别）→ PR（AI 参与度、批准与 commit 哈希）→ 测试报告（属性测试、评测集版本）→ 发布证据包（签名、预检、迁移对账）→ 运行记录（对账、事件）→ 复盘产出（新增用例/规则）。每段以需求 ID 为主键关联，可被客户审计回放。</p>
+<hr>
+<h2 id="h2-7">6. AI 时代的看护：可控自治</h2>
+<blockquote>本章素材来自 <code>mm-research/06-ai-governance.md</code>，并融合 MM-01、MM-02 的机制。</blockquote>
+<h3 id="h2-7-1">6.1 AI 编码的看护</h3>
+<p class="lead-label"><strong>公开信号</strong></p>
+<ul><li>Veracode 对 100 多个模型、80 个任务的测试：无安全提示时 45% 的生成结果含漏洞，XSS 漏检率 86%；2025-10 更新中仅个别模型明显改善（<a href="https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals" target="_blank" rel="noopener noreferrer">新闻稿</a>，厂商研究，实验室基准）。</li><li>GitClear 遥测：AI 辅助下代码克隆约 4 倍（相关性研究，不构成因果）。</li></ul>
+<p><strong>目录分级策略<span class="tag judg">判断</span></strong>：对资金核心“允许起草、禁止直合、加强验证”，而非一律禁止。</p>
+<div class="tw"><table>
+<thead><tr><th>目录类别</th><th>示例</th><th>AI 生成权限</th><th>合入条件</th></tr></thead><tbody>
+<tr><td>资金核心</td><td>记账/总账、余额、清算、幂等去重、金额精度、手续费、汇率</td><td>可起草、可生成测试</td><td>独立验证 Agent + 2 名具名评审 + 属性测试/变异得分门槛 + 影子账比对 + 灰度</td></tr>
+<tr><td>高风险</td><td>认证授权、限额熔断、密钥、CI/发布工作流、数据库迁移</td><td>可起草</td><td>2 人批准 + 安全扫描 + 回滚演练</td></tr>
+<tr><td>普通</td><td>门户、通知、报表、运营后台</td><td>可主导</td><td>常规 CI + AI 评审 + 1 人批准</td></tr>
+<tr><td>低风险</td><td>文档、注释、测试数据、非资金断言测试</td><td>可自主</td><td>CI + 路径范围校验</td></tr>
+</tbody></table></div>
+<h3 id="h2-7-2">6.2 变更风险 × Agent 自治级别 × 门禁强度</h3>
+<p>表中数值为该风险级别允许的<strong>最高</strong>自治级别（L1 工具接入 … L5 规模生产）。<span class="tag judg">判断</span></p>
+<div class="tw"><table>
+<thead><tr><th>风险级别</th><th>典型对象</th><th>最高自治</th><th>Agent 可做</th><th>人必须做</th><th>爆炸半径控制</th></tr></thead><tbody>
+<tr><td>R0 文档与测试资产</td><td>文档、注释、测试数据</td><td>L4</td><td>自主生成、自主修复</td><td>抽检</td><td>无生产影响</td></tr>
+<tr><td>R1 非核心服务</td><td>通知、门户、报表</td><td>L4</td><td>按 Spec 实现、自测、开 PR</td><td>1 人批准</td><td>灰度 + 功能开关</td></tr>
+<tr><td>R2 核心周边</td><td>费率引擎、限额配置、商户管理、风控规则编排</td><td>L3</td><td>起草、生成测试</td><td>2 人评审（含 1 名业务侧）</td><td>按局点/商户灰度</td></tr>
+<tr><td>R3 核心账务</td><td>记账、余额、清算、幂等、精度</td><td>L2–L3</td><td>起草代码与测试、生成反例</td><td>2 名具名评审 + 账务负责人签认</td><td>单局点 → 小比例 → 全量</td></tr>
+<tr><td>R4 数据库变更</td><td>Schema、迁移、数据修复</td><td>L1–L2</td><td>生成脚本草案、回滚脚本、影响分析</td><td>双签并执行</td><td>分批、可观察暂停点</td></tr>
+<tr><td>R5 生产运维动作</td><td>配置、限额、熔断、密钥、资金调拨</td><td>L1（只读可 L3）</td><td>只读诊断、生成建议</td><td>批准并执行写操作（四眼）</td><td>单局点、单集群</td></tr>
+<tr><td>R6 模型/规则/提示/Skill</td><td>风控模型、评分卡、客服提示、Agent Skill</td><td>L2–L3</td><td>起草、离线评测</td><td>签认上线；高风险用例由运营商批准</td><td>可秒级回滚</td></tr>
+</tbody></table></div>
+<p><strong>升级与降级规则</strong>：提升一档须满足“连续 N 个月、M 次变更零资金类逃逸、门禁反证有效、回滚演练通过”，由质量看护人提议、治理委员会批准；发生资金类逃逸则自动降一档。</p>
+<h3 id="h2-7-3">6.3 Agent 治理五项基线</h3>
+<ol><li><strong>Spec 作为合同</strong>：需求 ID、验收条件、不可变约束、回滚方式写入 Spec；评审比对 Spec 而非“看起来对不对”。</li><li><strong>执行与评估隔离</strong>：写代码的 Agent 不写放行结论；评估 Agent 使用独立模型、独立规则库、独立凭据。</li><li><strong>预算与熔断</strong>：时间、费用、迭代轮数三类预算；连续失败或无效重复自动熔断（信通院《驾驭工程》）。</li><li><strong>权限与沙箱</strong>：最小权限；生产凭据永不进入 Agent 上下文；写操作经审批代理（字节 AgentKit、阿里 HiClaw 的工牌式令牌）。</li><li><strong>人工 Gate</strong>：在 Spec 批准、合入、发布、生产动作四个点设 Gate，放行对象是“状态转换”并记录证据引用。</li></ol>
+<h3 id="h2-7-4">6.4 Quality for AI：钱包里的 AI 功能</h3>
+<div class="tw"><table>
+<thead><tr><th>功能</th><th>主要风险</th><th>上线门禁</th><th>在线监控与人在环</th></tr></thead><tbody>
+<tr><td>反欺诈/风控</td><td>误杀拒单、漏杀损失、规则被对抗</td><td>影子运行达标 + 规则集冻结 + 一键回退</td><td>检出率、误报率、申诉率漂移；拒单可人工复核</td></tr>
+<tr><td>信用评分（纳米贷/先买后付）</td><td>违约、群体歧视、不可解释</td><td>独立模型验证 + 运营商风险委员会批准</td><td>绩效漂移、坏账率；拒绝可申请复核</td></tr>
+<tr><td>智能客服（多语言）</td><td>错误答复资金问题、提示注入、越权查询</td><td>按语言分层 golden set；任务完成率、幻觉率、注入拦截率门槛</td><td>抽检、转人工率、投诉回流</td></tr>
+<tr><td>异常检测/AIOps</td><td>误告警疲劳、漏报</td><td>误报率门槛</td><td>告警采纳率</td></tr>
+</tbody></table></div>
+<p><strong>方法边界</strong>：LLM-as-judge 仅作筛查与回归信号，资金类结论以人工复核或确定性规则为准；红队集须含直接与间接注入，每次模型/提示/Skill 变更重跑；低资源语言评测集必须按语言分层、母语者标注，不得用英文集翻译替代（斯瓦希里语 NLP 研究显示不存在“通吃”的通用模型，<a href="https://arxiv.org/abs/2508.14051" target="_blank" rel="noopener noreferrer">arXiv 2508.14051</a>）。</p>
+<p><strong>监管参照</strong>：SR 26-2（2026-04-17）取代 SR 11-7，强化风险基础方法（<a href="https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm" target="_blank" rel="noopener noreferrer">美联储</a>）——对供应商是方法论借鉴而非合规义务：按“决策影响金额 × 客户群体 × 可逆性”给模型分级；EU AI Act 将自然人信用评估列为高风险（<a href="https://artificialintelligenceact.eu/annex/3/" target="_blank" rel="noopener noreferrer">附件 III</a>）；肯尼亚 ODPC 与央行草案对高风险 AI 的 DPIA、人工复核、算法审计要求见第 4 章。</p>
+<h3 id="h2-7-5">6.5 自治升级的“晋升条件”</h3>
+<div class="tw"><table>
+<thead><tr><th>从 → 到</th><th>必须补齐的证据</th></tr></thead><tbody>
+<tr><td>L1 → L2</td><td>能力清单、调用日志、会话状态持久化、撤销与超时机制</td></tr>
+<tr><td>L2 → L3</td><td>风险分级规则、独立验证流水线、证据账本、评测集 v1、门禁反证报告</td></tr>
+<tr><td>L3 → L4</td><td>Spec 合同、权限/沙箱、执行与评估隔离、预算与熔断、固定回归题集、连续零资金类逃逸记录</td></tr>
+<tr><td>L4 → L5</td><td>质量数据平台、成本治理、全链路审计、监管映射、客户审计演练通过</td></tr>
+</tbody></table></div>
+<hr>
+<h2 id="h2-8">7. 度量、组织与责任</h2>
+<h3 id="h2-8-1">7.1 度量字典（精选；每个“产量类”指标配一个“代价类”指标成对呈现）</h3>
+<div class="tw"><table>
+<thead><tr><th>指标</th><th>定义</th><th>目标建议<span class="tag judg">判断</span></th><th>反模式</th></tr></thead><tbody>
+<tr><td>交易成功率</td><td>成功交易 / 发起交易，按渠道、局点、金额段拆分</td><td>核心支付 ≥ 99.5%，峰值单列</td><td>把“受理成功”当“成功”</td></tr>
+<tr><td>对账差异率</td><td>T+1 日终差异笔数 / 总笔数，同时报金额占比</td><td>差异 ≤ 1 bp；T+2 未清差异 = 0</td><td>手工调平掩盖差异</td></tr>
+<tr><td>重复扣款数</td><td>同一幂等键/指令产生多笔扣款</td><td>0</td><td>依赖客户投诉发现</td></tr>
+<tr><td>资金类逃逸缺陷</td><td>上线后发现的、影响资金正确性的缺陷</td><td>P0 = 0；P1 ≤ 1/季</td><td>用缺陷总数稀释</td></tr>
+<tr><td>资金类故障恢复时间</td><td>服务恢复时长 + 账务纠正时长</td><td>P0 服务 ≤ 30 min；账务 ≤ 24 h</td><td>只计服务恢复</td></tr>
+<tr><td>变更失败率</td><td>导致回滚/热修的部署占比</td><td>建立基线后逐季改善</td><td>跨异构局点横比</td></tr>
+<tr><td>门禁误拦率</td><td>申诉后确认误拦 / 总拦截</td><td>≤ 5%，48 小时内处理</td><td>为降误拦而关门禁</td></tr>
+<tr><td>AI 代码缺陷密度</td><td>AI 主导变更 90 天内缺陷 / AI 主导变更数</td><td>不高于人工变更基线</td><td>不标口径就与平均比</td></tr>
+<tr><td>Agent 一次通过率 / 人工介入率</td><td>按风险级别分列</td><td>仅作观察值，R3–R5 不追求</td><td>以降低介入率为 KPI</td></tr>
+<tr><td>证据完整度</td><td>每次发布“签名、SBOM、策略报告、预检结果”四件齐全的比例</td><td>100%</td><td>事后补证据</td></tr>
+<tr><td>演练实测 RTO/RPO 与目标之比</td><td>每局点每年至少一次切换演练</td><td>≤ 1</td><td>以架构图代替演练</td></tr>
+</tbody></table></div>
+<h3 id="h2-8-2">7.2 组织与责任</h3>
+<ul><li><strong>三条原则</strong>：监管责任始终在持牌运营商，供应商的义务是“让运营商能够履行责任”；产品线基线由供应商定义，局点增强由运营商定义，局点可加严不可放宽；供应商内部同样要有第二、三线。</li><li><strong>质量看护人的位置（第二线）</strong>：门禁目录与风险分级规则、证据账本、度量字典、事故→评测集飞轮、自治升级提议、客户审计接口。</li><li><strong>三线裁剪</strong>：第一线为产品研发与局点交付团队（每个门禁、评测集、Agent 用例有具名 owner）；第二线为质量看护人 + 安全 + 模型风险 + 数据保护；第三线为内部审计与外部认证。</li><li>完整 RACI（10 项活动 × 8 类角色）见 MM-06 第 6.2 节。</li></ul>
+<hr>
+<h2 id="h2-9">8. 落地路线</h2>
+<h3 id="h2-9-1">8.1 试点选择<span class="tag judg">判断</span></h3>
+<p><strong>设计面向 M-Pesa、验证在中等局点、推广按局点分级。</strong> M-Pesa 体量大（FY26 交易量数据为年报转述，待核实）、处于肯尼亚新监管框架中心、客户审批链长，不适合作为首个试验场；但其要求应从第一天进入设计基线。试点局点标准：交易量约为 M-Pesa 的 1%–10%、客户愿意共建、网络与团队可达、监管允许灰度。M-Pesa 在第二阶段以“只读自治 + 影子门禁”接入。</p>
+<h3 id="h2-9-2">8.2 90 天启动清单</h3>
+<div class="tw"><table>
+<thead><tr><th>周</th><th>目标</th><th>交付物</th></tr></thead><tbody>
+<tr><td>W1</td><td>立项：任命质量看护人、确定试点局点、治理启动会</td><td>章程、RACI v1</td></tr>
+<tr><td>W2</td><td>盘点 AI 工具、Agent、模型/提示/Skill 资产与现有门禁</td><td>AI 资产清单、门禁清单</td></tr>
+<tr><td>W3</td><td>划定目录白名单，定义 R0–R6</td><td>变更风险分级规则 v1</td></tr>
+<tr><td>W4–W5</td><td>资金安全基线与交付基线（交易成功率、对账差异、差错、变更失败率、flaky 率）</td><td>两份基线报告</td></tr>
+<tr><td>W6</td><td>发布 AI 使用政策 v1：溯源标注、禁止输入生产数据、资金核心限制</td><td>政策 v1、PR 模板</td></tr>
+<tr><td>W7</td><td>溯源落地：PR 元数据与工具遥测接入，证据账本 MVP</td><td>溯源链路可用</td></tr>
+<tr><td>W8</td><td>门禁加固：CI 必过项、SAST/SCA/密钥扫描、AI 评审试点（R0/R1）</td><td>门禁规则 v1</td></tr>
+<tr><td>W9</td><td>对每条门禁做“故意破坏”反证</td><td>门禁反证报告</td></tr>
+<tr><td>W10</td><td>为 1 个 AI 功能建 golden set 与红队最小集</td><td>评测集 v1</td></tr>
+<tr><td>W11</td><td>Agent 护栏：预算/熔断/沙箱/人工 Gate，执行与评估隔离</td><td>Agent 护栏配置</td></tr>
+<tr><td>W12</td><td>试点局点影子运行 2 周</td><td>试运行报告</td></tr>
+<tr><td>W13</td><td>成熟度自评，调整路线图</td><td>复盘报告、路线图 v2</td></tr>
+</tbody></table></div>
+<h3 id="h2-9-3">8.3 12 个月路线图</h3>
+<div class="tw"><table>
+<thead><tr><th>阶段</th><th>目标</th><th>主要度量</th><th>主要风险</th></tr></thead><tbody>
+<tr><td>0–3 月</td><td>一个局点跑通“分级 + 门禁 + 溯源 + 基线”闭环</td><td>基线完整率、门禁反证通过率、PR 溯源覆盖率</td><td>基线数据不可得；试点范围过大</td></tr>
+<tr><td>3–6 月</td><td>独立验证流水线、属性测试、SBOM/签名；AI 功能纳入模型清单；客户证据包 v1</td><td>AI 代码缺陷密度 ≤ 人工基线；SBOM 覆盖率</td><td>验证税上升；误拦率过高</td></tr>
+<tr><td>6–9 月</td><td>推广到 2–3 个局点；M-Pesa 接入影子门禁与只读自治；红队常态化；漂移监控</td><td>P0 资金类逃逸 = 0；重复扣款 = 0；误拦率 ≤ 5%</td><td>配置漂移；客户审批链长</td></tr>
+<tr><td>9–12 月</td><td>受控自治：R0/R1 提升到 L4，R2 试点 L3；治理委员会常态化；首次客户审计演练</td><td>一次通过率、人工介入率趋势、变更失败率不劣化</td><td>自治升级过快；度量博弈</td></tr>
+</tbody></table></div>
+<h3 id="h2-9-4">8.4 成熟度自评表（达到 3 级的判定标准）</h3>
+<p>评分口径：1 无 / 2 人工零散 / 3 有 owner 的规则化并留证据 / 4 自动门禁 + 指标监控 / 5 反馈飞轮驱动持续改进。</p>
+<div class="tw"><table>
+<thead><tr><th>阶段</th><th>门禁</th><th>独立验证</th><th>证据链</th><th>人在环治理</th><th>反馈飞轮</th></tr></thead><tbody>
+<tr><td>需求</td><td>Spec 含可验证验收条件</td><td>需求有独立评审</td><td>需求 ID 贯穿到测试与事故</td><td>高风险需求具名批准</td><td>需求缺陷回流模板</td></tr>
+<tr><td>设计</td><td>设计评审含资金不变量</td><td>架构/威胁建模独立评审</td><td>设计决策可追</td><td>架构变更需评审</td><td>设计缺陷反哺检查项</td></tr>
+<tr><td>开发</td><td>分级门禁 + AI 评审 + 安全扫描</td><td>执行与评估 Agent 隔离</td><td>PR 溯源 + trace</td><td>按风险 0/1/2 人批准</td><td>评审重复意见转为规则</td></tr>
+<tr><td>测试</td><td>回归门禁 + flaky 治理</td><td>变异得分/属性测试</td><td>测试与需求关联</td><td>评测集由业务签认</td><td>逃逸缺陷入回归集</td></tr>
+<tr><td>发布</td><td>灰度 + 自动回滚 + 错误预算</td><td>回滚演练验证</td><td>发布证据包</td><td>高风险发布双签</td><td>回滚率回流门禁</td></tr>
+<tr><td>运行</td><td>SLO 告警 + 写动作审批</td><td>混沌/灾备演练</td><td>全量审计日志</td><td>四眼原则</td><td>告警噪声回流</td></tr>
+<tr><td>复盘</td><td>无责复盘制度</td><td>复盘结论独立确认</td><td>事故→变更→评测集链路</td><td>治理委员会季度审议</td><td>事故转评测样本并定期回归</td></tr>
+</tbody></table></div>
+<hr>
+<h2 id="h2-10">9. 风险、误区与开放问题</h2>
+<h3 id="h2-10-1">9.1 七类风险</h3>
+<div class="tw"><table>
+<thead><tr><th>风险</th><th>应对</th></tr></thead><tbody>
+<tr><td>验证税：AI 产量上升把成本转移到评审与测试</td><td>小批量、作者侧 AI 评审、测试自动化分摊；把验证时间作为指标</td></tr>
+<tr><td>AI 自证：实现 Agent 生成的测试与实现同源</td><td>执行与评估隔离；反例与变异测试；人工抽样</td></tr>
+<tr><td>Skill/规则变更引发回归</td><td>Skill 版本化；变更后全量回归评测集（阿里案例）</td></tr>
+<tr><td>Agent 越权</td><td>最小权限、沙箱、写操作审批、规则放在 Agent 之外</td></tr>
+<tr><td>模型漂移</td><td>无监督 + 延迟标签监控；一键回退</td></tr>
+<tr><td>低资源语言评测不足</td><td>母语者标注、按语言分层门禁</td></tr>
+<tr><td>多局点配置漂移</td><td>基线不可放宽；例外登记与到期；漂移即事件</td></tr>
+</tbody></table></div>
+<h3 id="h2-10-2">9.2 常见误区</h3>
+<ul><li>以 AI 代码占比、采纳率作为 KPI；自治级别按时间表提升；责任随外包转移；把 M-Pesa 当首个试点；把质量围栏做成“测试体系升级版”；只买工具不建证据链；为降误拦而关闭门禁。</li></ul>
+<h3 id="h2-10-3">9.3 开放问题与待核实项</h3>
+<p class="lead-label"><strong>需委托方确认</strong></p>
+<ol><li>技术栈、代码仓结构、资金路径边界、局点数量与版本并存宽度、网络可达性分级。</li><li>现有 AI 工具与 Agent 使用范围；是否已有模型风险管理职能；信用评分模型归供应商还是运营商。</li><li>客户类型分布（运营商 / 银行）；Safaricom 对供应商研发流程的审计要求。</li><li>可作试点的局点名单。</li></ol>
+<p class="lead-label"><strong>需持续跟踪的外部事项</strong></p>
+<ol start="5"><li>肯尼亚央行 2026-09-10 草案包是否定稿并按 2027-01-01 生效；《2026 国家支付系统法案》是否提交议会；AI 与网络安全指引对依支付系统法持牌的 PSP 及境外供应商的适用范围。</li><li>Safaricom FY26 M-Pesa 交易量与价值（年报转述）；GSMA《欺诈类型》2024 原 PDF 中的占比数字。</li><li>乌干达央行 24 小时事件报告要求的法规原文；ODPC 跨境传输指引的最新版本。</li><li>Anthropic、腾讯、华为等自报数据的口径；Anthropic 合入量增幅在不同来源中分别表述为 7 倍与 12 倍，本报告未采用该数字。</li><li><code>argocd-agent</code> 成熟度；Kyverno 隔网证明校验缺陷的修复版本。</li><li>巴西 AI 法案审议状态；EU AI Act 高风险义务时间表是否调整。</li></ol>
+<hr>
+<h2 id="h2-11">附录 A 术语表</h2>
+<div class="tw"><table>
+<thead><tr><th>术语</th><th>含义</th></tr></thead><tbody>
+<tr><td>幂等键（idempotency key）</td><td>客户端为每次操作生成的唯一标识，服务端据此保证重复请求只生效一次</td></tr>
+<tr><td>代理浮存（agent float）</td><td>代理用于现金存取的电子余额</td></tr>
+<tr><td>扩展-收缩（expand-contract）</td><td>数据库模式分三步变更以保持新旧代码兼容</td></tr>
+<tr><td>影子账</td><td>与生产账并行运行的对照账本，用于逐笔比对</td></tr>
+<tr><td>信任包（trust bundle）</td><td>离线交付时随包携带的签名、证明、信任根、漏洞库与规则的集合</td></tr>
+<tr><td>局点合规配置包（jurisdiction profile）</td><td>按局点选择的数据驻留、保留期、报告时限等配置</td></tr>
+<tr><td>自治等级 L1–L5</td><td>AI 参与研发与运维的五个等级，越高门禁与证据要求越强</td></tr>
+<tr><td>资金路径</td><td>账务、余额、手续费、清算对账相关代码目录</td></tr>
+<tr><td>门禁反证</td><td>故意破坏以验证门禁是否真正拦截</td></tr>
+<tr><td>评测集（golden set）</td><td>经业务、风险、合规签认的固定评测样本</td></tr>
+</tbody></table></div>
+<h2 id="h2-12">附录 B 门禁总清单（按阶段）</h2>
+<div class="tw"><table>
+<thead><tr><th>阶段</th><th>门禁</th><th>保护的不变量</th></tr></thead><tbody>
+<tr><td>需求</td><td>需求模板机器校验；高风险需求具名批准；AI 功能登记；数据驻留评估</td><td>—</td></tr>
+<tr><td>设计</td><td>资金不变量设计评审；托管隔离架构规则；部署区域白名单；Schema 向后兼容；扩展-收缩</td><td>I-15、I-17</td></tr>
+<tr><td>开发</td><td>资金路径 ≥2 名具名评审；Agent 批准不计人、批准绑定 commit；DDL/DML 与账务配置人工确认；裸更新静态扫描；Critical 人审；评审轮次上限</td><td>I-02、I-03、I-06</td></tr>
+<tr><td>测试</td><td>必选不变量断言；重复请求一致；变异得分门槛；flaky 治理；按语言分层评测集；门禁反证</td><td>I-01、I-06、I-07、I-11、I-12、I-13</td></tr>
+<tr><td>发布</td><td>签名与 SBOM 校验；预检；业务指标门禁；迁移对账三等式；同步窗口；“需监管批准”拦截</td><td>I-17、I-18</td></tr>
+<tr><td>运行</td><td>在线守恒断言；T+0/T+1 对账；半完成交易自动处理；恢复公告门槛；漂移即事件；AI 运维只读默认</td><td>I-01、I-05、I-08、I-10、I-14、I-16</td></tr>
+<tr><td>复盘</td><td>每起 P0/P1 事故产出用例/规则更新；证据包年度刷新</td><td>全部</td></tr>
+</tbody></table></div>
+<h2 id="h2-13">附录 C 主要参考资料</h2>
+<p>完整来源清单（六份简报合计 200 余条，均带 URL 与来源类型）见 <code>mm-research/01</code>～<code>06</code> 各文件末尾。以下为本报告正文直接引用的来源。</p>
+<p class="lead-label"><strong>监管与标准</strong></p>
+<ul><li><a href="https://new.kenyalaw.org/akn/ke/act/ln/2014/109/eng@2022-12-31" target="_blank" rel="noopener noreferrer">Kenya Law：National Payment System Regulations 2014</a></li><li><a href="https://www.centralbank.go.ke/2019/07/05/cybersecurity-guideline-for-payment-service-providers/" target="_blank" rel="noopener noreferrer">CBK：Cybersecurity Guideline for Payment Service Providers（2019）</a></li><li><a href="https://www.centralbank.go.ke/wp-content/uploads/2026/09/Public-Notice-Invitation-for-Comments-from-the-Public-on-the-Draft-Revised-Prudential-Guidelines-Risk-Management-Guidelines-Guidance-Notes-and-the-Domestic-Systemically-Important-Banks-.pdf" target="_blank" rel="noopener noreferrer">CBK 2026-09-10 征求意见公告</a>；<a href="https://bowmanslaw.com/insights/kenya-central-banks-draft-prudential-guidelines-and-related-banking-frameworks/" target="_blank" rel="noopener noreferrer">Bowmans 解读</a></li><li><a href="https://www.odpc.go.ke/wp-content/uploads/2026/07/AI-Guidance-Note.July-2026.pdf" target="_blank" rel="noopener noreferrer">ODPC AI Guidance Note（2026-07）</a></li><li><a href="https://www.cbn.gov.ng/Out/2026/CCD/CIRCULAR%20ON%20INTRODUCTION%20OF%20MARKET%20STRUCTURE%20REQUIREMENTS,%20DATA%20LOCALISATION,%20ULTIMATE%20BENEFICIAL%20OWNERSHIP%20DISCLOSURE,%20AND%20SYSTEMIC%20OVERSIGHT%20MEASURES%20IN%20THE%20NIGERIA%20PAYMENTS%20SYSTEM.pdf" target="_blank" rel="noopener noreferrer">CBN 通函：数据本地化（2026-06-15）</a></li><li><a href="https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/wp-content/uploads/2018/04/GSMA-Mobile-Money-Certification-Principles-English.pdf" target="_blank" rel="noopener noreferrer">GSMA Mobile Money Certification Principles</a></li><li><a href="https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm" target="_blank" rel="noopener noreferrer">Federal Reserve SR 26-2</a>；<a href="https://artificialintelligenceact.eu/annex/3/" target="_blank" rel="noopener noreferrer">EU AI Act Annex III</a></li></ul>
+<p class="lead-label"><strong>行业事实与事故</strong></p>
+<ul><li><a href="https://www.safaricom.co.ke/media-center-landing/press-releases/safaricom-announces-largest-m-pesa-upgrade-yet-ushering-in-the-next-generation-of-innovation" target="_blank" rel="noopener noreferrer">Safaricom 新闻稿：M-Pesa 升级</a>；<a href="https://www.cio.de/article/3681075/safaricom-to-open-m-pesa-apis-completes-data-center-migration.html" target="_blank" rel="noopener noreferrer">CIO：G2 迁移</a></li><li><a href="https://www.businessdailyafrica.com/bd/news/safaricom-probed-over-costly-m-pesa-outage-6505310" target="_blank" rel="noopener noreferrer">Business Daily：2018 停机调查</a>；<a href="https://www.citizen.digital/article/safaricom-confirms-m-pesa-paybill-service-is-down-n335308" target="_blank" rel="noopener noreferrer">Citizen Digital：2024 Paybill 故障</a></li><li><a href="https://new.kenyalaw.org/akn/ke/judgment/kehc/2026/12609/eng@2026-07-30/source.pdf" target="_blank" rel="noopener noreferrer">Kenya Law：KEHC E1441/2026（错误转账）</a></li></ul>
+<p class="lead-label"><strong>大厂实践</strong></p>
+<ul><li><a href="https://ar5iv.labs.arxiv.org/html/2605.30208" target="_blank" rel="noopener noreferrer">Meta RADAR 论文</a></li><li><a href="https://claude.dev/blog/solving-code-review-at-anthropic/" target="_blank" rel="noopener noreferrer">Anthropic：How the Claude Code team does code review</a>；<a href="https://claude.dev/blog/our-prs-doubled-every-45-days/" target="_blank" rel="noopener noreferrer">Our PRs doubled every 45 days</a></li><li><a href="https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents" target="_blank" rel="noopener noreferrer">AWS Greenlight</a>；<a href="https://builder.aws.com/content/3ErTKQOTKc5NIw031UePBPxTQ6I/automating-safe-hands-off-deployments" target="_blank" rel="noopener noreferrer">Amazon：Automating safe, hands-off deployments</a></li><li><a href="https://github.com/QianJinGuo/wiki-public/blob/main/entities/harness-engineering-exploration-tencent-tech.md" target="_blank" rel="noopener noreferrer">腾讯 Harness Engineering 探索（公开整理稿）</a></li><li><a href="https://tech.meituan.com/2026/05/07/Agent-AI-Coding.html" target="_blank" rel="noopener noreferrer">美团：31 万行代码 AI 重构的实践</a></li><li><a href="https://www.infoq.cn/article/IPk1UBNeqdj88ZlEWFsk" target="_blank" rel="noopener noreferrer">华为 AI 软件工程实践</a></li><li><a href="https://developer.aliyun.com/article/1782806" target="_blank" rel="noopener noreferrer">阿里云 15-Agent 研发小组</a></li><li><a href="https://edge.stripe.com/docs/development/checklist" target="_blank" rel="noopener noreferrer">Stripe 上线前检查清单</a></li><li><a href="https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals" target="_blank" rel="noopener noreferrer">Veracode 2025 GenAI Code Security Report</a></li></ul>
+<p class="lead-label"><strong>云原生</strong></p>
+<ul><li><a href="https://kubernetes.io/releases/version-skew-policy/" target="_blank" rel="noopener noreferrer">Kubernetes 版本偏差策略</a>；<a href="https://argo-cd.readthedocs.io/en/stable/user-guide/sync_windows/" target="_blank" rel="noopener noreferrer">Argo CD Sync Windows</a>；<a href="https://github.com/argoproj-labs/argocd-agent" target="_blank" rel="noopener noreferrer">argocd-agent</a></li><li><a href="https://www.chainguard.dev/docs/open-source/sigstore/cosign/verifying-in-air-gapped-environments.md" target="_blank" rel="noopener noreferrer">cosign 隔网环境签名验证</a>；<a href="https://opentelemetry.io/docs/collector/deploy/other/agent-to-gateway/" target="_blank" rel="noopener noreferrer">OpenTelemetry agent-to-gateway</a></li></ul>
+<footer>配套调研简报见 mm-research/ 目录。</footer>
+</div></main>
+<script>
+(function(){
+ var main=document.getElementById('content');
+ var nav=document.getElementById('toc');
+ var heads=[].slice.call(main.querySelectorAll('h2[id],h3[id]'));
+ var groups={}, links={}, order=[], curId=null;
+ function makeNav(){
+  var ol=document.createElement('ol'); ol.className='top';
+  heads.forEach(function(h){
+   if(h.tagName==='H2'){
+    curId=h.id;
+    var li=document.createElement('li'); li.className='grp'; li.setAttribute('data-h2',h.id);
+    var row=document.createElement('div');
+    var a=document.createElement('a'); a.href='#'+h.id; a.textContent=h.textContent;
+    var t=document.createElement('button'); t.className='tog'; t.type='button'; t.setAttribute('aria-label','折叠 '+h.textContent);
+    t.addEventListener('click',function(){ li.classList.toggle('collapsed'); t.setAttribute('aria-expanded',String(!li.classList.contains('collapsed'))); save(); });
+    var sub=document.createElement('ol'); sub.className='sub';
+    row.appendChild(a); row.appendChild(t); li.appendChild(row); li.appendChild(sub); ol.appendChild(li);
+    groups[h.id]={li:li,sub:sub,t:t}; links[h.id]=a; order.push(h.id);
+   } else {
+    var a2=document.createElement('a'); a2.href='#'+h.id; a2.textContent=h.textContent; a2.setAttribute('data-h2',curId);
+    groups[curId].sub.appendChild(a2); links[h.id]=a2;
+   }
+  });
+  nav.appendChild(ol);
+  var f=document.createElement('div'); f.className='nav-foot'; f.textContent='点击章节标题跳转，点右侧箭头折叠'; nav.appendChild(f);
+ }
+ var KEY='mm-toc-collapsed';
+ function save(){ try{ var c=order.filter(function(id){return groups[id].li.classList.contains('collapsed')}); localStorage.setItem(KEY,c.join(',')); }catch(e){} }
+ function restore(){ try{ var s=localStorage.getItem(KEY)||''; s.split(',').forEach(function(id){ if(groups[id]){ groups[id].li.classList.add('collapsed'); groups[id].t.setAttribute('aria-expanded','false'); } }); }catch(e){} }
+ var activeId=null;
+ function spy(){
+  var y=120, cur=heads[0], i;
+  for(i=0;i<heads.length;i++){ if(heads[i].getBoundingClientRect().top-y<=0) cur=heads[i]; else break; }
+  if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4) cur=heads[heads.length-1];
+  if(cur.id===activeId) return; activeId=cur.id;
+  Object.keys(links).forEach(function(id){ links[id].classList.toggle('on',id===cur.id); });
+  order.forEach(function(id){ var on=(id===cur.id)||(cur.tagName==='H3'&&links[cur.id].getAttribute('data-h2')===id); groups[id].li.classList.toggle('cur',on);
+   if(on&&groups[id].li.classList.contains('collapsed')){ groups[id].li.classList.remove('collapsed'); groups[id].t.setAttribute('aria-expanded','true'); save(); } });
+ }
+ var ticking=false;
+ window.addEventListener('scroll',function(){ if(!ticking){ ticking=true; requestAnimationFrame(function(){ ticking=false; spy(); }); } },{passive:true});
+ nav.addEventListener('click',function(e){ if(e.target.tagName==='A') document.body.classList.remove('nav-open'); });
+ document.getElementById('nav-toggle').addEventListener('click',function(){ document.body.classList.toggle('nav-open'); });
+ document.getElementById('nav-backdrop').addEventListener('click',function(){ document.body.classList.remove('nav-open'); });
+ document.addEventListener('keydown',function(e){ if(e.key==='Escape') document.body.classList.remove('nav-open'); });
+ function fitTables(){ [].slice.call(document.querySelectorAll('.tw')).forEach(function(w){ w.classList.toggle('ovf',w.scrollWidth>w.clientWidth+1); }); }
+ function fitAscii(){ [].slice.call(document.querySelectorAll('pre.ascii')).forEach(function(pre){
+  var probe=document.createElement('span'); probe.textContent='M'; probe.style.cssText='position:absolute;visibility:hidden;white-space:pre';
+  pre.appendChild(probe); probe.style.font=getComputedStyle(pre).font; var w=probe.getBoundingClientRect().width; probe.remove();
+  if(w>0){ pre.style.setProperty('--cw',w+'px'); pre.classList.add('cw'); }
+ }); }
+ makeNav(); restore(); fitTables(); fitAscii(); spy();
+ var rt; window.addEventListener('resize',function(){ clearTimeout(rt); rt=setTimeout(function(){ fitTables(); fitAscii(); spy(); },120); });
+ window.addEventListener('load',fitTables);
+})();
+</script>
+</body>
+</html>

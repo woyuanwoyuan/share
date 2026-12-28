@@ -1,0 +1,159 @@
+URL:   https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23
+CHARS: 17888
+------------------------------------------------------------------------
+Trivy ecosystem supply chain temporarily compromised · Advisory · aquasecurity/trivy · GitHub 
+ Skip to content 
+ Navigation Menu
+ Sign in 
+ Products Platform GitHub Repository hosting, code review, and collaboration 
+ Copilot AI coding agent for tasks, projects, and automated work 
+ Build & Ship Actions CI/CD and automation 
+ Code Quality Quality analysis, fixes, and enforcement 
+ Codespaces Cloud development environments 
+ Secure Code Security Vulnerability detection and remediation 
+ Secret Protection Secret scanning and leak prevention 
+ All Features 
+ Developers Learn Documentation 
+ Training 
+ Certifications 
+ Build Build with Copilot 
+ Customize Copilot 
+ Integrations 
+ Explore Trending repos 
+ GitHub Sponsors 
+ Developer articles 
+ Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. 
+ Businesses By Stage Enterprises 
+ Small and medium teams 
+ Startups 
+ Nonprofits 
+ By Industry Healthcare 
+ Financial services 
+ Manufacturing 
+ Government 
+ See all industries 
+ Evaluate GitHub Why GitHub 
+ Customer Stories 
+ Business insights 
+ Trust Center 
+ Add-ons GitHub Advanced Security Enterprise-grade code security 
+ Copilot for business Enterprise-grade AI features 
+ Premium Support Enterprise-grade 24/7 support 
+ Resources Learn & Connect Documentation 
+ Resource center 
+ Blog 
+ Events & webinars 
+ Community Forum 
+ Customer Stories 
+ Integrations 
+ Support Customer support 
+ Training 
+ GitHub Status 
+ Company About 
+ Partners 
+ Changelog 
+ GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. 
+ Pricing 
+ Search / 
+ Sign in 
+ Sign up Appearance settings
+ You signed in with another tab or window. Reload to refresh your session. 
+ You signed out in another tab or window. Reload to refresh your session. 
+ You switched accounts on another tab or window. Reload to refresh your session. 
+ Dismiss alert 
+ {{ message }}
+ aquasecurity 
+ trivy 
+ Repository navigation
+ Code 
+ Issues 207  ( 207 ) 
+ Pull requests 205  ( 205 ) 
+ Discussions 
+ Actions 
+ Projects 
+ Security and quality 5  ( 5 ) 
+ Insights 
+ More items 
+ trivy 
+ Security 
+ Advisories 
+ GHSA-69fq-xp46-6x23 
+ Trivy ecosystem supply chain temporarily compromised
+ Critical
+ itaysk 
+ published
+ GHSA-69fq-xp46-6x23 
+ Mar 21, 2026 
+ Package
+ aquasecurity/setup-trivy 
+ ( GitHub Actions )
+ Affected versions
+ <0.2.6
+ Patched versions
+ 0.2.6
+ aquasecurity/trivy-action 
+ ( GitHub Actions )
+ <0.35.0
+ 0.35.0
+ github.com/aquasecurity/trivy 
+ ( Go )
+ =0.69.4
+ 0.69.3
+ Description
+ Summary
+ On March 19, 2026, a threat actor used compromised credentials to publish a malicious Trivy v0.69.4 release, force-push 76 of 77 version tags in aquasecurity/trivy-action to credential-stealing malware, and replace all 7 tags in aquasecurity/setup-trivy with malicious commits.
+On March 22, 2026, a threat actor used compromised credentials to publish a malicious Trivy v0.69.5 and v0.69.6 DockerHub images.
+ Exposure Window
+ Component 
+ Start (UTC) 
+ End (UTC) 
+ Duration 
+ trivy v0.69.4 
+ 2026-03-19 18:22 1 
+ 2026-03-19 ~21:42 
+ ~3 hours 
+ trivy-action 
+ 2026-03-19 ~17:43 2 
+ 2026-03-20 ~05:40 
+ ~12 hours 
+ setup-trivy 
+ 2026-03-19 ~17:43 2 
+ 2026-03-19 ~21:44 
+ ~4 hours 
+ dockerhub trivy images v0.69.5 and v0.69.6 
+ 2026-03-22 15:43 
+ 2026-03-23 ~01:40 
+ ~10 hours 
+ Affected Components
+ Note that all malicious components, artifacts, commits, etc have been removed from all sources and destinations (yet they may linger in intermediary caches). Use this information to understand if you have been exposed to the malicious artifacts during the exposure window.
+ trivy binary and image
+ You are affected if you used:
+ trivy binaries version v0.69.4 (or latest during the exposure window) distributed via GitHub, Deb, RPM.
+ trivy container images v0.69.4 (or latest during the exposure window) distributed via GHCR, ECR public, Docker Hub.
+ trivy container images v0.69.5 and v0.69.6 (or latest during the exposure window) distributed via Docker Hub.
+ You are not affected if you used:
+ trivy (binary or image) version v0.69.3 or earlier.
+ v0.69.3 is protected by GitHub's immutable releases feature (enabled March 3, before v0.69.3 was published).
+ v0.69.2 predates immutable releases enablement but integrity can be verified via sigstore signatures (see "How to Verify" section below).
+ trivy images referenced by digest.
+ trivy binaries built from source.
+ The malicious code was not committed to Trivy's main branch. It was fetched and built on the ephemeral runner, and also committed to a v0.70.0 branch but no release or git tag was ever pushed.
+ homebrew from official formula ( brew install trivy )
+ The official homebrew formula is building trivy directly from source.
+ There's an additional custom trivy tap which was compromised as part of the v0.69.4 release, but that tap requires special installation and is not even mentioned in the trivy documentation.
+ aquasecurity/trivy-action GitHub Action
+ You are affected if you used:
+ Any tags prior except 0.35.0 (0.0.1 – 0.34.2) to reference the action.
+ the action's version: latest parameter explicitly (not the default) during the trivy binary exposure window.
+ SHA pinning to a commit prior to 2025-04-09.
+ trivy-action started pinning setup-go with pull request trivy-action#456 . If you pinned trivy-action to a commit prior to that PR (merged 2025-04-09), then you would get a safe trivy-action but it would get a malicious setup-trivy, if invoked during the setup-trivy exposure window.
+ You are not affected if you used:
+ 0.35.0 tag
+ 0.35.0 is protected by GitHub's immutable releases feature (enabled March 4, before 0.35.0 was published) and was not affected by the tag hijacking attack.
+ SHA pinning to a safe commit commit after 2025-04-09.
+ aquasecurity/setup-trivy GitHub Action
+ You are affected if you used:
+ Any version without pinning.
+ You are not affected if you used:
+ SHA pinning to a safe commit.
+ Attack De
